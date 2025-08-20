@@ -1,0 +1,1001 @@
+transaction_id,Date,customer_id,customer_name,customer_email,product_id,Product_Name,Product_Catergory,Quantity,Product_per_price,Product_price,product_margin,payment_method,fuel_type,fuel_volume,fuel_price_per_gallon,fuel_total_price,Fuel_margin,employee_id,employee_name,employee_role,store_id,store_city
+1,01-01-2022,1,Jard Heddan,tlumly0@cnbc.com,1,Engine Oil,Automotive,24,1000,1108.87,332.661,cash,regular,30.97,8.14,128.55,12.855,7,Ailis Knuckles,attendant,9,London
+2,02-01-2022,2,Johna Calow,jringe1@tuttocitta.it,2,Brake Fluid,Automotive,52,361,174.79,52.437,credit card,premium,40.15,1.14,202.58,20.258,4,Kathi Binch,cashier,16,Birmingham
+3,03-01-2022,3,Cicely Vasilik,cwarcop2@shutterfly.com,3,Coolant,Automotive,2,327,3396.73,1019.019,debit card,premium,37.31,8.84,317.15,31.715,10,Hale Roffe,cashier,11,Portsmouth
+4,04-01-2022,4,Bronnie Hick,emaidment3@netlog.com,4,Windshield Washer Fluid,Automotive,5,425,8132.69,2439.807,debit card,premium,42.61,4.78,325.68,32.568,2,Noel Hugin,manager,3,Southampton
+5,05-01-2022,5,Andrea Lamshead,wpiche4@flavors.me,5,Car Tyre Inflator,Automotive,12,376,9149.15,2744.745,cash,premium,19.84,9.96,84.49,8.449,1,Ernestine Kennagh,manager,11,Nottingham
+6,06-01-2022,6,Lyn Acott,tmordaunt5@a8.net,6,Car Battery,Automotive,19,160,6338.48,1901.544,cash,premium,31.25,5.7,366.9,36.69,9,Aguie Berthomier,attendant,11,Bristol
+7,07-01-2022,7,Garnet Shillington,rpury6@networksolutions.com,7,Car Air Freshener,Automotive Accessories,31,201,1987.81,596.343,credit card,diesel,22.45,1.66,239.17,23.917,3,Stanley Blundon,attendant,19,Manchester
+8,08-01-2022,8,Micheil Dacks,dpenniall7@google.ru,8,Snacks (Chips),Food & Beverages,90,169,7400.93,2220.279,debit card,premium,34.76,4.24,39.25,3.925,7,Noelani Mathewes,attendant,10,Liverpool
+9,09-01-2022,9,Fields Taylor,egoggey8@china.com.cn,9,Soft Drinks,Food & Beverages,68,970,7617.89,2285.367,credit card,premium,27.94,9.87,325.99,32.599,5,Velma Doog,attendant,12,Leicester
+10,10-01-2022,10,Kristina Pitkins,lberriball9@nifty.com,10,Bottled Water,Food & Beverages,10,735,8196.26,2458.878,credit card,regular,12.53,2.41,439.65,43.965,3,Jedd Duell,attendant,12,Worthing
+11,11-01-2022,11,Garey Ronnay,mizaka@telegraph.co.uk,11,Coffee,Food & Beverages,89,430,3759.06,1127.718,cash,diesel,8.09,5.88,80.17,8.017,6,Ailis Knuckles,manager,17,Coventry
+12,12-01-2022,12,Shep McGlashan,whendronb@ovh.net,12,Sandwiches,Food & Beverages,4,469,7216.18,2164.854,cash,diesel,2.45,9.15,266.92,26.692,5,Kathi Binch,manager,6,Belfast
+13,13-01-2022,13,Shina Pannett,soxterbyc@taobao.com,13,Chocolate Bars,Food & Beverages,1,427,2464.06,739.218,cash,premium,44.45,1.2,158.4,15.84,3,Hale Roffe,manager,1,Bradford
+14,14-01-2022,14,Pegeen Nannini,jpillingtond@pinterest.com,14,Energy Drinks,Food & Beverages,76,473,7903.84,2371.152,debit card,regular,36.83,2.74,34.16,3.416,9,Noel Hugin,attendant,8,Derby
+15,15-01-2022,15,Stanislaw Lorait,smcmichelle@edublogs.org,15,Ice Cream,Food & Beverages,99,882,5212.16,1563.648,credit card,premium,43.95,1.24,229.18,22.918,9,Ernestine Kennagh,cashier,11,Plymouth
+16,16-01-2022,16,Isaac Micheau,rkelseyf@va.gov,16,Biscuits,Food & Beverages,97,729,6162.73,1848.819,cash,diesel,15.43,9.38,194.06,19.406,6,Aguie Berthomier,attendant,20,Westminster
+17,17-01-2022,17,Adler Marwood,kconnachang@earthlink.net,17,Instant Noodles,Food & Beverages,20,309,4133.31,1239.993,credit card,premium,29.03,5.73,99.87,9.987,4,Stanley Blundon,cashier,12,Wolverhampton
+18,18-01-2022,18,Reuven Bankhurst,bsamberh@ucsd.edu,18,Cigarettes,Tobacco,26,939,4150.18,1245.054,debit card,regular,37.86,5.11,104.76,10.476,9,Noelani Mathewes,manager,13,Northampton
+19,19-01-2022,19,Stevie Faithfull,ewardsi@sciencedaily.com,19,Cigar,Tobacco,2,120,8534.08,2560.224,debit card,premium,8.97,8.96,210.21,21.021,9,Velma Doog,cashier,16,Norwich
+20,20-01-2022,20,Madge Drewell,daxelj@freewebs.com,20,Mobile Phone Charger,Electronics,40,611,4848.97,1454.691,cash,diesel,8.88,7.61,308.43,30.843,10,Jedd Duell,cashier,12,Luton
+21,21-01-2022,21,Claudina Spendley,hbirwhistlek@upenn.edu,21,Power Bank,Electronics,81,469,9168.88,2750.664,debit card,diesel,45.36,4.59,63.33,6.333,8,Ailis Knuckles,manager,20,London
+22,22-01-2022,22,Germayne Frostdicke,narkleyl@creativecommons.org,22,USB Cable,Electronics,83,724,3914.41,1174.323,debit card,regular,10.87,3.36,53.28,5.328,8,Kathi Binch,cashier,17,Birmingham
+23,23-01-2022,23,Tasia Olivier,gfealeym@wordpress.org,23,Car Wash Token,Services,78,512,4824.59,1447.377,credit card,premium,44.2,7.23,444.57,44.457,9,Hale Roffe,cashier,6,Portsmouth
+24,24-01-2022,24,Jozef Puve,cchaddn@twitter.com,24,Lottery Tickets,Services,13,230,5900.19,1770.057,debit card,premium,1.26,2.95,380.12,38.012,7,Noel Hugin,manager,10,Southampton
+25,25-01-2022,25,Garvy Houndsom,cstroodo@imgur.com,25,First Aid Kit,Safety,69,858,4138.06,1241.418,debit card,premium,49.03,1.9,345.08,34.508,10,Ernestine Kennagh,attendant,17,Nottingham
+26,26-01-2022,26,Elmore Tace,gjorezp@netvibes.com,26,Fire Extinguisher,Safety,14,710,9647.52,2894.256,credit card,diesel,14.46,3.15,257.37,25.737,10,Aguie Berthomier,cashier,10,Bristol
+27,27-01-2022,27,Bertie Haton,bbullinghamq@creativecommons.org,27,Umbrella,General Merchandise,65,771,940.08,282.024,debit card,diesel,16.47,3.31,340.05,34.005,1,Stanley Blundon,attendant,8,Manchester
+28,28-01-2022,28,Madge Gages,smcgraithr@phpbb.com,28,Maps & Travel Guides,General Merchandise,85,654,7771.28,2331.384,debit card,regular,43.81,1.93,256.54,25.654,5,Noelani Mathewes,cashier,19,Liverpool
+29,29-01-2022,29,Omero Drew,oborriss@dropbox.com,29,Sunglasses,General Merchandise,34,879,1198.32,359.496,credit card,premium,20,5.78,185.9,18.59,8,Velma Doog,cashier,17,Leicester
+30,30-01-2022,30,Trudy Chillistone,mjergt@surveymonkey.com,30,Gloves,General Merchandise,51,408,2496.91,749.073,debit card,premium,40.1,3.38,435.66,43.566,6,Jedd Duell,cashier,5,Worthing
+31,31-01-2022,31,Norri Mohammed,hhabishawu@ucoz.com,31,Engine Oil,Automotive,23,265,7260.93,2178.279,credit card,premium,19.51,2.42,385.86,38.586,10,Ailis Knuckles,manager,5,Coventry
+32,01-02-2022,32,Olav Ruffli,jkilohv@jimdo.com,32,Brake Fluid,Automotive,80,339,1516.7,455.01,credit card,regular,1.24,4.7,61.77,6.177,10,Kathi Binch,attendant,12,Belfast
+33,02-02-2022,33,Gris Road,faslenw@techcrunch.com,33,Coolant,Automotive,9,568,5965.11,1789.533,credit card,regular,18.84,3.16,151.83,15.183,7,Hale Roffe,attendant,9,Bradford
+34,03-02-2022,34,Gwenora Morena,oegelx@slashdot.org,34,Windshield Washer Fluid,Automotive,94,326,6132.92,1839.876,debit card,regular,1.88,4.32,354.88,35.488,1,Noel Hugin,cashier,12,Derby
+35,04-02-2022,35,Oralie Ulster,fokennyy@cyberchimps.com,35,Car Tyre Inflator,Automotive,54,932,9894.17,2968.251,cash,diesel,49.3,8.14,135.17,13.517,9,Ernestine Kennagh,manager,9,Plymouth
+36,05-02-2022,36,Holly-anne Pinke,cwooffindenz@chicagotribune.com,36,Car Battery,Automotive,50,733,7765.23,2329.569,credit card,diesel,14.55,3.2,232.26,23.226,7,Aguie Berthomier,cashier,12,Westminster
+37,06-02-2022,37,Nicola Sleicht,ksprull10@gov.uk,37,Car Air Freshener,Automotive Accessories,40,697,6672.45,2001.735,cash,diesel,43.1,6.79,223.66,22.366,9,Stanley Blundon,attendant,13,Wolverhampton
+38,07-02-2022,38,Ambrosius Bough,fcarreyette11@github.io,38,Snacks (Chips),Food & Beverages,17,288,5160.27,1548.081,debit card,premium,30.42,7.02,250.91,25.091,9,Noelani Mathewes,cashier,15,Northampton
+39,08-02-2022,39,Ahmed Bremmer,rartharg12@is.gd,39,Soft Drinks,Food & Beverages,75,828,4570.09,1371.027,cash,diesel,20.12,3.02,198.93,19.893,10,Velma Doog,cashier,4,Norwich
+40,09-02-2022,40,Eugine Sebrook,asturgis13@cbsnews.com,40,Bottled Water,Food & Beverages,56,487,965.05,289.515,cash,diesel,15.04,1.54,395.71,39.571,7,Jedd Duell,attendant,3,Luton
+41,10-02-2022,41,Mureil Lefwich,okeattch14@cocolog-nifty.com,41,Coffee,Food & Beverages,94,207,5462.61,1638.783,credit card,regular,11.46,6.42,52.45,5.245,10,Ailis Knuckles,cashier,15,London
+42,11-02-2022,42,Livvie Ghidetti,lbrockwell15@google.de,42,Sandwiches,Food & Beverages,89,325,4828.58,1448.574,cash,regular,27.72,9.34,198.47,19.847,10,Kathi Binch,cashier,15,Birmingham
+43,12-02-2022,43,Josefa O'Heffernan,kgarnam16@theglobeandmail.com,43,Chocolate Bars,Food & Beverages,86,306,8287.19,2486.157,debit card,diesel,2.81,3.44,310.88,31.088,2,Hale Roffe,attendant,6,Portsmouth
+44,13-02-2022,44,Rhianon Dyhouse,gtome17@yandex.ru,44,Energy Drinks,Food & Beverages,36,638,3492.99,1047.897,credit card,premium,47.82,7.92,142.49,14.249,2,Noel Hugin,manager,5,Southampton
+45,14-02-2022,45,Lenore Dansey,gkobierski18@nbcnews.com,45,Ice Cream,Food & Beverages,17,177,5239.45,1571.835,cash,regular,40.13,8.27,309.85,30.985,8,Ernestine Kennagh,manager,6,Nottingham
+46,15-02-2022,46,Thorsten Ralston,esizeland19@mapquest.com,46,Biscuits,Food & Beverages,38,257,1566.59,469.977,debit card,diesel,8.79,8.24,424.74,42.474,7,Aguie Berthomier,manager,10,Bristol
+47,16-02-2022,47,Ingeberg Allbones,rewart1a@buzzfeed.com,47,Instant Noodles,Food & Beverages,63,559,5119.09,1535.727,credit card,diesel,12.47,3.16,293.96,29.396,9,Stanley Blundon,cashier,20,Manchester
+48,17-02-2022,48,Melisse Egalton,asmallcomb1b@ted.com,48,Cigarettes,Tobacco,46,764,4399.69,1319.907,credit card,premium,13.51,9.08,185.96,18.596,2,Noelani Mathewes,manager,16,Liverpool
+49,18-02-2022,49,Anita Darridon,aivanishev1c@foxnews.com,49,Cigar,Tobacco,19,427,2168.73,650.619,debit card,diesel,10.26,6.66,126.3,12.63,4,Velma Doog,manager,5,Leicester
+50,19-02-2022,50,Malachi Twigg,jyushin1d@vinaora.com,50,Mobile Phone Charger,Electronics,88,871,2578.72,773.616,debit card,diesel,34.16,1.53,130.77,13.077,4,Jedd Duell,cashier,7,Worthing
+51,20-02-2022,51,Gare Burchall,rjanecki1e@jalbum.net,51,Power Bank,Electronics,55,914,1559.81,467.943,credit card,regular,46.99,5.81,409.12,40.912,2,Ailis Knuckles,cashier,20,Coventry
+52,21-02-2022,52,Rube Jouannot,jtrayes1f@sitemeter.com,52,USB Cable,Electronics,79,163,1606.94,482.082,debit card,regular,49.1,4.2,413.24,41.324,2,Kathi Binch,cashier,11,Belfast
+53,22-02-2022,53,Nellie Edmeades,ldurrans1g@wikimedia.org,53,Car Wash Token,Services,58,230,1439.72,431.916,credit card,regular,3.89,8.17,263.44,26.344,9,Hale Roffe,cashier,12,Bradford
+54,23-02-2022,54,Shanan Hullins,jpercival1h@wunderground.com,54,Lottery Tickets,Services,68,903,4041.17,1212.351,credit card,premium,1.29,8.01,434.72,43.472,6,Noel Hugin,attendant,17,Derby
+55,24-02-2022,55,Virgil Pedri,jleeds1i@alexa.com,55,First Aid Kit,Safety,32,259,4395.58,1318.674,debit card,diesel,41.18,8.78,196.34,19.634,3,Ernestine Kennagh,cashier,5,Plymouth
+56,25-02-2022,56,Catharine Blaycock,sscholes1j@amazon.co.uk,56,Fire Extinguisher,Safety,57,445,6404.17,1921.251,credit card,diesel,36.35,4.74,465.84,46.584,10,Aguie Berthomier,attendant,6,Westminster
+57,26-02-2022,57,Dewitt Blabber,dlittefair1k@scribd.com,57,Umbrella,General Merchandise,18,112,5329.34,1598.802,cash,premium,27.68,8.55,434.76,43.476,2,Stanley Blundon,manager,16,Wolverhampton
+58,27-02-2022,58,Hubie Yanov,aayto1l@stumbleupon.com,58,Maps & Travel Guides,General Merchandise,12,950,1836,550.8,credit card,diesel,22.05,9.72,39.12,3.912,9,Noelani Mathewes,cashier,5,Northampton
+59,28-02-2022,59,Horacio Skerrett,tleason1m@jalbum.net,59,Sunglasses,General Merchandise,63,413,2682.96,804.888,cash,premium,44.87,7.3,358.67,35.867,5,Velma Doog,cashier,10,Norwich
+60,01-03-2022,60,Manfred Hasted,kpeyto1n@shop-pro.jp,60,Gloves,General Merchandise,56,770,1056.67,317.001,debit card,diesel,42.31,6.78,195.14,19.514,8,Jedd Duell,attendant,2,Luton
+61,02-03-2022,61,Wyatt Jankiewicz,draw1o@indiegogo.com,61,Engine Oil,Automotive,53,788,6711.72,2013.516,cash,regular,38.39,8.05,91.22,9.122,5,Ailis Knuckles,cashier,10,London
+62,03-03-2022,62,Fonzie Hamm,kbrabin1p@si.edu,62,Brake Fluid,Automotive,91,607,9404.74,2821.422,debit card,premium,15.51,8.98,305.41,30.541,6,Kathi Binch,manager,12,Birmingham
+63,04-03-2022,63,Fremont Frango,pmcneachtain1q@cnn.com,63,Coolant,Automotive,36,233,1710.88,513.264,cash,regular,22.97,1.13,337.23,33.723,5,Hale Roffe,cashier,19,Portsmouth
+64,05-03-2022,64,Rustie Coleborn,lfryett1r@army.mil,64,Windshield Washer Fluid,Automotive,90,707,9234.64,2770.392,cash,diesel,1.13,5.69,104.7,10.47,1,Noel Hugin,manager,18,Southampton
+65,06-03-2022,65,Felecia Szachniewicz,krizzardo1s@google.co.uk,65,Car Tyre Inflator,Automotive,34,753,1011.05,303.315,debit card,premium,5.84,9.34,4.49,0.449,10,Ernestine Kennagh,manager,9,Nottingham
+66,07-03-2022,66,Nola Hrishchenko,mspadoni1t@google.it,66,Car Battery,Automotive,88,176,9959,2987.7,credit card,diesel,1.18,8.5,209.35,20.935,2,Aguie Berthomier,attendant,19,Bristol
+67,08-03-2022,67,Abner De Cleyne,frapp1u@google.co.uk,67,Car Air Freshener,Automotive Accessories,66,162,2531.19,759.357,cash,diesel,29.57,4.76,149.49,14.949,7,Stanley Blundon,manager,1,Manchester
+68,09-03-2022,68,Cathyleen Medler,bstafford1v@google.ca,68,Snacks (Chips),Food & Beverages,100,676,7852.98,2355.894,credit card,premium,50,4.32,150.27,15.027,9,Noelani Mathewes,cashier,7,Liverpool
+69,10-03-2022,69,Ange Quinney,nbome1w@fotki.com,69,Soft Drinks,Food & Beverages,48,407,3170.48,951.144,debit card,regular,32.1,9.84,410.39,41.039,1,Velma Doog,manager,6,Leicester
+70,11-03-2022,70,Eberhard Daniell,pkelmere1x@delicious.com,70,Bottled Water,Food & Beverages,49,232,2908.9,872.67,debit card,regular,24.62,7.7,298.67,29.867,9,Jedd Duell,manager,17,Worthing
+71,12-03-2022,71,Elbert Pablos,cpepis1y@independent.co.uk,71,Coffee,Food & Beverages,81,993,7845.27,2353.581,credit card,diesel,21.9,8.03,78.63,7.863,1,Ailis Knuckles,attendant,5,Coventry
+72,13-03-2022,72,Wanda Jephcott,gpulbrook1z@pen.io,72,Sandwiches,Food & Beverages,80,158,9898.55,2969.565,cash,regular,13.3,4.78,301.05,30.105,3,Kathi Binch,cashier,11,Belfast
+73,14-03-2022,73,Eli Hathorn,rbaltrushaitis20@infoseek.co.jp,73,Chocolate Bars,Food & Beverages,75,471,5453.32,1635.996,debit card,diesel,1.12,8.17,311.05,31.105,2,Hale Roffe,cashier,4,Bradford
+74,15-03-2022,74,Brit Tackell,dquerree21@parallels.com,74,Energy Drinks,Food & Beverages,85,948,6648.16,1994.448,cash,premium,26.67,4.09,421.68,42.168,6,Noel Hugin,cashier,20,Derby
+75,16-03-2022,75,Tarah Roseaman,icousin22@engadget.com,75,Ice Cream,Food & Beverages,12,758,5054.9,1516.47,cash,regular,25.41,3.19,106.63,10.663,8,Ernestine Kennagh,attendant,4,Plymouth
+76,17-03-2022,76,Clayton Stollenhof,jde23@ameblo.jp,76,Biscuits,Food & Beverages,46,424,6871.11,2061.333,credit card,diesel,19.47,8.76,361.18,36.118,9,Aguie Berthomier,attendant,1,Westminster
+77,18-03-2022,77,Dunc Tidman,aworrell24@shop-pro.jp,77,Instant Noodles,Food & Beverages,71,279,8467.38,2540.214,cash,diesel,22.59,3.02,23.02,2.302,3,Stanley Blundon,cashier,18,Wolverhampton
+78,19-03-2022,78,Norbie McKerron,jgisbye25@sciencedirect.com,78,Cigarettes,Tobacco,68,407,9578.82,2873.646,credit card,regular,36.91,2.35,469.06,46.906,2,Noelani Mathewes,manager,1,Northampton
+79,20-03-2022,79,Aveline Pirkis,cpougher26@whitehouse.gov,79,Cigar,Tobacco,70,283,4336.18,1300.854,cash,regular,49.51,5.67,237.76,23.776,3,Velma Doog,cashier,4,Norwich
+80,21-03-2022,80,Bamby Murton,scawtheray27@auda.org.au,80,Mobile Phone Charger,Electronics,31,582,9638.32,2891.496,cash,premium,1.62,6.01,395.82,39.582,3,Jedd Duell,cashier,2,Luton
+81,22-03-2022,81,Bevvy Pithie,bciementini28@dyndns.org,81,Power Bank,Electronics,34,770,2469.84,740.952,cash,diesel,15.83,6.41,403.49,40.349,9,Ailis Knuckles,manager,20,London
+82,23-03-2022,82,Edward Dunley,adurham29@google.co.jp,82,USB Cable,Electronics,49,509,1542.89,462.867,debit card,premium,25.42,2.43,84.87,8.487,2,Kathi Binch,attendant,4,Birmingham
+83,24-03-2022,83,Brana Fulloway,ggooderham2a@spiegel.de,83,Car Wash Token,Services,6,747,243.25,72.975,credit card,diesel,35.03,6.37,106.27,10.627,9,Hale Roffe,cashier,5,Portsmouth
+84,25-03-2022,84,Chad Likely,abrattell2b@ca.gov,84,Lottery Tickets,Services,84,104,9064.89,2719.467,cash,premium,30.3,1.22,488.69,48.869,7,Noel Hugin,attendant,3,Southampton
+85,26-03-2022,85,Reggy Di Giacomettino,jpina2c@diigo.com,85,First Aid Kit,Safety,32,355,2423.18,726.954,credit card,diesel,23.86,7.99,453.94,45.394,1,Ernestine Kennagh,attendant,2,Nottingham
+86,27-03-2022,86,Skelly Vernham,aclee2d@printfriendly.com,86,Fire Extinguisher,Safety,64,101,9800.1,2940.03,credit card,premium,23.97,4.56,119.64,11.964,2,Aguie Berthomier,attendant,9,Bristol
+87,28-03-2022,87,Marianna Liptrot,mmaccahey2e@cnet.com,87,Umbrella,General Merchandise,75,241,8049.78,2414.934,cash,diesel,28.15,7.1,361.88,36.188,10,Stanley Blundon,manager,18,Manchester
+88,29-03-2022,88,Olivie O'Tierney,sfelstead2f@businesswire.com,88,Maps & Travel Guides,General Merchandise,38,338,2282.4,684.72,cash,regular,20.95,8.87,317.89,31.789,8,Noelani Mathewes,cashier,11,Liverpool
+89,30-03-2022,89,Valentino Minthorpe,rodegaard2g@nba.com,89,Sunglasses,General Merchandise,85,421,4596.82,1379.046,credit card,regular,42.32,6.16,382.49,38.249,5,Velma Doog,attendant,11,Leicester
+90,31-03-2022,90,Jack Pinilla,btemplar2h@wisc.edu,90,Gloves,General Merchandise,95,729,8511.45,2553.435,cash,regular,42.37,8.58,463.01,46.301,8,Jedd Duell,manager,1,Worthing
+91,01-04-2022,91,Lutero McCarle,sgerold2i@ucoz.ru,91,Engine Oil,Automotive,49,959,7435.46,2230.638,debit card,diesel,36.51,4.88,313.05,31.305,3,Ailis Knuckles,manager,15,Coventry
+92,02-04-2022,92,Thea Sanpere,cbing2j@godaddy.com,92,Brake Fluid,Automotive,58,477,9649.5,2894.85,cash,premium,45.87,9.12,273.77,27.377,4,Kathi Binch,cashier,20,Belfast
+93,03-04-2022,93,Boonie Peckham,npound2k@microsoft.com,93,Coolant,Automotive,74,151,5047.11,1514.133,credit card,diesel,41.96,3.9,20.7,2.07,5,Hale Roffe,attendant,11,Bradford
+94,04-04-2022,94,Ira Bispham,foloinn2l@naver.com,94,Windshield Washer Fluid,Automotive,80,992,5842.56,1752.768,cash,premium,25.65,9.74,497.56,49.756,10,Noel Hugin,manager,12,Derby
+95,05-04-2022,95,Corrie Von Der Empten,acardall2m@nydailynews.com,95,Car Tyre Inflator,Automotive,18,391,2701.72,810.516,credit card,premium,6.57,6.22,59.8,5.98,4,Ernestine Kennagh,attendant,20,Plymouth
+96,06-04-2022,96,Martguerita Banes,fdavage2n@ebay.com,96,Car Battery,Automotive,36,456,3146.91,944.073,credit card,diesel,47.36,1.18,93.65,9.365,2,Aguie Berthomier,attendant,5,Westminster
+97,07-04-2022,97,Aubine Burbidge,lcoltart2o@amazon.co.jp,97,Car Air Freshener,Automotive Accessories,15,291,3559.75,1067.925,credit card,diesel,2,9.56,320.4,32.04,8,Stanley Blundon,cashier,15,Wolverhampton
+98,08-04-2022,98,Mendy Dupree,dribeiro2p@biglobe.ne.jp,98,Snacks (Chips),Food & Beverages,83,606,4763.23,1428.969,credit card,premium,45.05,7.06,246.51,24.651,10,Noelani Mathewes,attendant,12,Northampton
+99,09-04-2022,99,Ralph Gernier,ddunsmore2q@blogspot.com,99,Soft Drinks,Food & Beverages,39,864,8198.34,2459.502,cash,regular,20.63,3.58,483.1,48.31,9,Velma Doog,manager,14,Norwich
+100,10-04-2022,100,Brandise Capron,mstickney2r@cam.ac.uk,100,Bottled Water,Food & Beverages,57,619,8482.56,2544.768,cash,diesel,22.56,6.42,365.81,36.581,5,Jedd Duell,manager,6,Luton
+101,11-04-2022,101,Chic Ghiroldi,apilipyak2s@qq.com,101,Coffee,Food & Beverages,11,796,6578.96,1973.688,debit card,regular,29.87,9.54,180.01,18.001,7,Ailis Knuckles,cashier,3,London
+102,12-04-2022,102,Arley Brookzie,alangfield2t@barnesandnoble.com,102,Sandwiches,Food & Beverages,21,446,9885.5,2965.65,cash,regular,36.07,9.6,95.45,9.545,1,Kathi Binch,attendant,15,Birmingham
+103,13-04-2022,103,Boyce Pedel,gtrail2u@jugem.jp,103,Chocolate Bars,Food & Beverages,78,271,6222.57,1866.771,cash,regular,32.33,4.94,67.93,6.793,6,Hale Roffe,attendant,7,Portsmouth
+104,14-04-2022,104,Ingamar Cashley,fbroek2v@list-manage.com,104,Energy Drinks,Food & Beverages,35,161,8651.43,2595.429,credit card,regular,30.19,3.73,353.05,35.305,10,Noel Hugin,cashier,19,Southampton
+105,15-04-2022,105,Konstanze Ruddock,paleksich2w@printfriendly.com,105,Ice Cream,Food & Beverages,59,345,3212.53,963.759,credit card,diesel,27.66,7.08,405.76,40.576,7,Ernestine Kennagh,cashier,12,Nottingham
+106,16-04-2022,106,Glad Girdler,dsokill2x@alexa.com,106,Biscuits,Food & Beverages,75,525,3726.53,1117.959,cash,diesel,42.9,6.98,268.32,26.832,8,Aguie Berthomier,attendant,14,Bristol
+107,17-04-2022,107,Page McLennan,csibley2y@prweb.com,107,Instant Noodles,Food & Beverages,82,934,5036.44,1510.932,cash,diesel,15.43,7.11,423.01,42.301,2,Stanley Blundon,attendant,12,Manchester
+108,18-04-2022,108,Susy Cheater,amerioth2z@networkadvertising.org,108,Cigarettes,Tobacco,51,614,2618.71,785.613,credit card,regular,23.1,6.74,339.77,33.977,6,Noelani Mathewes,attendant,20,Liverpool
+109,19-04-2022,109,Freddy Stockwell,igulliford30@delicious.com,109,Cigar,Tobacco,52,693,9585.47,2875.641,debit card,regular,3.87,9.57,346.84,34.684,4,Velma Doog,manager,18,Leicester
+110,20-04-2022,110,Harriot Dewis,cfilipson31@rambler.ru,110,Mobile Phone Charger,Electronics,97,146,5908.75,1772.625,cash,diesel,31.87,9.62,331.86,33.186,2,Jedd Duell,attendant,6,Worthing
+111,21-04-2022,111,Holly Clawe,ccadany32@godaddy.com,111,Power Bank,Electronics,96,836,3765.54,1129.662,debit card,premium,40.36,7.17,368.71,36.871,10,Ailis Knuckles,attendant,7,Coventry
+112,22-04-2022,112,Purcell Oswal,rsackey33@php.net,112,USB Cable,Electronics,48,210,6599.14,1979.742,cash,regular,5.2,9.76,390.23,39.023,6,Kathi Binch,cashier,1,Belfast
+113,23-04-2022,113,Aleen Moreby,dmizzi34@epa.gov,113,Car Wash Token,Services,68,825,4661.71,1398.513,cash,premium,1.05,1.37,195.44,19.544,10,Hale Roffe,manager,9,Bradford
+114,24-04-2022,114,Anabel Elby,achawner35@usda.gov,114,Lottery Tickets,Services,57,799,165.54,49.662,credit card,regular,15.48,9.52,462.79,46.279,5,Noel Hugin,attendant,13,Derby
+115,25-04-2022,115,Silvio Goch,jgosnoll36@ehow.com,115,First Aid Kit,Safety,58,314,1326.8,398.04,credit card,diesel,28.81,8.75,227.31,22.731,4,Ernestine Kennagh,manager,1,Plymouth
+116,26-04-2022,116,Shermy Creech,wvasyutkin37@amazon.co.uk,116,Fire Extinguisher,Safety,87,834,9786.47,2935.941,cash,premium,15.12,6.6,243.64,24.364,1,Aguie Berthomier,manager,7,Westminster
+117,27-04-2022,117,Nessie Howey,chandforth38@loc.gov,117,Umbrella,General Merchandise,11,787,4954.13,1486.239,credit card,regular,25.12,8.27,15.73,1.573,3,Stanley Blundon,manager,20,Wolverhampton
+118,28-04-2022,118,Nichol Redpath,mtinan39@gizmodo.com,118,Maps & Travel Guides,General Merchandise,16,304,3135.43,940.629,debit card,premium,43.19,2.95,426.9,42.69,7,Noelani Mathewes,attendant,16,Northampton
+119,29-04-2022,119,Elsie Jamot,bwarratt3a@smh.com.au,119,Sunglasses,General Merchandise,69,636,2090.92,627.276,cash,premium,3.7,2.02,146.75,14.675,1,Velma Doog,cashier,6,Norwich
+120,30-04-2022,120,Addy Larder,bgildea3b@google.com.hk,120,Gloves,General Merchandise,57,375,2722.16,816.648,credit card,diesel,45.18,6.71,261.19,26.119,7,Jedd Duell,cashier,5,Luton
+121,01-05-2022,121,Giorgia Stirman,dparlour3c@feedburner.com,121,Engine Oil,Automotive,44,120,2547.37,764.211,debit card,regular,28.88,1.52,480.38,48.038,1,Ailis Knuckles,manager,12,London
+122,02-05-2022,122,Malvina Wakeley,dmcturlough3d@aol.com,122,Brake Fluid,Automotive,62,539,6331.19,1899.357,credit card,diesel,44.9,4.44,195.59,19.559,5,Kathi Binch,attendant,4,Birmingham
+123,03-05-2022,123,Robbie Kinsman,lwillwood3e@gov.uk,123,Coolant,Automotive,62,686,7663.7,2299.11,cash,regular,39.35,6.67,117.63,11.763,2,Hale Roffe,attendant,16,Portsmouth
+124,04-05-2022,124,Even Sharphouse,jlacoste3f@about.com,124,Windshield Washer Fluid,Automotive,60,693,4617.07,1385.121,credit card,diesel,4.53,7.37,70.11,7.011,5,Noel Hugin,attendant,5,Southampton
+125,05-05-2022,125,Averell Chalfant,bconybear3g@netlog.com,125,Car Tyre Inflator,Automotive,45,452,9891.52,2967.456,credit card,diesel,34.15,6.38,389.64,38.964,8,Ernestine Kennagh,cashier,12,Nottingham
+126,06-05-2022,126,Joshua Copeman,jcroshaw3h@pcworld.com,126,Car Battery,Automotive,76,510,1180.01,354.003,credit card,diesel,5.35,3.64,199.04,19.904,5,Aguie Berthomier,attendant,10,Bristol
+127,07-05-2022,127,Susanne Anthoney,dhuxstep3i@youtube.com,127,Car Air Freshener,Automotive Accessories,86,403,9661.95,2898.585,credit card,premium,15.79,8.96,87.81,8.781,2,Stanley Blundon,cashier,5,Manchester
+128,08-05-2022,128,Isidora Prazer,nmiddleweek3j@seattletimes.com,128,Snacks (Chips),Food & Beverages,78,158,3909.91,1172.973,cash,regular,35.66,1.46,484.93,48.493,2,Noelani Mathewes,attendant,17,Liverpool
+129,09-05-2022,129,Cori Casassa,pcritten3k@live.com,129,Soft Drinks,Food & Beverages,81,993,6339.09,1901.727,debit card,regular,24.97,1.12,234.03,23.403,6,Velma Doog,manager,7,Leicester
+130,10-05-2022,130,Adelbert Sussems,ychartre3l@surveymonkey.com,130,Bottled Water,Food & Beverages,17,290,1660.85,498.255,cash,diesel,23.19,8.08,86.64,8.664,10,Jedd Duell,attendant,7,Worthing
+131,11-05-2022,131,Ezekiel Fossick,fbarcke3m@lycos.com,131,Coffee,Food & Beverages,99,352,3791.93,1137.579,cash,regular,12.53,1.68,57.46,5.746,10,Ailis Knuckles,cashier,13,Coventry
+132,12-05-2022,132,Alaine Budleigh,mtitterrell3n@nps.gov,132,Sandwiches,Food & Beverages,86,993,8032.16,2409.648,cash,premium,8.43,1.35,340.92,34.092,9,Kathi Binch,cashier,2,Belfast
+133,13-05-2022,133,Hayden Massei,mstroband3o@java.com,133,Chocolate Bars,Food & Beverages,75,934,8398.15,2519.445,credit card,premium,40.43,9.36,386.43,38.643,2,Hale Roffe,attendant,17,Bradford
+134,14-05-2022,134,Clare Gilbee,zbolstridge3p@cbsnews.com,134,Energy Drinks,Food & Beverages,1,632,2894.85,868.455,debit card,regular,25.3,1.41,211.54,21.154,1,Noel Hugin,manager,17,Derby
+135,15-05-2022,135,Salomone Crosskell,aknutton3q@answers.com,135,Ice Cream,Food & Beverages,68,799,7506.56,2251.968,credit card,regular,36.66,8.37,371.1,37.11,9,Ernestine Kennagh,attendant,17,Plymouth
+136,16-05-2022,136,Terrie Gilding,dveschambre3r@discovery.com,136,Biscuits,Food & Beverages,85,711,4437.52,1331.256,debit card,diesel,5.54,3.92,342.73,34.273,10,Aguie Berthomier,manager,19,Westminster
+137,17-05-2022,137,Wilfrid Dran,vsnelgrove3s@si.edu,137,Instant Noodles,Food & Beverages,50,981,2496.08,748.824,credit card,premium,34.3,7.52,116.09,11.609,9,Stanley Blundon,attendant,17,Wolverhampton
+138,18-05-2022,138,Shandy Pflieger,gsimonassi3t@hostgator.com,138,Cigarettes,Tobacco,26,272,2194.87,658.461,credit card,diesel,10.87,3.14,494.11,49.411,4,Noelani Mathewes,attendant,5,Northampton
+139,19-05-2022,139,Sunshine Pohling,mchesterfield3u@odnoklassniki.ru,139,Cigar,Tobacco,57,175,251.82,75.546,credit card,regular,44.79,4.21,450.46,45.046,9,Velma Doog,attendant,6,Norwich
+140,20-05-2022,140,Alika Isham,dkenright3v@slate.com,140,Mobile Phone Charger,Electronics,31,397,8036.94,2411.082,debit card,diesel,29.95,8.55,359.95,35.995,2,Jedd Duell,attendant,11,Luton
+141,21-05-2022,141,Adrian Skehens,ryeaman3w@time.com,141,Power Bank,Electronics,77,520,7225.11,2167.533,cash,premium,42.3,6.77,132.4,13.24,5,Ailis Knuckles,attendant,10,London
+142,22-05-2022,142,Gabriellia Wort,elukovic3x@baidu.com,142,USB Cable,Electronics,28,787,5592.84,1677.852,credit card,diesel,34.11,4.67,348.71,34.871,4,Kathi Binch,cashier,10,Birmingham
+143,23-05-2022,143,Alverta Bowater,lcawthron3y@prlog.org,143,Car Wash Token,Services,60,742,5198.9,1559.67,cash,diesel,3.69,5.11,306.69,30.669,4,Hale Roffe,cashier,5,Portsmouth
+144,24-05-2022,144,Shawnee Mongain,sevett3z@dyndns.org,144,Lottery Tickets,Services,52,804,8968.06,2690.418,debit card,premium,43.59,6.87,65.39,6.539,7,Noel Hugin,manager,4,Southampton
+145,25-05-2022,145,Kati Wigginton,rmarkl40@apache.org,145,First Aid Kit,Safety,6,667,158.2,47.46,credit card,premium,35.13,5.49,320.95,32.095,10,Ernestine Kennagh,cashier,5,Nottingham
+146,26-05-2022,146,Hesther Nesbitt,mbeachem41@europa.eu,146,Fire Extinguisher,Safety,89,831,2490.72,747.216,credit card,diesel,17.37,5.1,64.81,6.481,3,Aguie Berthomier,manager,5,Bristol
+147,27-05-2022,147,Harri Isacq,pfrayling42@mit.edu,147,Umbrella,General Merchandise,99,311,9414.85,2824.455,cash,regular,43.85,4.33,420.02,42.002,7,Stanley Blundon,manager,10,Manchester
+148,28-05-2022,148,Kean Breed,rsamways43@toplist.cz,148,Maps & Travel Guides,General Merchandise,80,422,1457.28,437.184,cash,diesel,29.4,6.16,115.4,11.54,3,Noelani Mathewes,cashier,10,Liverpool
+149,29-05-2022,149,Marlee Bonaire,adurnian44@senate.gov,149,Sunglasses,General Merchandise,70,119,8623.16,2586.948,credit card,premium,36.75,9.34,360.97,36.097,9,Velma Doog,cashier,5,Leicester
+150,30-05-2022,150,Alecia Dwelly,sgrimster45@delicious.com,150,Gloves,General Merchandise,69,991,8828.31,2648.493,cash,premium,4.71,4.55,174.88,17.488,1,Jedd Duell,attendant,9,Worthing
+151,31-05-2022,151,Katalin Poulden,kpennells46@princeton.edu,151,Engine Oil,Automotive,12,538,7403.82,2221.146,credit card,regular,14.84,9,417.04,41.704,10,Ailis Knuckles,manager,3,Coventry
+152,01-06-2022,152,Suzann Stother,osaipy47@chronoengine.com,152,Brake Fluid,Automotive,15,413,8995.69,2698.707,debit card,diesel,8.05,4.38,236.74,23.674,5,Kathi Binch,cashier,13,Belfast
+153,02-06-2022,153,Blanca Skettles,lkingston48@hugedomains.com,153,Coolant,Automotive,89,636,2342.66,702.798,credit card,premium,42.07,3.66,37.31,3.731,2,Hale Roffe,cashier,14,Bradford
+154,03-06-2022,154,Blaine Sutor,mdracey49@opera.com,154,Windshield Washer Fluid,Automotive,44,915,4032.45,1209.735,cash,regular,10.9,1.14,53.41,5.341,8,Noel Hugin,cashier,6,Derby
+155,04-06-2022,155,Beauregard De Witt,dminchinton4a@shop-pro.jp,155,Car Tyre Inflator,Automotive,86,504,4905.68,1471.704,debit card,diesel,45.37,2.03,494.73,49.473,1,Ernestine Kennagh,manager,4,Plymouth
+156,05-06-2022,156,Hasheem Noods,ydevers4b@hud.gov,156,Car Battery,Automotive,100,289,3760.67,1128.201,cash,diesel,16.21,7.62,381.02,38.102,6,Aguie Berthomier,cashier,6,Westminster
+157,06-06-2022,157,Lucien Blueman,luphill4c@google.ru,157,Car Air Freshener,Automotive Accessories,71,963,2341.07,702.321,credit card,premium,11.57,3.14,383.01,38.301,3,Stanley Blundon,attendant,2,Wolverhampton
+158,07-06-2022,158,Analise Origan,ncallam4d@craigslist.org,158,Snacks (Chips),Food & Beverages,94,803,9002.2,2700.66,debit card,premium,23.95,9.91,479.82,47.982,4,Noelani Mathewes,cashier,18,Northampton
+159,08-06-2022,159,Constantin Deschelle,mroelofsen4e@admin.ch,159,Soft Drinks,Food & Beverages,40,368,6241.64,1872.492,credit card,diesel,31.52,1.42,90.58,9.058,8,Velma Doog,manager,6,Norwich
+160,09-06-2022,160,Leone Suddaby,sickowicz4f@eepurl.com,160,Bottled Water,Food & Beverages,45,981,7270.98,2181.294,credit card,diesel,19.73,9.02,227.9,22.79,6,Jedd Duell,attendant,7,Luton
+161,10-06-2022,161,Gerrard Leffek,pbiss4g@twitter.com,161,Coffee,Food & Beverages,6,935,4456.64,1336.992,cash,diesel,36.82,5.1,313.36,31.336,8,Ailis Knuckles,attendant,2,London
+162,11-06-2022,162,Jeralee Pickless,spaley4h@webeden.co.uk,162,Sandwiches,Food & Beverages,56,880,5057.85,1517.355,credit card,regular,4.66,2.83,99.3,9.93,8,Kathi Binch,attendant,9,Birmingham
+163,12-06-2022,163,Fedora Abadam,jhightown4i@pbs.org,163,Chocolate Bars,Food & Beverages,18,976,2122.18,636.654,credit card,regular,26.53,4.98,453.46,45.346,3,Hale Roffe,attendant,17,Portsmouth
+164,13-06-2022,164,Bartram Pecha,tosanne4j@umn.edu,164,Energy Drinks,Food & Beverages,40,907,1384,415.2,credit card,diesel,46.37,4.09,465.92,46.592,4,Noel Hugin,cashier,15,Southampton
+165,14-06-2022,165,Kacey Chasemore,ialfwy4k@de.vu,165,Ice Cream,Food & Beverages,86,603,4531.12,1359.336,credit card,regular,18.42,8.62,423.36,42.336,10,Ernestine Kennagh,cashier,18,Nottingham
+166,15-06-2022,166,Phyllida Bynold,etegeller4l@yolasite.com,166,Biscuits,Food & Beverages,77,628,1432.89,429.867,cash,diesel,36.45,3.59,300.25,30.025,10,Aguie Berthomier,manager,6,Bristol
+167,16-06-2022,167,Rosaleen Vanini,mgoom4m@businesswire.com,167,Instant Noodles,Food & Beverages,83,869,2061.94,618.582,cash,diesel,28.33,8.87,46.09,4.609,6,Stanley Blundon,attendant,7,Manchester
+168,17-06-2022,168,Berny Shewry,lborgbartolo4n@cocolog-nifty.com,168,Cigarettes,Tobacco,34,995,1997.77,599.331,cash,premium,38.61,3.41,384.13,38.413,4,Noelani Mathewes,manager,20,Liverpool
+169,18-06-2022,169,Sharlene Tabrett,cwhye4o@senate.gov,169,Cigar,Tobacco,44,653,5838.9,1751.67,cash,regular,29.12,3.26,387.72,38.772,10,Velma Doog,attendant,16,Leicester
+170,19-06-2022,170,Fiann Heritege,rwill4p@nature.com,170,Mobile Phone Charger,Electronics,89,974,3817.24,1145.172,debit card,diesel,29.92,6.21,45.94,4.594,5,Jedd Duell,cashier,3,Worthing
+171,20-06-2022,171,Neils Camellini,mkimbling4q@apache.org,171,Power Bank,Electronics,70,686,990.03,297.009,cash,regular,10.66,2.11,384.59,38.459,6,Ailis Knuckles,attendant,5,Coventry
+172,21-06-2022,172,Horace McGarrie,dlittler4r@hubpages.com,172,USB Cable,Electronics,9,578,9095.95,2728.785,credit card,premium,17.22,5.62,271.14,27.114,10,Kathi Binch,attendant,5,Belfast
+173,22-06-2022,173,Tasia Matevosian,kmichal4s@marriott.com,173,Car Wash Token,Services,14,468,5650.88,1695.264,credit card,diesel,27.72,5.96,176.03,17.603,1,Hale Roffe,cashier,13,Bradford
+174,23-06-2022,174,Bartie Kenwin,dwhatley4t@github.io,174,Lottery Tickets,Services,53,906,6998.86,2099.658,debit card,regular,28.37,1.58,67.58,6.758,3,Noel Hugin,manager,11,Derby
+175,24-06-2022,175,Diarmid Murdy,cphilliskirk4u@themeforest.net,175,First Aid Kit,Safety,40,521,6861.91,2058.573,credit card,regular,40.46,8.99,34.93,3.493,9,Ernestine Kennagh,manager,8,Plymouth
+176,25-06-2022,176,Mirilla Reveley,sedwin4v@answers.com,176,Fire Extinguisher,Safety,92,507,9407.72,2822.316,cash,regular,33.13,4.7,10.31,1.031,6,Aguie Berthomier,manager,17,Westminster
+177,26-06-2022,177,Greer Aubrey,fwelsby4w@vkontakte.ru,177,Umbrella,General Merchandise,16,175,8497.2,2549.16,cash,premium,35.14,8.77,87.71,8.771,7,Stanley Blundon,manager,15,Wolverhampton
+178,27-06-2022,178,Fayre de Mullett,tkondrat4x@gnu.org,178,Maps & Travel Guides,General Merchandise,44,459,6755.93,2026.779,cash,diesel,24.62,4.86,198.63,19.863,3,Noelani Mathewes,cashier,6,Northampton
+179,28-06-2022,179,Mab Simmers,osearson4y@163.com,179,Sunglasses,General Merchandise,6,813,5587.11,1676.133,cash,premium,17.39,4.26,199.02,19.902,2,Velma Doog,attendant,2,Norwich
+180,29-06-2022,180,Benoite Abys,bspeechly4z@whitehouse.gov,180,Gloves,General Merchandise,69,317,5476.09,1642.827,credit card,premium,13.33,2.2,118.9,11.89,7,Jedd Duell,cashier,12,Luton
+181,30-06-2022,181,Page Wilderspoon,cthackeray50@shareasale.com,181,Engine Oil,Automotive,74,860,1466.53,439.959,cash,regular,33.08,3.08,304.27,30.427,3,Ailis Knuckles,attendant,9,London
+182,01-07-2022,182,Asher Dowty,svella51@is.gd,182,Brake Fluid,Automotive,5,862,7720.59,2316.177,debit card,regular,13.62,5.58,448.47,44.847,2,Kathi Binch,manager,19,Birmingham
+183,02-07-2022,183,Hoebart Mooring,hswatridge52@fc2.com,183,Coolant,Automotive,75,636,2652.01,795.603,cash,diesel,37.33,4.09,363.39,36.339,10,Hale Roffe,cashier,4,Portsmouth
+184,03-07-2022,184,Brittaney Fellgate,abroadstock53@etsy.com,184,Windshield Washer Fluid,Automotive,96,670,9585.44,2875.632,credit card,premium,14.34,9.49,33.9,3.39,3,Noel Hugin,attendant,15,Southampton
+185,04-07-2022,185,Herschel Moseby,ddumbarton54@cargocollective.com,185,Car Tyre Inflator,Automotive,65,359,1637.07,491.121,credit card,premium,46.39,6.63,203.52,20.352,7,Ernestine Kennagh,manager,11,Nottingham
+186,05-07-2022,186,Jervis Collete,eepine55@wikispaces.com,186,Car Battery,Automotive,88,948,5727.83,1718.349,credit card,regular,43.78,1.93,64.87,6.487,4,Aguie Berthomier,manager,7,Bristol
+187,06-07-2022,187,Nikos Antunes,hleedal56@cargocollective.com,187,Car Air Freshener,Automotive Accessories,82,779,8098.65,2429.595,cash,diesel,19.35,4.33,45.63,4.563,10,Stanley Blundon,attendant,19,Manchester
+188,07-07-2022,188,Clarisse Docwra,gborland57@cocolog-nifty.com,188,Snacks (Chips),Food & Beverages,81,796,8778.02,2633.406,debit card,regular,42.09,1.97,266.82,26.682,10,Noelani Mathewes,attendant,7,Liverpool
+189,08-07-2022,189,Avrom Child,kbeddon58@sun.com,189,Soft Drinks,Food & Beverages,52,707,9499.64,2849.892,cash,premium,25.41,8.19,92.66,9.266,10,Velma Doog,cashier,18,Leicester
+190,09-07-2022,190,Junina Doorly,tpenbarthy59@fda.gov,190,Bottled Water,Food & Beverages,88,294,7185.09,2155.527,credit card,diesel,44.86,4.16,205.05,20.505,1,Jedd Duell,manager,2,Worthing
+191,10-07-2022,191,Emelen Choldcroft,gslisby5a@weather.com,191,Coffee,Food & Beverages,82,425,9133.48,2740.044,credit card,regular,28.49,1.43,99.85,9.985,8,Ailis Knuckles,attendant,15,Coventry
+192,11-07-2022,192,Fanechka Rosenstein,mcakes5b@npr.org,192,Sandwiches,Food & Beverages,61,125,2974.41,892.323,cash,diesel,17.72,7.17,49.43,4.943,9,Kathi Binch,cashier,9,Belfast
+193,12-07-2022,193,Claudie Guidera,cmeers5c@vistaprint.com,193,Chocolate Bars,Food & Beverages,36,431,2297.07,689.121,credit card,premium,34.62,7.62,247.94,24.794,5,Hale Roffe,attendant,6,Bradford
+194,13-07-2022,194,Nat Webland,jschreiner5d@ebay.co.uk,194,Energy Drinks,Food & Beverages,60,586,6443.49,1933.047,debit card,premium,36.87,7.1,170.72,17.072,4,Noel Hugin,manager,12,Derby
+195,14-07-2022,195,Darbee Lidgley,aculpin5e@xing.com,195,Ice Cream,Food & Beverages,48,781,3536.77,1061.031,credit card,diesel,8.37,2.75,409.34,40.934,8,Ernestine Kennagh,attendant,15,Plymouth
+196,15-07-2022,196,Eleonora Volcker,kcecchi5f@nasa.gov,196,Biscuits,Food & Beverages,31,739,4787.22,1436.166,credit card,diesel,4.52,1.01,364.81,36.481,1,Aguie Berthomier,manager,5,Westminster
+197,16-07-2022,197,Rozanna Di Carlo,dzuann5g@wiley.com,197,Instant Noodles,Food & Beverages,57,351,4124.38,1237.314,credit card,diesel,45.25,6.38,477.04,47.704,1,Stanley Blundon,manager,12,Wolverhampton
+198,17-07-2022,198,Lew O'Hollegan,cbattleson5h@wix.com,198,Cigarettes,Tobacco,11,238,9268.44,2780.532,credit card,regular,10.59,2.91,44.48,4.448,5,Noelani Mathewes,cashier,18,Northampton
+199,18-07-2022,199,Leda Sheehan,rpien5i@rambler.ru,199,Cigar,Tobacco,9,459,2854.15,856.245,cash,diesel,44.62,7.83,314.02,31.402,1,Velma Doog,cashier,1,Norwich
+200,19-07-2022,200,Bonnibelle Bruyett,ekelbie5j@instagram.com,200,Mobile Phone Charger,Electronics,22,539,9881.19,2964.357,credit card,regular,25.32,2.45,243.73,24.373,4,Jedd Duell,attendant,14,Luton
+201,20-07-2022,201,Ransom Lahy,rsultan5k@gravatar.com,201,Power Bank,Electronics,58,913,1889.08,566.724,credit card,regular,42.65,9.06,340.56,34.056,7,Ailis Knuckles,manager,9,London
+202,21-07-2022,202,David Scroggie,fpetruk5l@sina.com.cn,202,USB Cable,Electronics,47,844,2907.66,872.298,credit card,premium,38.64,2.24,266.03,26.603,8,Kathi Binch,cashier,17,Birmingham
+203,22-07-2022,203,Linoel McArd,nmconie5m@e-recht24.de,203,Car Wash Token,Services,80,742,8669.05,2600.715,credit card,premium,38.98,3.77,445.3,44.53,9,Hale Roffe,attendant,14,Portsmouth
+204,23-07-2022,204,Zsazsa De Carolis,bdanshin5n@istockphoto.com,204,Lottery Tickets,Services,24,982,9628.27,2888.481,cash,premium,25.82,6.11,222.73,22.273,2,Noel Hugin,manager,15,Southampton
+205,24-07-2022,205,Mona Cheavin,abarock5o@delicious.com,205,First Aid Kit,Safety,87,791,6887.58,2066.274,credit card,diesel,5.71,6.51,379.16,37.916,4,Ernestine Kennagh,cashier,7,Nottingham
+206,25-07-2022,206,Gertrude Bingell,emulqueen5p@typepad.com,206,Fire Extinguisher,Safety,45,526,4202,1260.6,cash,regular,15.02,6.67,154.72,15.472,4,Aguie Berthomier,manager,1,Bristol
+207,26-07-2022,207,Wain Babington,psottell5q@chron.com,207,Umbrella,General Merchandise,13,705,6977.68,2093.304,cash,diesel,28.64,5.55,416.2,41.62,10,Stanley Blundon,cashier,8,Manchester
+208,27-07-2022,208,Gerhardine Bartozzi,gdudley5r@archive.org,208,Maps & Travel Guides,General Merchandise,39,150,1434.74,430.422,cash,regular,49.65,6.05,307.82,30.782,6,Noelani Mathewes,manager,3,Liverpool
+209,28-07-2022,209,Rosy Mallall,lschwanden5s@alibaba.com,209,Sunglasses,General Merchandise,3,856,7166.95,2150.085,cash,premium,24.33,1.73,188.05,18.805,8,Velma Doog,manager,19,Leicester
+210,29-07-2022,210,Jacobo Gilford,bedyson5t@nbcnews.com,210,Gloves,General Merchandise,46,721,5702.45,1710.735,cash,regular,6.75,2.35,335.2,33.52,10,Jedd Duell,manager,14,Worthing
+211,30-07-2022,211,Shalna Ticic,aaizikov5u@opensource.org,211,Engine Oil,Automotive,97,818,6982.63,2094.789,debit card,diesel,21.54,7,212.25,21.225,5,Ailis Knuckles,manager,17,Coventry
+212,31-07-2022,212,Floris Bener,kmccluney5v@ed.gov,212,Brake Fluid,Automotive,85,634,8113.56,2434.068,credit card,regular,14.22,4.93,331.16,33.116,3,Kathi Binch,manager,3,Belfast
+213,01-08-2022,213,Woodrow Schach,ttrudgian5w@scientificamerican.com,213,Coolant,Automotive,32,832,9056.78,2717.034,debit card,premium,10.85,1.96,284.01,28.401,3,Hale Roffe,manager,10,Bradford
+214,02-08-2022,214,Laetitia Skinley,rborley5x@bbc.co.uk,214,Windshield Washer Fluid,Automotive,38,124,2126.62,637.986,cash,regular,6.99,8.03,35.47,3.547,4,Noel Hugin,manager,17,Derby
+215,03-08-2022,215,Cori Cordaroy,rmacgruer5y@weather.com,215,Car Tyre Inflator,Automotive,86,800,4744.12,1423.236,credit card,diesel,24.32,3.85,196.84,19.684,3,Ernestine Kennagh,attendant,18,Plymouth
+216,04-08-2022,216,Aindrea Towler,eneeves5z@foxnews.com,216,Car Battery,Automotive,99,218,3865.1,1159.53,debit card,diesel,48.14,1.13,333.93,33.393,8,Aguie Berthomier,cashier,14,Westminster
+217,05-08-2022,217,Drucill Jenne,kloch60@example.com,217,Car Air Freshener,Automotive Accessories,99,344,4723.22,1416.966,credit card,regular,28.95,4.14,467.4,46.74,5,Stanley Blundon,attendant,6,Wolverhampton
+218,06-08-2022,218,Teodoro Hymer,apinchback61@pen.io,218,Snacks (Chips),Food & Beverages,68,938,7045.09,2113.527,credit card,regular,1.93,4.41,322.97,32.297,7,Noelani Mathewes,manager,19,Northampton
+219,07-08-2022,219,Helenelizabeth Speck,ajessop62@google.pl,219,Soft Drinks,Food & Beverages,77,384,9611.47,2883.441,cash,regular,5.7,3.1,385.44,38.544,2,Velma Doog,manager,1,Norwich
+220,08-08-2022,220,Zara Callar,tpolotti63@ihg.com,220,Bottled Water,Food & Beverages,70,831,2424.43,727.329,debit card,diesel,21.58,1.35,445.63,44.563,5,Jedd Duell,cashier,9,Luton
+221,09-08-2022,221,Grayce Yurukhin,bhousbey64@webnode.com,221,Coffee,Food & Beverages,19,465,6080.55,1824.165,debit card,regular,27.94,2.21,27.37,2.737,5,Ailis Knuckles,attendant,6,London
+222,10-08-2022,222,Riki Pauleit,rrubinowicz65@chron.com,222,Sandwiches,Food & Beverages,67,998,52.93,15.879,cash,diesel,10.11,4.35,112.23,11.223,6,Kathi Binch,manager,10,Birmingham
+223,11-08-2022,223,Charissa Gilli,dveld66@icio.us,223,Chocolate Bars,Food & Beverages,69,634,5557.98,1667.394,credit card,regular,47.9,3.76,359.11,35.911,8,Hale Roffe,attendant,20,Portsmouth
+224,12-08-2022,224,Ellissa Di Franceschi,gwardesworth67@fc2.com,224,Energy Drinks,Food & Beverages,17,807,976.79,293.037,debit card,diesel,5.58,3.09,212.37,21.237,6,Noel Hugin,manager,11,Southampton
+225,13-08-2022,225,Ainsley Moreinu,bcolbrun68@earthlink.net,225,Ice Cream,Food & Beverages,50,632,40.8,12.24,debit card,premium,38.63,6.75,350.45,35.045,1,Ernestine Kennagh,attendant,15,Nottingham
+226,14-08-2022,226,Sigismundo Antonov,jpriddie69@icq.com,226,Biscuits,Food & Beverages,93,305,9292.87,2787.861,debit card,premium,30.73,3.78,194.86,19.486,1,Aguie Berthomier,cashier,19,Bristol
+227,15-08-2022,227,Koo Sine,nvaun6a@scribd.com,227,Instant Noodles,Food & Beverages,62,212,897.56,269.268,cash,diesel,49.8,6.98,435.67,43.567,8,Stanley Blundon,cashier,3,Manchester
+228,16-08-2022,228,Dorelle Duckers,amcmurthy6b@newsvine.com,228,Cigarettes,Tobacco,52,426,3257.15,977.145,credit card,premium,21.27,8.04,474.96,47.496,4,Noelani Mathewes,manager,15,Liverpool
+229,17-08-2022,229,Lauralee Stroban,dstaunton6c@a8.net,229,Cigar,Tobacco,87,432,9201.69,2760.507,debit card,premium,19.86,3.73,22.92,2.292,1,Velma Doog,cashier,16,Leicester
+230,18-08-2022,230,Gabe Agus,csuttaby6d@bluehost.com,230,Mobile Phone Charger,Electronics,54,656,4522.76,1356.828,cash,regular,39.71,4.1,454.75,45.475,1,Jedd Duell,attendant,5,Worthing
+231,19-08-2022,231,Jacob Kiddle,dknight6e@wikia.com,231,Power Bank,Electronics,95,810,7606.18,2281.854,debit card,regular,39.25,5.49,223.8,22.38,2,Ailis Knuckles,cashier,17,Coventry
+232,20-08-2022,232,Caroljean Verheijden,bfawkes6f@oaic.gov.au,232,USB Cable,Electronics,60,203,4848.19,1454.457,debit card,diesel,28.32,2.47,110.81,11.081,6,Kathi Binch,cashier,1,Belfast
+233,21-08-2022,233,Scotty Hugill,bstothart6g@uiuc.edu,233,Car Wash Token,Services,89,771,2389.91,716.973,cash,diesel,44.78,9.78,259.03,25.903,3,Hale Roffe,attendant,4,Bradford
+234,22-08-2022,234,Barnett Flatt,yhofner6h@cisco.com,234,Lottery Tickets,Services,2,929,4120.5,1236.15,debit card,diesel,32.95,7.91,161.86,16.186,5,Noel Hugin,manager,20,Derby
+235,23-08-2022,235,Bel Pepper,emeadus6i@jalbum.net,235,First Aid Kit,Safety,80,624,2584.4,775.32,debit card,premium,2.26,6.24,151.29,15.129,10,Ernestine Kennagh,attendant,15,Plymouth
+236,24-08-2022,236,Cornell Pulteneye,dbottom6j@sphinn.com,236,Fire Extinguisher,Safety,68,495,1663.8,499.14,debit card,regular,14.62,4.06,228.75,22.875,2,Aguie Berthomier,manager,17,Westminster
+237,25-08-2022,237,Kendall Danby,rfarnon6k@nsw.gov.au,237,Umbrella,General Merchandise,61,994,8796.35,2638.905,credit card,regular,29.47,9.2,203.49,20.349,2,Stanley Blundon,manager,10,Wolverhampton
+238,26-08-2022,238,Vivi Whitchurch,mheasly6l@java.com,238,Maps & Travel Guides,General Merchandise,98,283,7204.18,2161.254,credit card,regular,20.37,9.35,389.66,38.966,3,Noelani Mathewes,manager,15,Northampton
+239,27-08-2022,239,Donnell Teanby,adewdney6m@wsj.com,239,Sunglasses,General Merchandise,99,705,7060.44,2118.132,debit card,regular,4.08,6.99,138.45,13.845,1,Velma Doog,manager,10,Norwich
+240,28-08-2022,240,Ag Crumbleholme,rblaksland6n@mediafire.com,240,Gloves,General Merchandise,5,734,7173,2151.9,debit card,regular,36.41,7.15,57.77,5.777,3,Jedd Duell,attendant,11,Luton
+241,29-08-2022,241,Connie Mapples,eaveson6o@about.com,241,Engine Oil,Automotive,49,242,5375.94,1612.782,cash,regular,28.66,1.92,485.28,48.528,10,Ailis Knuckles,manager,13,London
+242,30-08-2022,242,Monro Stovell,sledgeway6p@comcast.net,242,Brake Fluid,Automotive,34,655,1740.66,522.198,debit card,regular,5.86,8.33,133.38,13.338,2,Kathi Binch,cashier,19,Birmingham
+243,31-08-2022,243,Bartolomeo Mugridge,ghaddleton6q@loc.gov,243,Coolant,Automotive,49,828,2076.1,622.83,cash,diesel,8.73,8.19,452.55,45.255,9,Hale Roffe,manager,18,Portsmouth
+244,01-09-2022,244,Obadias Rabley,lleffek6r@vkontakte.ru,244,Windshield Washer Fluid,Automotive,11,608,582.11,174.633,credit card,premium,18.8,9.38,256.46,25.646,1,Noel Hugin,manager,6,Southampton
+245,02-09-2022,245,Connie Gillison,missitt6s@mediafire.com,245,Car Tyre Inflator,Automotive,98,868,6672.7,2001.81,credit card,premium,18.33,1.09,280.01,28.001,1,Ernestine Kennagh,attendant,4,Nottingham
+246,03-09-2022,246,Karole Beushaw,cscheu6t@dell.com,246,Car Battery,Automotive,42,282,854.98,256.494,cash,diesel,1.19,3.49,465.26,46.526,3,Aguie Berthomier,attendant,9,Bristol
+247,04-09-2022,247,Cullie O'Kennedy,ifairholm6u@fema.gov,247,Car Air Freshener,Automotive Accessories,27,804,8745.79,2623.737,cash,diesel,14.39,2.76,149.62,14.962,5,Stanley Blundon,attendant,7,Manchester
+248,05-09-2022,248,Kata Potzold,babbett6v@ibm.com,248,Snacks (Chips),Food & Beverages,88,804,1303.11,390.933,debit card,premium,25.74,6.79,33.29,3.329,5,Noelani Mathewes,manager,4,Liverpool
+249,06-09-2022,249,Grantley McAuslan,mfreegard6w@4shared.com,249,Soft Drinks,Food & Beverages,64,708,6130.19,1839.057,debit card,diesel,39.54,7.21,372.65,37.265,7,Velma Doog,cashier,15,Leicester
+250,07-09-2022,250,Joete Bartoli,kfontes6x@answers.com,250,Bottled Water,Food & Beverages,39,294,9923.94,2977.182,cash,premium,3.25,9.36,498.13,49.813,1,Jedd Duell,attendant,16,Worthing
+251,08-09-2022,251,Isaac Le Brum,fkarsh6y@ustream.tv,251,Coffee,Food & Beverages,60,485,2149.32,644.796,credit card,premium,3.64,4.81,299.91,29.991,8,Ailis Knuckles,cashier,14,Coventry
+252,09-09-2022,252,Gib Widmore,rjarritt6z@gnu.org,252,Sandwiches,Food & Beverages,26,329,4775.49,1432.647,credit card,regular,13.91,3.82,456.1,45.61,5,Kathi Binch,manager,16,Belfast
+253,10-09-2022,253,Chilton Beahan,rlindgren70@usa.gov,253,Chocolate Bars,Food & Beverages,84,334,5194.23,1558.269,credit card,regular,27.47,1.1,125.21,12.521,8,Hale Roffe,attendant,17,Bradford
+254,11-09-2022,254,Rosette Belcham,vmcconnachie71@prweb.com,254,Energy Drinks,Food & Beverages,72,596,3878.39,1163.517,credit card,regular,23.16,6.91,36.42,3.642,10,Noel Hugin,manager,6,Derby
+255,12-09-2022,255,Hinda Swynfen,gedmead72@indiegogo.com,255,Ice Cream,Food & Beverages,60,675,601.04,180.312,debit card,premium,2.15,5.63,289.68,28.968,4,Ernestine Kennagh,cashier,4,Plymouth
+256,13-09-2022,256,Judd Beales,ggerner73@apache.org,256,Biscuits,Food & Beverages,91,951,3362.6,1008.78,debit card,premium,11.66,5.51,23.18,2.318,9,Aguie Berthomier,attendant,12,Westminster
+257,14-09-2022,257,Krispin Ridgedell,pdumsday74@about.com,257,Instant Noodles,Food & Beverages,17,732,9528.75,2858.625,cash,regular,45.04,8.19,433.29,43.329,10,Stanley Blundon,cashier,12,Wolverhampton
+258,15-09-2022,258,Cherida Chaster,hcosbey75@amazon.co.uk,258,Cigarettes,Tobacco,31,832,3577.09,1073.127,credit card,premium,8.51,5.85,418.19,41.819,2,Noelani Mathewes,cashier,2,Northampton
+259,16-09-2022,259,Standford Josskoviz,kcrossingham76@ezinearticles.com,259,Cigar,Tobacco,41,677,7446.58,2233.974,debit card,premium,37.24,7.63,303.52,30.352,3,Velma Doog,cashier,16,Norwich
+260,17-09-2022,260,Georgianne Rayer,mvacher77@umich.edu,260,Mobile Phone Charger,Electronics,95,504,5908.78,1772.634,cash,diesel,17.7,3.67,69.6,6.96,10,Jedd Duell,attendant,18,Luton
+261,18-09-2022,261,Braden Cathesyed,slofting78@hhs.gov,261,Power Bank,Electronics,51,989,2731.69,819.507,debit card,regular,7.21,9.16,324.95,32.495,8,Ailis Knuckles,attendant,7,London
+262,19-09-2022,262,Nerty Stanning,dgready79@aol.com,262,USB Cable,Electronics,99,610,6372.82,1911.846,cash,premium,13.04,5.83,62.61,6.261,2,Kathi Binch,cashier,2,Birmingham
+263,20-09-2022,263,Josiah Devers,jjopson7a@mac.com,263,Car Wash Token,Services,10,306,8627.93,2588.379,cash,premium,10.43,8.89,156.95,15.695,1,Hale Roffe,manager,1,Portsmouth
+264,21-09-2022,264,Norah Matejka,pspinello7b@disqus.com,264,Lottery Tickets,Services,69,377,8365.55,2509.665,debit card,premium,8.09,3.72,176.83,17.683,2,Noel Hugin,attendant,2,Southampton
+265,22-09-2022,265,Dalis Bradwell,oseldon7c@examiner.com,265,First Aid Kit,Safety,91,522,4176.29,1252.887,debit card,regular,43.46,7.1,10.66,1.066,3,Ernestine Kennagh,manager,20,Nottingham
+266,23-09-2022,266,Mohandas Powell,dsmuth7d@epa.gov,266,Fire Extinguisher,Safety,23,978,8514.49,2554.347,cash,diesel,49.24,9.03,230.53,23.053,5,Aguie Berthomier,manager,19,Bristol
+267,24-09-2022,267,Ede Wakeley,ghumbee7e@list-manage.com,267,Umbrella,General Merchandise,47,996,2527.83,758.349,credit card,premium,15.07,3.27,47.08,4.708,3,Stanley Blundon,attendant,11,Manchester
+268,25-09-2022,268,Trish Penhaligon,pskeen7f@nature.com,268,Maps & Travel Guides,General Merchandise,80,234,4469.54,1340.862,cash,premium,7.97,1.01,443.18,44.318,10,Noelani Mathewes,cashier,18,Liverpool
+269,26-09-2022,269,Wendell Lawden,rfawdrey7g@census.gov,269,Sunglasses,General Merchandise,99,660,6549.99,1964.997,credit card,diesel,46.88,2.1,397.5,39.75,2,Velma Doog,manager,20,Leicester
+270,27-09-2022,270,Art Fernyhough,elaurenty7h@wordpress.org,270,Gloves,General Merchandise,33,999,5444.01,1633.203,cash,diesel,23.16,1.75,456.5,45.65,3,Jedd Duell,attendant,18,Worthing
+271,28-09-2022,271,Malinde Walters,bgatrill7i@com.com,271,Engine Oil,Automotive,12,948,9902.46,2970.738,cash,regular,13.73,9.61,374.09,37.409,5,Ailis Knuckles,attendant,16,Coventry
+272,29-09-2022,272,Janith Haitlie,mcorris7j@google.ca,272,Brake Fluid,Automotive,68,619,6191.62,1857.486,credit card,diesel,12.6,5.21,13.72,1.372,6,Kathi Binch,manager,19,Belfast
+273,30-09-2022,273,Leontyne De Wolfe,eburgwin7k@hexun.com,273,Coolant,Automotive,12,956,905.96,271.788,cash,premium,8.53,7.95,81.03,8.103,10,Hale Roffe,cashier,14,Bradford
+274,01-10-2022,274,Wilek Tryhorn,mwoolford7l@hp.com,274,Windshield Washer Fluid,Automotive,9,582,9194.06,2758.218,cash,regular,5.88,8.55,199.02,19.902,1,Noel Hugin,attendant,20,Derby
+275,02-10-2022,275,Sharla Struan,achanders7m@liveinternet.ru,275,Car Tyre Inflator,Automotive,91,449,9530.38,2859.114,debit card,diesel,46.68,7.17,319.05,31.905,2,Ernestine Kennagh,manager,5,Plymouth
+276,03-10-2022,276,Kenna Hubery,bbulmer7n@symantec.com,276,Car Battery,Automotive,13,461,7446.28,2233.884,cash,regular,16.87,1.19,346.99,34.699,6,Aguie Berthomier,cashier,2,Westminster
+277,04-10-2022,277,Garrek Stile,jangrick7o@spiegel.de,277,Car Air Freshener,Automotive Accessories,40,780,2917.25,875.175,credit card,premium,41.03,5.06,222.69,22.269,3,Stanley Blundon,cashier,3,Wolverhampton
+278,05-10-2022,278,Geri Pearmain,hjohns7p@ask.com,278,Snacks (Chips),Food & Beverages,41,806,1761.65,528.495,credit card,regular,32.14,2.44,321.31,32.131,4,Noelani Mathewes,manager,4,Northampton
+279,06-10-2022,279,Otho Marklund,vinger7q@prweb.com,279,Soft Drinks,Food & Beverages,23,762,9278.49,2783.547,credit card,diesel,49.9,2.62,180.54,18.054,4,Velma Doog,cashier,3,Norwich
+280,07-10-2022,280,Rey Crampsey,rkeuneke7r@amazon.com,280,Bottled Water,Food & Beverages,39,877,9690.58,2907.174,credit card,premium,47.62,8.34,236.98,23.698,3,Jedd Duell,attendant,12,Luton
+281,08-10-2022,281,Bibbie Chattey,jworsnop7s@pinterest.com,281,Coffee,Food & Beverages,22,911,4832.84,1449.852,cash,regular,41.78,6.38,285.74,28.574,2,Ailis Knuckles,manager,10,London
+282,09-10-2022,282,Tarrance Tomblings,fabys7t@cafepress.com,282,Sandwiches,Food & Beverages,55,826,3864.2,1159.26,debit card,diesel,24.67,5.42,434.28,43.428,3,Kathi Binch,cashier,16,Birmingham
+283,10-10-2022,283,Orrin Hryniewicz,cnightingale7u@time.com,283,Chocolate Bars,Food & Beverages,20,687,4443.82,1333.146,credit card,regular,34.04,2.71,328.2,32.82,4,Hale Roffe,manager,10,Portsmouth
+284,11-10-2022,284,Sherlock Olyff,crandal7v@wix.com,284,Energy Drinks,Food & Beverages,99,618,9990.34,2997.102,debit card,regular,23.74,6.07,47.99,4.799,4,Noel Hugin,cashier,9,Southampton
+285,12-10-2022,285,Cheston Klawi,ctumielli7w@redcross.org,285,Ice Cream,Food & Beverages,22,317,7037.61,2111.283,credit card,premium,19.93,7.09,49.36,4.936,10,Ernestine Kennagh,attendant,18,Nottingham
+286,13-10-2022,286,Ansell McCaighey,pkill7x@msu.edu,286,Biscuits,Food & Beverages,15,476,4013.23,1203.969,cash,premium,6.07,3.92,430.64,43.064,10,Aguie Berthomier,cashier,20,Bristol
+287,14-10-2022,287,Gilda Galletly,gaxleby7y@360.cn,287,Instant Noodles,Food & Beverages,26,661,6990.74,2097.222,credit card,regular,43.04,6.91,371.32,37.132,9,Stanley Blundon,attendant,7,Manchester
+288,15-10-2022,288,Bree Ryman,mutridge7z@irs.gov,288,Cigarettes,Tobacco,98,652,3287.62,986.286,debit card,regular,33.17,1.75,369.58,36.958,1,Noelani Mathewes,manager,15,Liverpool
+289,16-10-2022,289,Erv Chaldecott,btrustram80@hp.com,289,Cigar,Tobacco,36,449,3950.09,1185.027,cash,regular,4.5,7.15,467.56,46.756,9,Velma Doog,manager,13,Leicester
+290,17-10-2022,290,Roxy Traske,freide81@icio.us,290,Mobile Phone Charger,Electronics,73,103,5414.28,1624.284,credit card,diesel,22.62,1.89,184.57,18.457,8,Jedd Duell,attendant,5,Worthing
+291,18-10-2022,291,Tate Toun,rprangnell82@icq.com,291,Power Bank,Electronics,49,406,6068.05,1820.415,credit card,regular,32.39,4.29,233.54,23.354,8,Ailis Knuckles,cashier,17,Coventry
+292,19-10-2022,292,Helga Rubinovici,chune83@bbc.co.uk,292,USB Cable,Electronics,35,694,6685.2,2005.56,cash,diesel,44.86,3.85,422.41,42.241,1,Kathi Binch,cashier,1,Belfast
+293,20-10-2022,293,Deni Spadollini,amcettigen84@ebay.co.uk,293,Car Wash Token,Services,88,428,2867.94,860.382,cash,diesel,15.39,4.32,304.07,30.407,8,Hale Roffe,attendant,19,Bradford
+294,21-10-2022,294,Grover MacDonogh,psaxton85@mysql.com,294,Lottery Tickets,Services,78,442,3435.62,1030.686,debit card,regular,3.79,5.6,195.63,19.563,6,Noel Hugin,attendant,14,Derby
+295,22-10-2022,295,Timothy Varndall,izuppa86@mtv.com,295,First Aid Kit,Safety,38,685,6491.68,1947.504,debit card,premium,4.3,8.29,479.58,47.958,2,Ernestine Kennagh,cashier,15,Plymouth
+296,23-10-2022,296,Banky Oddy,pcottam87@nps.gov,296,Fire Extinguisher,Safety,44,616,9243.95,2773.185,cash,diesel,47.22,1.14,327.4,32.74,6,Aguie Berthomier,attendant,19,Westminster
+297,24-10-2022,297,Shanta Bidmead,emcmillam88@wisc.edu,297,Umbrella,General Merchandise,28,538,5021.49,1506.447,credit card,premium,5.11,6.31,337.84,33.784,7,Stanley Blundon,attendant,17,Wolverhampton
+298,25-10-2022,298,Jethro Mathwen,dbrogiotti89@prlog.org,298,Maps & Travel Guides,General Merchandise,90,733,2703.26,810.978,debit card,regular,42.12,4.86,91.67,9.167,5,Noelani Mathewes,cashier,7,Northampton
+299,26-10-2022,299,Britney Corter,estaker8a@alibaba.com,299,Sunglasses,General Merchandise,42,822,3732.41,1119.723,cash,diesel,6.33,6.04,409.23,40.923,3,Velma Doog,cashier,2,Norwich
+300,27-10-2022,300,Jonah Chidler,mveazey8b@ow.ly,300,Gloves,General Merchandise,58,957,4850.68,1455.204,debit card,diesel,40.7,6.63,98.69,9.869,7,Jedd Duell,attendant,1,Luton
+301,28-10-2022,301,Marlo Crabtree,mroscher8c@squidoo.com,301,Engine Oil,Automotive,73,112,9991.57,2997.471,debit card,regular,34.94,5.17,152.79,15.279,1,Ailis Knuckles,manager,20,London
+302,29-10-2022,302,Barbara Charer,ajiracek8d@youtube.com,302,Brake Fluid,Automotive,93,453,4960.93,1488.279,cash,diesel,46.77,7.49,265.33,26.533,7,Kathi Binch,manager,19,Birmingham
+303,30-10-2022,303,Laverne Nye,ibolzen8e@apache.org,303,Coolant,Automotive,40,164,9724.01,2917.203,debit card,diesel,45.69,6.93,170.54,17.054,7,Hale Roffe,cashier,11,Portsmouth
+304,31-10-2022,304,Marchelle Kohrt,gcurd8f@stanford.edu,304,Windshield Washer Fluid,Automotive,38,635,2055.2,616.56,debit card,diesel,48.19,6.55,388.73,38.873,1,Noel Hugin,attendant,3,Southampton
+305,01-11-2022,305,Kath Adao,ssmidmor8g@adobe.com,305,Car Tyre Inflator,Automotive,90,528,8996.81,2699.043,cash,diesel,36.06,1.48,391.78,39.178,9,Ernestine Kennagh,manager,18,Nottingham
+306,02-11-2022,306,Cly Marquet,maugur8h@apache.org,306,Car Battery,Automotive,75,578,7306.08,2191.824,cash,premium,45.27,9.68,12.87,1.287,5,Aguie Berthomier,cashier,17,Bristol
+307,03-11-2022,307,Amber Forsard,gbyass8i@microsoft.com,307,Car Air Freshener,Automotive Accessories,20,135,6484.46,1945.338,debit card,regular,48.32,7.82,264.31,26.431,3,Stanley Blundon,manager,10,Manchester
+308,04-11-2022,308,Shaine Foulcher,dedes8j@sciencedirect.com,308,Snacks (Chips),Food & Beverages,65,477,5300.01,1590.003,cash,diesel,32.88,8.18,159.39,15.939,8,Noelani Mathewes,attendant,7,Liverpool
+309,05-11-2022,309,Amity Faulconbridge,lrandleson8k@chicagotribune.com,309,Soft Drinks,Food & Beverages,82,406,8471.86,2541.558,credit card,regular,46.12,1.04,50.44,5.044,4,Velma Doog,attendant,9,Leicester
+310,06-11-2022,310,Bobby Cavan,gswales8l@vk.com,310,Bottled Water,Food & Beverages,55,783,5531.87,1659.561,debit card,regular,26.22,1.32,75.83,7.583,8,Jedd Duell,cashier,13,Worthing
+311,07-11-2022,311,Greer Krochmann,bfaithfull8m@disqus.com,311,Coffee,Food & Beverages,61,837,8363.69,2509.107,cash,premium,33.19,5.98,17.59,1.759,10,Ailis Knuckles,attendant,3,Coventry
+312,08-11-2022,312,Carmel Donnan,khedditeh8n@geocities.com,312,Sandwiches,Food & Beverages,91,278,9831.21,2949.363,debit card,regular,28.83,4.47,111.99,11.199,5,Kathi Binch,manager,18,Belfast
+313,09-11-2022,313,Bastian Hailston,emilroy8o@spotify.com,313,Chocolate Bars,Food & Beverages,2,805,7936.47,2380.941,debit card,regular,13.69,4.9,223.97,22.397,6,Hale Roffe,manager,1,Bradford
+314,10-11-2022,314,Joey Fetterplace,dholdren8p@freewebs.com,314,Energy Drinks,Food & Beverages,73,285,5930.41,1779.123,credit card,premium,40.94,5.27,58.14,5.814,6,Noel Hugin,manager,10,Derby
+315,11-11-2022,315,Valeda Peddel,bgarling8q@phoca.cz,315,Ice Cream,Food & Beverages,93,799,9598.98,2879.694,credit card,regular,37.98,6.71,442.13,44.213,10,Ernestine Kennagh,attendant,1,Plymouth
+316,12-11-2022,316,Torr Cruddas,mchape8r@narod.ru,316,Biscuits,Food & Beverages,1,666,317.26,95.178,credit card,diesel,6.91,9.04,439.76,43.976,1,Aguie Berthomier,attendant,14,Westminster
+317,13-11-2022,317,Delly Santorini,hde8s@google.com.au,317,Instant Noodles,Food & Beverages,63,375,1741.35,522.405,debit card,regular,22.05,6.74,367.54,36.754,3,Stanley Blundon,cashier,2,Wolverhampton
+318,14-11-2022,318,Fanchette Priddy,pogrady8t@wikipedia.org,318,Cigarettes,Tobacco,70,760,7865.33,2359.599,credit card,premium,19.9,9.67,116.12,11.612,6,Noelani Mathewes,manager,19,Northampton
+319,15-11-2022,319,Carroll Siman,jstealy8u@globo.com,319,Cigar,Tobacco,71,297,7325.55,2197.665,debit card,diesel,28.2,5.94,295.94,29.594,7,Velma Doog,cashier,11,Norwich
+320,16-11-2022,320,Christal Pattenden,ckibby8v@devhub.com,320,Mobile Phone Charger,Electronics,42,354,9893.52,2968.056,credit card,regular,49.7,4.64,148.48,14.848,4,Jedd Duell,attendant,16,Luton
+321,17-11-2022,321,Kassandra McKinna,ndutnall8w@w3.org,321,Power Bank,Electronics,19,274,4407.24,1322.172,debit card,regular,31.96,7.85,480.59,48.059,10,Ailis Knuckles,attendant,18,London
+322,18-11-2022,322,Regina Pearcey,fabela8x@is.gd,322,USB Cable,Electronics,6,302,162.7,48.81,credit card,premium,4.9,7.98,274.56,27.456,8,Kathi Binch,manager,5,Birmingham
+323,19-11-2022,323,Noach Tidbold,tsally8y@blogs.com,323,Car Wash Token,Services,8,596,9510.91,2853.273,cash,regular,48.15,7.62,94.65,9.465,10,Hale Roffe,cashier,19,Portsmouth
+324,20-11-2022,324,Erich Taft,nburris8z@example.com,324,Lottery Tickets,Services,27,516,1175.52,352.656,credit card,premium,35.85,9.88,118.79,11.879,4,Noel Hugin,cashier,20,Southampton
+325,21-11-2022,325,Daisie Cescotti,dhilley90@vistaprint.com,325,First Aid Kit,Safety,67,244,5095.71,1528.713,debit card,premium,27.97,5.75,223.93,22.393,3,Ernestine Kennagh,manager,2,Nottingham
+326,22-11-2022,326,Morena Dowzell,hproudley91@google.com,326,Fire Extinguisher,Safety,76,897,4904.51,1471.353,debit card,diesel,46.44,6.79,418.65,41.865,3,Aguie Berthomier,cashier,20,Bristol
+327,23-11-2022,327,Martita Oakman,kdurgan92@theatlantic.com,327,Umbrella,General Merchandise,74,891,8908.91,2672.673,debit card,regular,46.36,1.27,478.84,47.884,6,Stanley Blundon,attendant,17,Manchester
+328,24-11-2022,328,Thorpe Springate,cpurrier93@domainmarket.com,328,Maps & Travel Guides,General Merchandise,71,586,6813.95,2044.185,debit card,diesel,16.35,2.83,486.77,48.677,10,Noelani Mathewes,cashier,8,Liverpool
+329,25-11-2022,329,Blanche Brumen,gmouat94@cyberchimps.com,329,Sunglasses,General Merchandise,56,600,5753.86,1726.158,debit card,diesel,14.15,2.94,238.02,23.802,3,Velma Doog,attendant,12,Leicester
+330,26-11-2022,330,Nathaniel Himsworth,ocoger95@mashable.com,330,Gloves,General Merchandise,40,540,7411.87,2223.561,debit card,regular,15.46,2.54,324.64,32.464,2,Jedd Duell,manager,16,Worthing
+331,27-11-2022,331,Jessie Blazdell,ktalks96@nba.com,331,Engine Oil,Automotive,84,425,2982.6,894.78,cash,diesel,5.61,7.93,300.49,30.049,7,Ailis Knuckles,attendant,7,Coventry
+332,28-11-2022,332,Chrissie Shorland,tbamell97@bigcartel.com,332,Brake Fluid,Automotive,27,952,1679.72,503.916,cash,regular,23.56,1.38,285.88,28.588,1,Kathi Binch,cashier,9,Belfast
+333,29-11-2022,333,Calvin Moppett,gchicchetto98@mayoclinic.com,333,Coolant,Automotive,19,392,9085.23,2725.569,cash,diesel,13.42,7.24,466.15,46.615,4,Hale Roffe,manager,16,Bradford
+334,30-11-2022,334,Brent Clemmens,gsallans99@51.la,334,Windshield Washer Fluid,Automotive,35,672,5278.17,1583.451,credit card,diesel,19.92,6.58,22.03,2.203,10,Noel Hugin,cashier,20,Derby
+335,01-12-2022,335,Hercules Oxenbury,vcescoti9a@deviantart.com,335,Car Tyre Inflator,Automotive,98,259,5694.17,1708.251,cash,diesel,7.13,1.29,304.24,30.424,5,Ernestine Kennagh,cashier,8,Plymouth
+336,02-12-2022,336,Sal Leonida,tcheel9b@vistaprint.com,336,Car Battery,Automotive,59,821,1815.92,544.776,debit card,premium,44.23,8.82,337.47,33.747,4,Aguie Berthomier,manager,8,Westminster
+337,03-12-2022,337,Sari Moen,mgehricke9c@pcworld.com,337,Car Air Freshener,Automotive Accessories,54,110,37.75,11.325,cash,regular,4.27,3.44,196.29,19.629,5,Stanley Blundon,attendant,3,Wolverhampton
+338,04-12-2022,338,Dulcine Beaudry,btoffanelli9d@odnoklassniki.ru,338,Snacks (Chips),Food & Beverages,75,941,974.2,292.26,cash,regular,26.94,2.1,81.87,8.187,7,Noelani Mathewes,cashier,19,Northampton
+339,05-12-2022,339,Maribel Simond,ifebvre9e@webs.com,339,Soft Drinks,Food & Beverages,5,126,2127.5,638.25,credit card,regular,49.02,8.12,207.71,20.771,2,Velma Doog,cashier,14,Norwich
+340,06-12-2022,340,Katharine Kira,gboggon9f@time.com,340,Bottled Water,Food & Beverages,74,185,145.53,43.659,credit card,premium,13.13,6.9,386.65,38.665,4,Jedd Duell,manager,8,Luton
+341,07-12-2022,341,Harley Childs,hrostron9g@cam.ac.uk,341,Coffee,Food & Beverages,34,437,8960.44,2688.132,cash,diesel,21.01,6.97,381.17,38.117,8,Ailis Knuckles,attendant,5,London
+342,08-12-2022,342,Wolf Gavrielly,lnerheny9h@aol.com,342,Sandwiches,Food & Beverages,99,379,4126.63,1237.989,debit card,regular,16.21,4.98,31.58,3.158,1,Kathi Binch,attendant,19,Birmingham
+343,09-12-2022,343,Halli Juszczak,cneilson9i@instagram.com,343,Chocolate Bars,Food & Beverages,20,581,6955.29,2086.587,credit card,premium,29.28,6.56,381.44,38.144,3,Hale Roffe,attendant,7,Portsmouth
+344,10-12-2022,344,Fin Bairnsfather,dpearsall9j@furl.net,344,Energy Drinks,Food & Beverages,38,172,2209.82,662.946,debit card,regular,20.54,6.56,159.73,15.973,1,Noel Hugin,cashier,14,Southampton
+345,11-12-2022,345,Susie Armsby,tfrancesc9k@geocities.com,345,Ice Cream,Food & Beverages,90,911,4182.11,1254.633,credit card,premium,23.21,4.94,309.4,30.94,5,Ernestine Kennagh,manager,14,Nottingham
+346,12-12-2022,346,Saloma Janny,agallety9l@deviantart.com,346,Biscuits,Food & Beverages,55,895,7620.89,2286.267,credit card,premium,26.92,6.6,327.34,32.734,3,Aguie Berthomier,cashier,19,Bristol
+347,13-12-2022,347,Brendan Darlow,bghidoli9m@tinypic.com,347,Instant Noodles,Food & Beverages,66,173,8406.07,2521.821,debit card,premium,17.44,3.53,290.72,29.072,5,Stanley Blundon,attendant,9,Manchester
+348,14-12-2022,348,Philippa Lashmar,wdahler9n@chron.com,348,Cigarettes,Tobacco,14,736,6271.81,1881.543,debit card,premium,31.36,1.79,62.45,6.245,3,Noelani Mathewes,cashier,17,Liverpool
+349,15-12-2022,349,Jasun Nussey,aswyersexey9o@themeforest.net,349,Cigar,Tobacco,47,945,1421.28,426.384,debit card,diesel,34.89,5.89,7.12,0.712,6,Velma Doog,cashier,14,Leicester
+350,16-12-2022,350,Sheela MacRannell,nmaccague9p@xing.com,350,Mobile Phone Charger,Electronics,78,315,1362.83,408.849,cash,diesel,17.42,1.99,492.08,49.208,6,Jedd Duell,manager,10,Worthing
+351,17-12-2022,351,Stanton Corter,wposkitt9q@patch.com,351,Power Bank,Electronics,54,809,5255.23,1576.569,credit card,diesel,26.64,6.07,85.15,8.515,10,Ailis Knuckles,cashier,3,Coventry
+352,18-12-2022,352,Michelle Gwilym,srippingall9r@sciencedirect.com,352,USB Cable,Electronics,1,705,3086.6,925.98,debit card,diesel,38.34,3.18,92.52,9.252,8,Kathi Binch,manager,9,Belfast
+353,19-12-2022,353,Theo Carlin,ehultberg9s@cam.ac.uk,353,Car Wash Token,Services,44,791,9118.25,2735.475,credit card,regular,14.22,5.65,163.33,16.333,6,Hale Roffe,attendant,18,Bradford
+354,20-12-2022,354,Ermengarde Northover,dcaillou9t@sakura.ne.jp,354,Lottery Tickets,Services,46,287,1568.66,470.598,credit card,regular,24.2,3.23,175.58,17.558,7,Noel Hugin,cashier,11,Derby
+355,21-12-2022,355,Rutter Bogies,msabie9u@theguardian.com,355,First Aid Kit,Safety,96,539,4771.57,1431.471,credit card,diesel,7.82,9.67,362.67,36.267,6,Ernestine Kennagh,manager,12,Plymouth
+356,22-12-2022,356,Juliet McInally,lgrishanin9v@tinypic.com,356,Fire Extinguisher,Safety,83,656,5873.46,1762.038,cash,diesel,22.2,9.46,303.07,30.307,8,Aguie Berthomier,manager,3,Westminster
+357,23-12-2022,357,Kylynn Calderhead,mmurtagh9w@macromedia.com,357,Umbrella,General Merchandise,2,417,8314.59,2494.377,debit card,premium,23.87,4.95,167.1,16.71,7,Stanley Blundon,manager,12,Wolverhampton
+358,24-12-2022,358,Riccardo Banat,astrover9x@redcross.org,358,Maps & Travel Guides,General Merchandise,50,423,328.59,98.577,cash,premium,44.32,6.24,375.94,37.594,4,Noelani Mathewes,attendant,11,Northampton
+359,25-12-2022,359,Marcy Corselles,ecreser9y@etsy.com,359,Sunglasses,General Merchandise,39,349,8598.18,2579.454,debit card,diesel,9.33,4.57,179.47,17.947,10,Velma Doog,manager,9,Norwich
+360,26-12-2022,360,Melvyn Zollner,cbottelstone9z@cocolog-nifty.com,360,Gloves,General Merchandise,56,876,7669.85,2300.955,cash,regular,32.66,3.7,252.18,25.218,3,Jedd Duell,cashier,3,Luton
+361,27-12-2022,361,Tudor Biernat,jplankea0@prlog.org,361,Engine Oil,Automotive,91,201,7341.82,2202.546,debit card,diesel,29.67,5.05,488.39,48.839,9,Ailis Knuckles,attendant,10,London
+362,28-12-2022,362,Jorge Towl,apeddena1@illinois.edu,362,Brake Fluid,Automotive,19,366,4825.74,1447.722,credit card,regular,9.75,8.56,444.96,44.496,8,Kathi Binch,manager,3,Birmingham
+363,29-12-2022,363,Immanuel Sillick,waismana2@list-manage.com,363,Coolant,Automotive,11,777,6703.74,2011.122,debit card,diesel,15.97,5.86,276.26,27.626,2,Hale Roffe,cashier,7,Portsmouth
+364,30-12-2022,364,Boris Gunby,rmcvitiea3@scientificamerican.com,364,Windshield Washer Fluid,Automotive,51,413,1150.47,345.141,debit card,diesel,17.13,9.28,369.49,36.949,1,Noel Hugin,attendant,7,Southampton
+365,31-12-2022,365,Rosella Sutlieff,tpetrovica4@mashable.com,365,Car Tyre Inflator,Automotive,14,516,8116.68,2435.004,credit card,diesel,6.18,6.78,137.54,13.754,1,Ernestine Kennagh,cashier,9,Nottingham
+366,01-01-2023,366,Dulcia Doni,dmulforda5@fastcompany.com,366,Car Battery,Automotive,63,569,8808.34,2642.502,credit card,regular,10.64,8.81,415.15,41.515,7,Aguie Berthomier,cashier,6,Bristol
+367,02-01-2023,367,Janeva Roizin,ewelhama6@spiegel.de,367,Car Air Freshener,Automotive Accessories,4,322,6716.36,2014.908,credit card,regular,14.34,3.63,163.3,16.33,2,Stanley Blundon,attendant,2,Manchester
+368,03-01-2023,368,Xerxes Foynes,dcleetona7@paypal.com,368,Snacks (Chips),Food & Beverages,62,568,5581.04,1674.312,credit card,premium,13.77,7.72,435.53,43.553,5,Noelani Mathewes,manager,17,Liverpool
+369,04-01-2023,369,Teodora Glowacz,msturtea8@tinyurl.com,369,Soft Drinks,Food & Beverages,81,685,8896.7,2669.01,debit card,regular,15.59,8.18,115.7,11.57,7,Velma Doog,attendant,3,Leicester
+370,05-01-2023,370,Nicoli Wedge,rvisea9@nyu.edu,370,Bottled Water,Food & Beverages,53,510,7624.52,2287.356,credit card,diesel,10.83,2.37,301.07,30.107,4,Jedd Duell,attendant,4,Worthing
+371,06-01-2023,371,Atlanta Scraney,rdeaa@huffingtonpost.com,371,Coffee,Food & Beverages,51,940,8258.53,2477.559,cash,diesel,18.66,4.34,420.57,42.057,6,Ailis Knuckles,attendant,2,Coventry
+372,07-01-2023,372,Vivien Couth,testickab@github.io,372,Sandwiches,Food & Beverages,15,301,1626.38,487.914,debit card,premium,29.64,1.51,405.04,40.504,10,Kathi Binch,cashier,7,Belfast
+373,08-01-2023,373,Berry Imlacke,kbourdasac@globo.com,373,Chocolate Bars,Food & Beverages,84,375,5192.53,1557.759,credit card,diesel,7.32,8.28,245.05,24.505,2,Hale Roffe,manager,16,Bradford
+374,09-01-2023,374,Donnamarie Loftie,cranyardad@gnu.org,374,Energy Drinks,Food & Beverages,30,647,5387.25,1616.175,debit card,diesel,49.75,3.96,342.49,34.249,10,Noel Hugin,attendant,18,Derby
+375,10-01-2023,375,Rustie Mowlam,prochesterae@newyorker.com,375,Ice Cream,Food & Beverages,38,435,645.63,193.689,credit card,diesel,42.42,9.76,460.58,46.058,5,Ernestine Kennagh,cashier,15,Plymouth
+376,11-01-2023,376,Fionnula Marsland,riuorioaf@cafepress.com,376,Biscuits,Food & Beverages,45,971,4874.47,1462.341,credit card,regular,44.64,1.32,339.9,33.99,8,Aguie Berthomier,manager,19,Westminster
+377,12-01-2023,377,Cullin de Zamora,smuddag@wikia.com,377,Instant Noodles,Food & Beverages,16,279,939.04,281.712,debit card,diesel,1.77,7.63,415.18,41.518,10,Stanley Blundon,manager,3,Wolverhampton
+378,13-01-2023,378,Fidelio Doerr,ewarkeah@etsy.com,378,Cigarettes,Tobacco,13,389,5571.98,1671.594,cash,regular,20.02,6.48,323.43,32.343,4,Noelani Mathewes,attendant,19,Northampton
+379,14-01-2023,379,Orson Fibbit,adeai@theglobeandmail.com,379,Cigar,Tobacco,89,686,810.48,243.144,cash,diesel,20.03,4.72,484.12,48.412,10,Velma Doog,attendant,19,Norwich
+380,15-01-2023,380,Umeko Domino,gjukesaj@jugem.jp,380,Mobile Phone Charger,Electronics,41,330,4214.67,1264.401,debit card,premium,38.19,1.73,250.58,25.058,3,Jedd Duell,cashier,6,Luton
+381,16-01-2023,381,Vivi Menilove,wmcallasterak@bbb.org,381,Power Bank,Electronics,58,692,4877.79,1463.337,cash,diesel,24.05,8.22,411.18,41.118,7,Ailis Knuckles,attendant,12,London
+382,17-01-2023,382,Lorant Ivoshin,achappelal@feedburner.com,382,USB Cable,Electronics,94,668,758.02,227.406,debit card,regular,12.14,3.4,177.11,17.711,10,Kathi Binch,cashier,20,Birmingham
+383,18-01-2023,383,Quill Pither,espadeckam@behance.net,383,Car Wash Token,Services,34,657,8543.3,2562.99,credit card,regular,5.06,2.87,383.16,38.316,2,Hale Roffe,attendant,15,Portsmouth
+384,19-01-2023,384,Henka Beernaert,bwroean@salon.com,384,Lottery Tickets,Services,55,360,2489.4,746.82,debit card,diesel,10.28,6.02,302.17,30.217,9,Noel Hugin,attendant,19,Southampton
+385,20-01-2023,385,Ethelbert Govan,kupexao@etsy.com,385,First Aid Kit,Safety,39,341,2433.46,730.038,debit card,premium,22.28,8.49,102.58,10.258,2,Ernestine Kennagh,manager,2,Nottingham
+386,21-01-2023,386,Loralie Lasham,laluardap@google.com,386,Fire Extinguisher,Safety,20,401,9129.76,2738.928,debit card,diesel,27.98,8.67,443.41,44.341,9,Aguie Berthomier,cashier,16,Bristol
+387,22-01-2023,387,Norton Gurry,aramelaq@geocities.jp,387,Umbrella,General Merchandise,12,404,6152.7,1845.81,credit card,regular,25.38,5.02,235,23.5,8,Stanley Blundon,cashier,9,Manchester
+388,23-01-2023,388,Karney Roullier,mgreyesar@blogger.com,388,Maps & Travel Guides,General Merchandise,7,244,8850.87,2655.261,cash,diesel,35.79,2.59,299.71,29.971,8,Noelani Mathewes,attendant,10,Liverpool
+389,24-01-2023,389,Martelle Areles,vfilisovas@dot.gov,389,Sunglasses,General Merchandise,29,985,4202.29,1260.687,credit card,regular,8.41,7.16,431.61,43.161,5,Velma Doog,manager,15,Leicester
+390,25-01-2023,390,Udale Noad,mhaversat@usa.gov,390,Gloves,General Merchandise,6,564,9342.22,2802.666,cash,diesel,22.56,6.52,379.18,37.918,1,Jedd Duell,manager,14,Worthing
+391,26-01-2023,391,Greggory Daftor,cudallau@bravesites.com,391,Engine Oil,Automotive,78,381,5464.21,1639.263,debit card,premium,45.26,2.36,347.12,34.712,1,Ailis Knuckles,cashier,14,Coventry
+392,27-01-2023,392,Myrlene Simukov,apatifieldav@google.co.uk,392,Brake Fluid,Automotive,32,117,4503.69,1351.107,cash,regular,25.44,5.95,102.36,10.236,7,Kathi Binch,attendant,19,Belfast
+393,28-01-2023,393,Nonah Jerrans,asollisaw@latimes.com,393,Coolant,Automotive,92,746,5208.83,1562.649,debit card,premium,39.48,3.47,223.12,22.312,4,Hale Roffe,manager,17,Bradford
+394,29-01-2023,394,Reta Gounel,mcutmoreax@nih.gov,394,Windshield Washer Fluid,Automotive,12,424,1773.25,531.975,debit card,regular,4.31,3.11,360.79,36.079,8,Noel Hugin,cashier,5,Derby
+395,30-01-2023,395,Salem Klesl,nwalentaay@nydailynews.com,395,Car Tyre Inflator,Automotive,70,401,6683.62,2005.086,credit card,diesel,45.45,8.5,220.51,22.051,10,Ernestine Kennagh,attendant,18,Plymouth
+396,31-01-2023,396,Scarlet Fanning,djirsaaz@ft.com,396,Car Battery,Automotive,57,731,7638.52,2291.556,credit card,regular,6.04,4.21,46.93,4.693,4,Aguie Berthomier,cashier,11,Westminster
+397,01-02-2023,397,Lemmie Shorto,covershottb0@about.me,397,Car Air Freshener,Automotive Accessories,93,411,9251.55,2775.465,debit card,regular,39.72,7.83,166.78,16.678,6,Stanley Blundon,manager,20,Wolverhampton
+398,02-02-2023,398,Keen Olliver,ocoeb1@wikia.com,398,Snacks (Chips),Food & Beverages,89,420,3029.97,908.991,debit card,regular,32.63,2.99,439.52,43.952,7,Noelani Mathewes,manager,11,Northampton
+399,03-02-2023,399,Marcella Lantaff,pkeatchb2@canalblog.com,399,Soft Drinks,Food & Beverages,37,978,905.55,271.665,credit card,premium,6.56,9.24,235.97,23.597,10,Velma Doog,manager,2,Norwich
+400,04-02-2023,400,Etan Corder,eskillingtonb3@mayoclinic.com,400,Bottled Water,Food & Beverages,58,737,6728.81,2018.643,credit card,regular,40.19,7.99,400.96,40.096,8,Jedd Duell,cashier,4,Luton
+401,05-02-2023,401,Arleen Powner,btenwickb4@mail.ru,401,Coffee,Food & Beverages,36,957,7702.9,2310.87,cash,regular,19.38,4.53,80.1,8.01,7,Ailis Knuckles,attendant,11,London
+402,06-02-2023,402,Kimball Dikes,rimlenb5@webnode.com,402,Sandwiches,Food & Beverages,21,187,3936.79,1181.037,credit card,diesel,29.27,9.93,175.35,17.535,1,Kathi Binch,attendant,13,Birmingham
+403,07-02-2023,403,Revkah Barriball,dsherrardb6@free.fr,403,Chocolate Bars,Food & Beverages,45,705,7396.32,2218.896,credit card,diesel,35.77,6.38,61.76,6.176,2,Hale Roffe,cashier,7,Portsmouth
+404,08-02-2023,404,Lyman Sefton,cpridittb7@cyberchimps.com,404,Energy Drinks,Food & Beverages,35,446,8524.98,2557.494,cash,premium,7.47,8.42,348.38,34.838,4,Noel Hugin,manager,16,Southampton
+405,09-02-2023,405,Ebba Purser,coakesb8@ocn.ne.jp,405,Ice Cream,Food & Beverages,10,504,9045.59,2713.677,credit card,premium,5.15,7.33,24.41,2.441,2,Ernestine Kennagh,cashier,14,Nottingham
+406,10-02-2023,406,Coreen Grealish,gtimmsb9@constantcontact.com,406,Biscuits,Food & Beverages,89,168,6607.84,1982.352,cash,regular,37.72,5.46,116.73,11.673,3,Aguie Berthomier,attendant,7,Bristol
+407,11-02-2023,407,Gerik Gatland,cassiterba@sourceforge.net,407,Instant Noodles,Food & Beverages,38,152,2916.44,874.932,debit card,premium,30.7,3.94,4.36,0.436,3,Stanley Blundon,attendant,3,Manchester
+408,12-02-2023,408,Claus Rames,klohdenbb@usatoday.com,408,Cigarettes,Tobacco,79,588,6208.12,1862.436,debit card,diesel,5.08,8.08,127.4,12.74,6,Noelani Mathewes,attendant,18,Liverpool
+409,13-02-2023,409,Leandra Hiom,lschoroderbc@google.com,409,Cigar,Tobacco,6,427,92.55,27.765,debit card,diesel,15.83,9.98,445.56,44.556,6,Velma Doog,attendant,20,Leicester
+410,14-02-2023,410,Frasquito Walworche,kgrattenbd@statcounter.com,410,Mobile Phone Charger,Electronics,30,755,4964.49,1489.347,credit card,premium,40.98,7.27,350.86,35.086,10,Jedd Duell,cashier,20,Worthing
+411,15-02-2023,411,Shanna Graalman,cothickbe@trellian.com,411,Power Bank,Electronics,55,584,1427.33,428.199,cash,diesel,40.99,1.71,118.81,11.881,1,Ailis Knuckles,cashier,14,Coventry
+412,16-02-2023,412,Orelle McGlue,ustimpsonbf@yandex.ru,412,USB Cable,Electronics,79,173,3406.44,1021.932,cash,diesel,35.72,5.41,41.13,4.113,4,Kathi Binch,attendant,7,Belfast
+413,17-02-2023,413,Page Tippetts,abramontbg@w3.org,413,Car Wash Token,Services,64,131,217.82,65.346,credit card,diesel,21.1,5.07,310.41,31.041,6,Hale Roffe,cashier,17,Bradford
+414,18-02-2023,414,Lemar Brecknall,rhadyebh@usatoday.com,414,Lottery Tickets,Services,54,276,3161.87,948.561,credit card,premium,38.66,1.9,133.77,13.377,4,Noel Hugin,cashier,1,Derby
+415,19-02-2023,415,Gery Richard,kyitzhakovbi@cam.ac.uk,415,First Aid Kit,Safety,54,983,6929.47,2078.841,credit card,premium,10.08,1.13,247.78,24.778,2,Ernestine Kennagh,manager,3,Plymouth
+416,20-02-2023,416,Mick Oleshunin,kloaldaybj@psu.edu,416,Fire Extinguisher,Safety,91,468,3096.48,928.944,cash,diesel,25.36,6.02,203.82,20.382,10,Aguie Berthomier,attendant,2,Westminster
+417,21-02-2023,417,Gussy Gutowska,sfidginbk@bbc.co.uk,417,Umbrella,General Merchandise,60,559,5334.3,1600.29,credit card,regular,27.59,9.07,248.44,24.844,1,Stanley Blundon,cashier,3,Wolverhampton
+418,22-02-2023,418,Keary Goshawk,ncanetbl@ucsd.edu,418,Maps & Travel Guides,General Merchandise,11,888,4757.04,1427.112,debit card,premium,22.03,4.31,138.72,13.872,9,Noelani Mathewes,manager,20,Northampton
+419,23-02-2023,419,Brandi Clay,rmcilmurraybm@ihg.com,419,Sunglasses,General Merchandise,58,882,762.34,228.702,cash,premium,44.25,2.46,208.91,20.891,10,Velma Doog,manager,5,Norwich
+420,24-02-2023,420,Stormy Kiln,malbrechtbn@gov.uk,420,Gloves,General Merchandise,24,517,4521.41,1356.423,debit card,regular,12.84,3.84,212.55,21.255,9,Jedd Duell,cashier,15,Luton
+421,25-02-2023,421,Lark Risebrow,sghostbo@smugmug.com,421,Engine Oil,Automotive,21,308,446.52,133.956,debit card,premium,32.75,6.07,33.16,3.316,7,Ailis Knuckles,cashier,7,London
+422,26-02-2023,422,Elayne MacIan,ebreinlbp@upenn.edu,422,Brake Fluid,Automotive,92,486,7746.27,2323.881,debit card,premium,4.34,2.06,191.53,19.153,10,Kathi Binch,attendant,16,Birmingham
+423,27-02-2023,423,Corene McFadzean,bmehewbq@diigo.com,423,Coolant,Automotive,38,334,193.67,58.101,debit card,regular,8.75,5.63,26.29,2.629,2,Hale Roffe,attendant,19,Portsmouth
+424,28-02-2023,424,Crichton Bramwell,scurtainbr@washington.edu,424,Windshield Washer Fluid,Automotive,43,606,5626.3,1687.89,cash,premium,38.83,2.48,102.67,10.267,4,Noel Hugin,attendant,16,Southampton
+425,01-03-2023,425,Dimitry Jovovic,delliottbs@hostgator.com,425,Car Tyre Inflator,Automotive,11,858,3407.19,1022.157,credit card,premium,11.94,9.29,445.76,44.576,10,Ernestine Kennagh,attendant,5,Nottingham
+426,02-03-2023,426,Else Caris,lbengalbt@joomla.org,426,Car Battery,Automotive,73,363,445.04,133.512,credit card,premium,10.3,9.18,397.34,39.734,1,Aguie Berthomier,attendant,7,Bristol
+427,03-03-2023,427,Asher Rawlcliffe,cankersbu@oaic.gov.au,427,Car Air Freshener,Automotive Accessories,64,276,9299.74,2789.922,credit card,diesel,30.82,6.32,331.45,33.145,5,Stanley Blundon,cashier,18,Manchester
+428,04-03-2023,428,Arnold Gareisr,dtollertonbv@geocities.com,428,Snacks (Chips),Food & Beverages,96,237,7218.04,2165.412,cash,diesel,28.14,7.96,77.31,7.731,7,Noelani Mathewes,manager,11,Liverpool
+429,05-03-2023,429,Marylinda Regorz,avereybw@amazon.com,429,Soft Drinks,Food & Beverages,22,300,69.02,20.706,credit card,premium,29,4.39,354.17,35.417,2,Velma Doog,cashier,12,Leicester
+430,06-03-2023,430,Susan Goslin,mloughneybx@php.net,430,Bottled Water,Food & Beverages,73,404,8427.27,2528.181,cash,premium,48.12,6.17,383.88,38.388,5,Jedd Duell,attendant,20,Worthing
+431,07-03-2023,431,Barry Skyme,rdarbishireby@odnoklassniki.ru,431,Coffee,Food & Beverages,53,515,7175.17,2152.551,cash,regular,23.57,9.05,354.99,35.499,4,Ailis Knuckles,cashier,3,Coventry
+432,08-03-2023,432,Emelina Bengochea,mpountainbz@reddit.com,432,Sandwiches,Food & Beverages,31,891,347.08,104.124,credit card,premium,33.34,2.95,244.27,24.427,3,Kathi Binch,manager,18,Belfast
+433,09-03-2023,433,Jennine Tenby,cattenburrowc0@unblog.fr,433,Chocolate Bars,Food & Beverages,82,304,1369.92,410.976,debit card,diesel,30.01,6.04,263.32,26.332,6,Hale Roffe,attendant,5,Bradford
+434,10-03-2023,434,Moe Chern,bhaningtonc1@auda.org.au,434,Energy Drinks,Food & Beverages,16,343,6988.29,2096.487,credit card,diesel,17.66,1.13,338.74,33.874,10,Noel Hugin,cashier,3,Derby
+435,11-03-2023,435,Jana Oppery,cmcalpinec2@comsenz.com,435,Ice Cream,Food & Beverages,82,752,1786.96,536.088,credit card,premium,13.86,1.2,343.85,34.385,2,Ernestine Kennagh,attendant,14,Plymouth
+436,12-03-2023,436,Muire Chapelle,dstaintonc3@prweb.com,436,Biscuits,Food & Beverages,78,885,3210.87,963.261,credit card,premium,15.72,1.45,67.96,6.796,9,Aguie Berthomier,manager,19,Westminster
+437,13-03-2023,437,Luciano Glasgow,fcrawshayc4@odnoklassniki.ru,437,Instant Noodles,Food & Beverages,50,313,5314.3,1594.29,cash,regular,41.33,7.82,349.41,34.941,8,Stanley Blundon,cashier,20,Wolverhampton
+438,14-03-2023,438,Antons Sutworth,ktrounsonc5@ezinearticles.com,438,Cigarettes,Tobacco,55,504,7233.59,2170.077,cash,premium,39.68,7.59,213.07,21.307,3,Noelani Mathewes,manager,10,Northampton
+439,15-03-2023,439,Chrisy Dosedale,bscotsonc6@pcworld.com,439,Cigar,Tobacco,26,677,9580.37,2874.111,debit card,diesel,39.08,2.44,209.59,20.959,3,Velma Doog,attendant,6,Norwich
+440,16-03-2023,440,Porty Paff,cpedronic7@reuters.com,440,Mobile Phone Charger,Electronics,36,951,8059.37,2417.811,credit card,diesel,36.5,8.8,456.28,45.628,10,Jedd Duell,attendant,4,Luton
+441,17-03-2023,441,Mina Houlston,ilemmertzc8@cmu.edu,441,Power Bank,Electronics,14,774,4276.64,1282.992,debit card,regular,19.04,3.65,172.99,17.299,7,Ailis Knuckles,cashier,5,London
+442,18-03-2023,442,Richmond Ashman,hnelesc9@ask.com,442,USB Cable,Electronics,82,825,2637.59,791.277,cash,diesel,13.75,7.7,57.63,5.763,7,Kathi Binch,cashier,15,Birmingham
+443,19-03-2023,443,Jeanette Koomar,trosenscheinca@wix.com,443,Car Wash Token,Services,43,860,6014.75,1804.425,credit card,premium,34.48,1.15,429.15,42.915,2,Hale Roffe,attendant,17,Portsmouth
+444,20-03-2023,444,Belvia Ghidetti,ytunecb@linkedin.com,444,Lottery Tickets,Services,22,334,5960.08,1788.024,credit card,premium,8.06,5.88,21.67,2.167,4,Noel Hugin,cashier,17,Southampton
+445,21-03-2023,445,Zacharia De Bell,cperkincc@wikia.com,445,First Aid Kit,Safety,24,128,1308.67,392.601,credit card,regular,38.02,4.26,394.2,39.42,5,Ernestine Kennagh,cashier,17,Nottingham
+446,22-03-2023,446,Eleonore Borsnall,cairetoncd@meetup.com,446,Fire Extinguisher,Safety,81,723,9819.23,2945.769,debit card,diesel,47.96,4.61,480.95,48.095,9,Aguie Berthomier,manager,11,Bristol
+447,23-03-2023,447,Killie Scotford,acolquhounce@oaic.gov.au,447,Umbrella,General Merchandise,6,469,3443.55,1033.065,credit card,diesel,20.3,5.34,313.57,31.357,5,Stanley Blundon,manager,20,Manchester
+448,24-03-2023,448,Bucky O'Connolly,rlorenscf@dyndns.org,448,Maps & Travel Guides,General Merchandise,34,869,7386.64,2215.992,credit card,diesel,33.87,6.42,307.04,30.704,8,Noelani Mathewes,manager,3,Liverpool
+449,25-03-2023,449,Norby Sarll,gmcgrathcg@wordpress.org,449,Sunglasses,General Merchandise,64,128,5498.33,1649.499,credit card,premium,6.98,8.56,414.71,41.471,10,Velma Doog,cashier,4,Leicester
+450,26-03-2023,450,Yetty Seak,pbransdonch@hc360.com,450,Gloves,General Merchandise,68,373,2287.83,686.349,credit card,premium,10.39,9.15,481.31,48.131,4,Jedd Duell,cashier,11,Worthing
+451,27-03-2023,451,Aldwin Pach,kmcnairci@webeden.co.uk,451,Engine Oil,Automotive,62,743,3156.42,946.926,debit card,premium,41.91,1.26,493.79,49.379,5,Ailis Knuckles,manager,1,Coventry
+452,28-03-2023,452,Mellisa Gate,khayworthcj@list-manage.com,452,Brake Fluid,Automotive,69,779,8810.82,2643.246,debit card,regular,30.46,2.13,10.51,1.051,3,Kathi Binch,attendant,6,Belfast
+453,29-03-2023,453,Letty Scoullar,hpreistck@google.de,453,Coolant,Automotive,5,637,3124.69,937.407,cash,diesel,35.36,2.17,158.38,15.838,8,Hale Roffe,attendant,12,Bradford
+454,30-03-2023,454,Gregoire Revitt,lthurlbycl@microsoft.com,454,Windshield Washer Fluid,Automotive,33,771,8601.17,2580.351,debit card,diesel,19.87,3.42,118.74,11.874,2,Noel Hugin,attendant,19,Derby
+455,31-03-2023,455,Talbot Loisi,fcroshercm@cam.ac.uk,455,Car Tyre Inflator,Automotive,80,544,4484,1345.2,credit card,regular,41.12,4.73,455.88,45.588,5,Ernestine Kennagh,cashier,13,Plymouth
+456,01-04-2023,456,Avrom Dinning,wainleycn@freewebs.com,456,Car Battery,Automotive,60,780,9783.56,2935.068,debit card,regular,6.46,5.56,296.1,29.61,7,Aguie Berthomier,manager,1,Westminster
+457,02-04-2023,457,Codi Temby,jstormouthco@github.com,457,Car Air Freshener,Automotive Accessories,31,180,6634.66,1990.398,cash,regular,17.25,2.51,17.84,1.784,9,Stanley Blundon,manager,20,Wolverhampton
+458,03-04-2023,458,Marlee Routhorn,dsaltmarshecp@seattletimes.com,458,Snacks (Chips),Food & Beverages,15,794,8430.39,2529.117,credit card,diesel,44.84,2.44,257.11,25.711,10,Noelani Mathewes,manager,5,Northampton
+459,04-04-2023,459,Cherlyn Ritzman,sbristowcq@godaddy.com,459,Soft Drinks,Food & Beverages,13,416,3721.44,1116.432,debit card,regular,23.26,6.47,492.4,49.24,1,Velma Doog,cashier,11,Norwich
+460,05-04-2023,460,Fair Lovejoy,chaysmancr@amazon.co.uk,460,Bottled Water,Food & Beverages,81,915,1048.06,314.418,debit card,regular,28.34,3.61,249.86,24.986,10,Jedd Duell,manager,9,Luton
+461,06-04-2023,461,Dana Goodding,ktytlercs@clickbank.net,461,Coffee,Food & Beverages,23,225,2060.44,618.132,credit card,premium,24.95,4.06,394.92,39.492,8,Ailis Knuckles,attendant,8,London
+462,07-04-2023,462,Bernadene Mennear,fshenfischct@mlb.com,462,Sandwiches,Food & Beverages,100,885,7816.78,2345.034,debit card,diesel,45.27,8.67,114.48,11.448,2,Kathi Binch,cashier,19,Birmingham
+463,08-04-2023,463,Aurlie Eatttok,rhatfullcu@ox.ac.uk,463,Chocolate Bars,Food & Beverages,74,122,2746.98,824.094,cash,premium,38.05,7.02,203.89,20.389,4,Hale Roffe,attendant,10,Portsmouth
+464,09-04-2023,464,Meridel Scuse,wsabatescv@pen.io,464,Energy Drinks,Food & Beverages,57,517,858.73,257.619,cash,premium,16.19,5.08,313.19,31.319,5,Noel Hugin,cashier,17,Southampton
+465,10-04-2023,465,Iona Manuele,csanneycw@howstuffworks.com,465,Ice Cream,Food & Beverages,20,326,34.11,10.233,debit card,diesel,16.74,3.2,142.61,14.261,6,Ernestine Kennagh,cashier,7,Nottingham
+466,11-04-2023,466,Nancee Durston,rmorrishcx@chron.com,466,Biscuits,Food & Beverages,10,806,9791.53,2937.459,debit card,premium,12.05,6.64,429.52,42.952,10,Aguie Berthomier,manager,17,Bristol
+467,12-04-2023,467,Spenser Panther,rduggancy@github.io,467,Instant Noodles,Food & Beverages,62,180,1987.51,596.253,cash,premium,23.86,1.95,475.89,47.589,5,Stanley Blundon,cashier,8,Manchester
+468,13-04-2023,468,Dagny Scutching,slecz@creativecommons.org,468,Cigarettes,Tobacco,43,733,9298.04,2789.412,credit card,regular,30.3,6.36,142.81,14.281,2,Noelani Mathewes,attendant,4,Liverpool
+469,14-04-2023,469,Nert Bratt,khayzerd0@buzzfeed.com,469,Cigar,Tobacco,72,348,2822.6,846.78,cash,diesel,24.1,2.69,113.79,11.379,8,Velma Doog,manager,11,Leicester
+470,15-04-2023,470,Llewellyn Goodbar,mstichalld1@gravatar.com,470,Mobile Phone Charger,Electronics,88,530,4399.61,1319.883,cash,premium,42.5,6.57,453.36,45.336,5,Jedd Duell,manager,17,Worthing
+471,16-04-2023,471,Luce Wieprecht,hloyd2@amazon.de,471,Power Bank,Electronics,63,217,7111.39,2133.417,debit card,diesel,32.08,9.05,46.26,4.626,10,Ailis Knuckles,cashier,14,Coventry
+472,17-04-2023,472,Michal Hanbury,emeehand3@sciencedirect.com,472,USB Cable,Electronics,45,124,66.75,20.025,credit card,premium,4.48,7.01,76.96,7.696,6,Kathi Binch,cashier,6,Belfast
+473,18-04-2023,473,Kania McCaffrey,fhayhurstd4@sogou.com,473,Car Wash Token,Services,3,852,6288.82,1886.646,cash,premium,24,7.61,475.65,47.565,6,Hale Roffe,manager,9,Bradford
+474,19-04-2023,474,Harriot Safhill,scockremd5@myspace.com,474,Lottery Tickets,Services,11,876,8479.4,2543.82,credit card,diesel,49.99,6.37,390.19,39.019,9,Noel Hugin,manager,17,Derby
+475,20-04-2023,475,Larisa Chidlow,erushburyd6@washington.edu,475,First Aid Kit,Safety,48,481,9979.78,2993.934,cash,regular,22.66,3.94,325.52,32.552,3,Ernestine Kennagh,cashier,8,Plymouth
+476,21-04-2023,476,Bunni Drayton,wcamidged7@nature.com,476,Fire Extinguisher,Safety,45,946,6552.68,1965.804,debit card,diesel,6.34,7.03,103.26,10.326,3,Aguie Berthomier,manager,11,Westminster
+477,22-04-2023,477,Alan Tallyn,bgallaherd8@bluehost.com,477,Umbrella,General Merchandise,49,395,5122.67,1536.801,cash,diesel,18.5,5.52,495.01,49.501,5,Stanley Blundon,manager,15,Wolverhampton
+478,23-04-2023,478,Retha Eddoes,eroscoed9@va.gov,478,Maps & Travel Guides,General Merchandise,27,683,8638.21,2591.463,debit card,regular,16.54,9.67,70.37,7.037,5,Noelani Mathewes,attendant,17,Northampton
+479,24-04-2023,479,Batsheva Wigmore,bperrida@prweb.com,479,Sunglasses,General Merchandise,96,769,3313.29,993.987,cash,diesel,44.2,9.85,419.37,41.937,10,Velma Doog,manager,20,Norwich
+480,25-04-2023,480,Codee Hedau,redingtondb@twitter.com,480,Gloves,General Merchandise,42,343,5244.17,1573.251,cash,regular,48.29,1.5,10.2,1.02,10,Jedd Duell,cashier,5,Luton
+481,26-04-2023,481,Kaela Blizard,tswinneydc@weather.com,481,Engine Oil,Automotive,85,866,4966.11,1489.833,debit card,regular,40.47,9.26,97.04,9.704,6,Ailis Knuckles,cashier,15,London
+482,27-04-2023,482,Kristoforo Musla,tmelindd@va.gov,482,Brake Fluid,Automotive,93,982,1860.88,558.264,debit card,premium,22.37,2.4,36.15,3.615,3,Kathi Binch,attendant,10,Birmingham
+483,28-04-2023,483,Rosie Caren,cvande@squidoo.com,483,Coolant,Automotive,89,254,9647.34,2894.202,cash,premium,22.85,3.87,113.23,11.323,2,Hale Roffe,attendant,17,Portsmouth
+484,29-04-2023,484,Niccolo Rendell,ikerrdf@ycombinator.com,484,Windshield Washer Fluid,Automotive,59,155,8260.33,2478.099,credit card,regular,32.1,1.14,194.93,19.493,10,Noel Hugin,manager,11,Southampton
+485,30-04-2023,485,Rahel Siseland,gmetterickedg@rambler.ru,485,Car Tyre Inflator,Automotive,70,935,6088.36,1826.508,cash,premium,40.13,4.86,448.3,44.83,1,Ernestine Kennagh,cashier,3,Nottingham
+486,01-05-2023,486,Dore Ditter,rgeavesdh@hhs.gov,486,Car Battery,Automotive,10,635,6909.48,2072.844,cash,diesel,18.52,1.26,378.29,37.829,4,Aguie Berthomier,manager,3,Bristol
+487,02-05-2023,487,Barde Howsan,calansdi@networksolutions.com,487,Car Air Freshener,Automotive Accessories,65,544,4412.59,1323.777,credit card,regular,14.19,2.36,135.11,13.511,2,Stanley Blundon,attendant,2,Manchester
+488,03-05-2023,488,Norris Robottham,bisakovitchdj@freewebs.com,488,Snacks (Chips),Food & Beverages,28,739,2663.95,799.185,credit card,regular,44.63,4.5,282.29,28.229,4,Noelani Mathewes,attendant,10,Liverpool
+489,04-05-2023,489,Hedwig Ruff,wsuattdk@sun.com,489,Soft Drinks,Food & Beverages,46,316,6202.44,1860.732,credit card,premium,12.39,1.93,117.95,11.795,5,Velma Doog,attendant,8,Leicester
+490,05-05-2023,490,Nanni Stambridge,mpregaldl@yellowpages.com,490,Bottled Water,Food & Beverages,27,730,5608.45,1682.535,debit card,diesel,23.68,2.62,244.3,24.43,5,Jedd Duell,cashier,8,Worthing
+491,06-05-2023,491,Ardelia Arpin,irimbaultdm@gravatar.com,491,Coffee,Food & Beverages,88,477,9001.01,2700.303,credit card,premium,5.41,3.24,352.14,35.214,5,Ailis Knuckles,cashier,14,Coventry
+492,07-05-2023,492,Jorry Bemand,lelfedn@amazonaws.com,492,Sandwiches,Food & Beverages,100,479,3257.61,977.283,cash,premium,18.55,8.97,207.7,20.77,6,Kathi Binch,cashier,13,Belfast
+493,08-05-2023,493,Emmye Brownrigg,wchadbournedo@about.me,493,Chocolate Bars,Food & Beverages,37,208,5126.35,1537.905,credit card,regular,17.86,9.46,209.79,20.979,10,Hale Roffe,manager,1,Bradford
+494,09-05-2023,494,Loretta Comer,fdranedp@sphinn.com,494,Energy Drinks,Food & Beverages,80,718,5618.14,1685.442,cash,diesel,14.44,2.91,27,2.7,8,Noel Hugin,manager,14,Derby
+495,10-05-2023,495,Irena Cutchee,bblewisdq@deliciousdays.com,495,Ice Cream,Food & Beverages,66,636,5252.53,1575.759,credit card,diesel,6.14,1.44,305.41,30.541,5,Ernestine Kennagh,attendant,13,Plymouth
+496,11-05-2023,496,Spencer Landsman,rrozecdr@devhub.com,496,Biscuits,Food & Beverages,40,740,6165.46,1849.638,debit card,premium,40.77,9.38,73.11,7.311,10,Aguie Berthomier,manager,13,Westminster
+497,12-05-2023,497,Rufus Branchett,esnarieds@nymag.com,497,Instant Noodles,Food & Beverages,56,618,5822.52,1746.756,credit card,diesel,24.53,4.52,184.62,18.462,5,Stanley Blundon,attendant,9,Wolverhampton
+498,13-05-2023,498,Fred Siggins,nmacfadzandt@wikipedia.org,498,Cigarettes,Tobacco,82,301,4124.37,1237.311,cash,regular,38.69,1.19,285.41,28.541,7,Noelani Mathewes,manager,6,Northampton
+499,14-05-2023,499,Carline Karleman,amaitlanddu@uiuc.edu,499,Cigar,Tobacco,30,840,3077.08,923.124,debit card,premium,10.22,2.89,429.22,42.922,10,Velma Doog,manager,8,Norwich
+500,15-05-2023,500,Shirl Huniwall,trosbothamdv@archive.org,500,Mobile Phone Charger,Electronics,4,211,6169.71,1850.913,credit card,premium,42.76,6.68,442.11,44.211,3,Jedd Duell,manager,9,Luton
+501,16-05-2023,501,Marc Oakes,sessondw@hc360.com,501,Power Bank,Electronics,39,128,5583.15,1674.945,cash,regular,28.27,8.51,243.86,24.386,8,Ailis Knuckles,cashier,12,London
+502,17-05-2023,502,Hurley Rearie,asevittdx@google.ca,502,USB Cable,Electronics,50,616,6059.33,1817.799,debit card,diesel,43.71,6.38,401.99,40.199,2,Kathi Binch,cashier,15,Birmingham
+503,18-05-2023,503,Xerxes Blazejewski,dmahaddiedy@house.gov,503,Car Wash Token,Services,6,307,8543.17,2562.951,credit card,diesel,31,3.23,181.95,18.195,3,Hale Roffe,cashier,12,Portsmouth
+504,19-05-2023,504,Vinni McQuorkel,ocalfdz@theatlantic.com,504,Lottery Tickets,Services,52,565,16.6,4.98,credit card,premium,23.62,4.3,110.19,11.019,7,Noel Hugin,manager,5,Southampton
+505,20-05-2023,505,Derry Tayspell,gmulloche0@pbs.org,505,First Aid Kit,Safety,9,314,3958.37,1187.511,cash,premium,29.67,6.51,98.06,9.806,7,Ernestine Kennagh,manager,10,Nottingham
+506,21-05-2023,506,Bud Matula,oelfese1@hc360.com,506,Fire Extinguisher,Safety,45,285,9939.85,2981.955,credit card,premium,9.55,9.94,315.81,31.581,5,Aguie Berthomier,manager,11,Bristol
+507,22-05-2023,507,Alica Decent,flandone2@cnet.com,507,Umbrella,General Merchandise,97,712,2208.81,662.643,credit card,regular,11.29,4.64,212.53,21.253,4,Stanley Blundon,cashier,7,Manchester
+508,23-05-2023,508,Ario Statefield,mkistinge3@cloudflare.com,508,Maps & Travel Guides,General Merchandise,52,570,5097.08,1529.124,debit card,regular,4.88,2.59,290.84,29.084,3,Noelani Mathewes,manager,8,Liverpool
+509,24-05-2023,509,Eolanda Sisland,aeymore4@xing.com,509,Sunglasses,General Merchandise,77,965,5104.65,1531.395,debit card,regular,8.23,6.31,147.32,14.732,1,Velma Doog,manager,17,Leicester
+510,25-05-2023,510,Arvy Rowan,tcattermulle5@ycombinator.com,510,Gloves,General Merchandise,59,387,6434.13,1930.239,cash,regular,24.76,6.33,168.4,16.84,6,Jedd Duell,attendant,12,Worthing
+511,26-05-2023,511,Vaughn Lewson,ncussene6@360.cn,511,Engine Oil,Automotive,97,663,946.25,283.875,credit card,premium,20.82,7.56,22.39,2.239,9,Ailis Knuckles,manager,18,Coventry
+512,27-05-2023,512,Steven Clemes,cyeowelle7@twitpic.com,512,Brake Fluid,Automotive,7,380,4478.19,1343.457,credit card,regular,24.3,1.27,469.73,46.973,4,Kathi Binch,manager,16,Belfast
+513,28-05-2023,513,Marcille Vargas,ifingletone8@tiny.cc,513,Coolant,Automotive,53,769,9209.79,2762.937,credit card,regular,42.65,7.98,105.11,10.511,2,Hale Roffe,cashier,17,Bradford
+514,29-05-2023,514,Marji Enticott,jeathornee9@typepad.com,514,Windshield Washer Fluid,Automotive,95,573,6934.27,2080.281,credit card,diesel,34.6,8.19,320.47,32.047,4,Noel Hugin,cashier,6,Derby
+515,30-05-2023,515,Rubin Crebo,lstriplingea@sciencedaily.com,515,Car Tyre Inflator,Automotive,61,301,5378.67,1613.601,debit card,diesel,21.21,9.62,193.2,19.32,3,Ernestine Kennagh,manager,14,Plymouth
+516,31-05-2023,516,Woodie Malcolmson,gjordineeb@vinaora.com,516,Car Battery,Automotive,96,132,8286.02,2485.806,credit card,regular,31.73,5.82,223.13,22.313,8,Aguie Berthomier,attendant,20,Westminster
+517,01-06-2023,517,Ave Atte-Stone,csandomec@nationalgeographic.com,517,Car Air Freshener,Automotive Accessories,48,638,3220.04,966.012,debit card,premium,18.63,3.46,260.38,26.038,5,Stanley Blundon,manager,4,Wolverhampton
+518,02-06-2023,518,Morgun Hegerty,elauranceed@admin.ch,518,Snacks (Chips),Food & Beverages,31,894,4483.75,1345.125,credit card,regular,20.46,6.91,267.52,26.752,10,Noelani Mathewes,attendant,1,Northampton
+519,03-06-2023,519,Prudence Greatbatch,fmormanee@mapquest.com,519,Soft Drinks,Food & Beverages,2,347,9507.84,2852.352,debit card,regular,33.6,3.94,420.5,42.05,5,Velma Doog,attendant,15,Norwich
+520,04-06-2023,520,Brocky Ritzman,slankesteref@ebay.com,520,Bottled Water,Food & Beverages,55,284,9908.9,2972.67,credit card,diesel,7.39,5.09,367.26,36.726,6,Jedd Duell,manager,1,Luton
+521,05-06-2023,521,Luke Coldtart,mtuisoneg@abc.net.au,521,Coffee,Food & Beverages,99,160,790.91,237.273,debit card,premium,4.01,5.13,447.68,44.768,8,Ailis Knuckles,cashier,12,London
+522,06-06-2023,522,Mitchel Ivanonko,swoolatteh@dion.ne.jp,522,Sandwiches,Food & Beverages,76,679,8088.96,2426.688,cash,diesel,4.22,7.09,85.4,8.54,2,Kathi Binch,attendant,3,Birmingham
+523,07-06-2023,523,Iseabal Foxall,hgalwayei@free.fr,523,Chocolate Bars,Food & Beverages,47,777,6810.78,2043.234,cash,premium,46,8.07,495.62,49.562,2,Hale Roffe,attendant,12,Portsmouth
+524,08-06-2023,524,Cosette Jepson,mlippoej@t-online.de,524,Energy Drinks,Food & Beverages,11,633,7682.79,2304.837,credit card,diesel,15.03,6.2,214.9,21.49,5,Noel Hugin,attendant,19,Southampton
+525,09-06-2023,525,Aindrea Guerrero,rcornessek@earthlink.net,525,Ice Cream,Food & Beverages,86,535,2977.62,893.286,cash,premium,33.25,5.62,360.6,36.06,6,Ernestine Kennagh,cashier,10,Nottingham
+526,10-06-2023,526,Ozzie Trammel,wellcockel@washingtonpost.com,526,Biscuits,Food & Beverages,87,733,478.19,143.457,cash,diesel,13.2,1.2,492.03,49.203,3,Aguie Berthomier,attendant,7,Bristol
+527,11-06-2023,527,Ulises Ossulton,tpickthorneem@prlog.org,527,Instant Noodles,Food & Beverages,78,117,9045.25,2713.575,cash,premium,15.61,1.51,370.27,37.027,1,Stanley Blundon,cashier,15,Manchester
+528,12-06-2023,528,Edgardo Valadez,ggreenhoughen@wix.com,528,Cigarettes,Tobacco,12,768,9827.6,2948.28,credit card,diesel,38.95,5.68,30.45,3.045,5,Noelani Mathewes,cashier,11,Liverpool
+529,13-06-2023,529,Terrance Mossom,bsweatmaneo@google.co.jp,529,Cigar,Tobacco,31,177,5166.4,1549.92,debit card,regular,14.93,3.31,252.94,25.294,10,Velma Doog,manager,10,Leicester
+530,14-06-2023,530,Vincenty Bartolozzi,cdillicateep@i2i.jp,530,Mobile Phone Charger,Electronics,55,444,8132.33,2439.699,debit card,regular,30.06,4.05,118.31,11.831,8,Jedd Duell,attendant,9,Worthing
+531,15-06-2023,531,Fredericka Messruther,wpaddickeq@yolasite.com,531,Power Bank,Electronics,78,797,7310.08,2193.024,debit card,diesel,2.71,3.47,254.06,25.406,1,Ailis Knuckles,attendant,14,Coventry
+532,16-06-2023,532,Erv Kemell,gtrayforder@wiley.com,532,USB Cable,Electronics,18,672,4882.31,1464.693,cash,premium,23.48,8.38,312.73,31.273,9,Kathi Binch,cashier,13,Belfast
+533,17-06-2023,533,Alvie Juszkiewicz,cplaites@slate.com,533,Car Wash Token,Services,70,905,700.45,210.135,cash,premium,45.18,5.95,266.51,26.651,1,Hale Roffe,manager,13,Bradford
+534,18-06-2023,534,Arlen Starbucke,scrosset@ifeng.com,534,Lottery Tickets,Services,19,610,1416,424.8,cash,premium,22.43,2.45,254.07,25.407,2,Noel Hugin,cashier,17,Derby
+535,19-06-2023,535,Gnni Bullivent,fcanteroeu@domainmarket.com,535,First Aid Kit,Safety,85,587,6295.92,1888.776,credit card,regular,8.62,2.92,214.91,21.491,8,Ernestine Kennagh,attendant,6,Plymouth
+536,20-06-2023,536,Corissa Cottesford,gmckirdyev@wired.com,536,Fire Extinguisher,Safety,69,861,4062.54,1218.762,credit card,regular,40.55,4.03,491.69,49.169,2,Aguie Berthomier,manager,18,Westminster
+537,21-06-2023,537,Chaim Pietruszewicz,gantoschew@facebook.com,537,Umbrella,General Merchandise,57,951,7735.52,2320.656,credit card,diesel,31.64,1.01,65.83,6.583,8,Stanley Blundon,cashier,18,Wolverhampton
+538,22-06-2023,538,Rhodie Vasyutin,llambertazziex@state.gov,538,Maps & Travel Guides,General Merchandise,64,546,6271.34,1881.402,debit card,regular,46.56,3.07,467.59,46.759,6,Noelani Mathewes,cashier,4,Northampton
+539,23-06-2023,539,Celestyna Rothschild,dannisey@pagesperso-orange.fr,539,Sunglasses,General Merchandise,53,267,7200.99,2160.297,cash,regular,40.5,7.16,158.01,15.801,4,Velma Doog,manager,13,Norwich
+540,24-06-2023,540,Hulda Scotting,blonnonez@discuz.net,540,Gloves,General Merchandise,53,488,560.95,168.285,credit card,premium,15.48,6.44,71.16,7.116,6,Jedd Duell,cashier,3,Luton
+541,25-06-2023,541,Zebulen Ivatt,jlapleyf0@cloudflare.com,541,Engine Oil,Automotive,36,654,3843.21,1152.963,credit card,premium,15.29,5.45,98.78,9.878,10,Ailis Knuckles,manager,1,London
+542,26-06-2023,542,Godfry Ludgate,arawsthornef1@google.cn,542,Brake Fluid,Automotive,69,932,7365.01,2209.503,debit card,regular,39.72,6.8,284.31,28.431,5,Kathi Binch,cashier,4,Birmingham
+543,27-06-2023,543,Isidor Abrashkov,kmeaf2@cargocollective.com,543,Coolant,Automotive,30,490,6601.31,1980.393,credit card,regular,18.32,6.87,118.39,11.839,4,Hale Roffe,manager,8,Portsmouth
+544,28-06-2023,544,Poul Stoggles,cmoorcroftf3@rediff.com,544,Windshield Washer Fluid,Automotive,89,774,395.59,118.677,debit card,diesel,12.64,5.58,293.42,29.342,2,Noel Hugin,attendant,8,Southampton
+545,29-06-2023,545,Meggy Areles,cmilleaf4@apache.org,545,Car Tyre Inflator,Automotive,64,319,2114.54,634.362,debit card,diesel,44.55,6.44,44.42,4.442,1,Ernestine Kennagh,attendant,18,Nottingham
+546,30-06-2023,546,Kirsteni Buney,bsaddf5@un.org,546,Car Battery,Automotive,98,305,234.53,70.359,debit card,regular,42.07,1.27,379.61,37.961,7,Aguie Berthomier,cashier,14,Bristol
+547,01-07-2023,547,Ira Haglinton,agurdenf6@reverbnation.com,547,Car Air Freshener,Automotive Accessories,30,689,1168.55,350.565,cash,regular,22.67,4.02,253.44,25.344,1,Stanley Blundon,attendant,18,Manchester
+548,02-07-2023,548,Dallis Mancell,ljennerf7@symantec.com,548,Snacks (Chips),Food & Beverages,8,371,4599.82,1379.946,cash,regular,34.59,9.91,314.47,31.447,10,Noelani Mathewes,attendant,4,Liverpool
+549,03-07-2023,549,Lorna Terry,nrudigerf8@timesonline.co.uk,549,Soft Drinks,Food & Beverages,65,554,1178.03,353.409,cash,regular,17.85,7.5,235.9,23.59,7,Velma Doog,manager,4,Leicester
+550,04-07-2023,550,Margit Magnay,galcottf9@canalblog.com,550,Bottled Water,Food & Beverages,35,593,2731.47,819.441,debit card,regular,12.27,9.6,433.81,43.381,4,Jedd Duell,cashier,6,Worthing
+551,05-07-2023,551,Freddy Frediani,alemmfa@google.co.uk,551,Coffee,Food & Beverages,61,419,7312.57,2193.771,cash,premium,29.95,2.48,93.76,9.376,9,Ailis Knuckles,attendant,19,Coventry
+552,06-07-2023,552,Susanna Carnduff,holdmanfb@cbslocal.com,552,Sandwiches,Food & Beverages,64,579,9083.43,2725.029,cash,regular,2.2,2.48,289.33,28.933,9,Kathi Binch,cashier,6,Belfast
+553,07-07-2023,553,Liz Durnan,dsecombefc@ehow.com,553,Chocolate Bars,Food & Beverages,35,968,7286.95,2186.085,cash,premium,9.3,9.64,495.63,49.563,6,Hale Roffe,cashier,19,Bradford
+554,08-07-2023,554,Clarita Wilkes,mvenediktovfd@slate.com,554,Energy Drinks,Food & Beverages,92,357,1459.96,437.988,cash,diesel,7.59,6.48,191.94,19.194,1,Noel Hugin,manager,2,Derby
+555,09-07-2023,555,Terrell Larkworthy,steapefe@prlog.org,555,Ice Cream,Food & Beverages,17,377,8553.5,2566.05,credit card,premium,23.77,7.96,397.23,39.723,1,Ernestine Kennagh,attendant,18,Plymouth
+556,10-07-2023,556,Genevieve Tomasi,dthireauff@vinaora.com,556,Biscuits,Food & Beverages,79,406,4969.15,1490.745,cash,regular,39.87,5.86,176.46,17.646,7,Aguie Berthomier,cashier,3,Westminster
+557,11-07-2023,557,Mabelle Guerre,kcurrorfg@freewebs.com,557,Instant Noodles,Food & Beverages,89,512,5715.16,1714.548,credit card,premium,31.16,1.68,184.82,18.482,5,Stanley Blundon,cashier,6,Wolverhampton
+558,12-07-2023,558,Allan Hayter,tcarswellfh@hatena.ne.jp,558,Cigarettes,Tobacco,89,109,9164.02,2749.206,cash,regular,6.91,1.61,369.1,36.91,3,Noelani Mathewes,cashier,20,Northampton
+559,13-07-2023,559,Lenette Pover,jdettmarfi@freewebs.com,559,Cigar,Tobacco,71,833,6787.45,2036.235,cash,regular,37.31,4.33,492.2,49.22,7,Velma Doog,cashier,19,Norwich
+560,14-07-2023,560,Ashlen Collidge,bazamfj@amazonaws.com,560,Mobile Phone Charger,Electronics,39,157,5510,1653,cash,regular,26.85,1.67,187.3,18.73,3,Jedd Duell,manager,2,Luton
+561,15-07-2023,561,Carlynne Elphey,ybolefk@ibm.com,561,Power Bank,Electronics,63,287,8006.27,2401.881,credit card,diesel,17.78,3.5,406.5,40.65,7,Ailis Knuckles,manager,6,London
+562,16-07-2023,562,Peder Hebden,fglasbyfl@cafepress.com,562,USB Cable,Electronics,72,530,6579.46,1973.838,debit card,diesel,19.28,6.58,440.03,44.003,8,Kathi Binch,attendant,11,Birmingham
+563,17-07-2023,563,Rodolphe Lukianov,jalebrookefm@amazon.co.uk,563,Car Wash Token,Services,96,827,7573.69,2272.107,credit card,premium,42.91,3.82,338.23,33.823,8,Hale Roffe,manager,2,Portsmouth
+564,18-07-2023,564,Kinny Gerssam,lpettiefn@twitter.com,564,Lottery Tickets,Services,9,141,934.19,280.257,debit card,premium,16.28,2.13,237.26,23.726,8,Noel Hugin,manager,3,Southampton
+565,19-07-2023,565,Shelba Boscher,kdowfo@engadget.com,565,First Aid Kit,Safety,76,869,7033.79,2110.137,cash,diesel,34.66,3.84,140.33,14.033,8,Ernestine Kennagh,attendant,18,Nottingham
+566,20-07-2023,566,Willyt Muldowney,hubsdellfp@howstuffworks.com,566,Fire Extinguisher,Safety,69,853,4990.46,1497.138,debit card,premium,49.92,1.7,315.65,31.565,10,Aguie Berthomier,attendant,1,Bristol
+567,21-07-2023,567,Tommi Imlen,ekeamfq@phpbb.com,567,Umbrella,General Merchandise,17,708,1414.41,424.323,cash,diesel,32.83,1.39,258.26,25.826,8,Stanley Blundon,manager,6,Manchester
+568,22-07-2023,568,Lacee Loutheane,ohotsonfr@statcounter.com,568,Maps & Travel Guides,General Merchandise,72,890,9377.86,2813.358,credit card,diesel,39.44,2.33,3.19,0.319,8,Noelani Mathewes,manager,4,Liverpool
+569,23-07-2023,569,Brandice Mattiacci,mlightwingfs@squarespace.com,569,Sunglasses,General Merchandise,35,571,5881.73,1764.519,credit card,regular,25.21,5.15,453.87,45.387,8,Velma Doog,attendant,14,Leicester
+570,24-07-2023,570,Erinn Sivil,tvedenisovft@samsung.com,570,Gloves,General Merchandise,93,132,4377.19,1313.157,cash,diesel,3.03,2.09,363.71,36.371,8,Jedd Duell,manager,2,Worthing
+571,25-07-2023,571,Harlan Rilston,mcescottifu@blogspot.com,571,Engine Oil,Automotive,59,735,9461.58,2838.474,debit card,premium,23.92,8.94,497.88,49.788,10,Ailis Knuckles,attendant,7,Coventry
+572,26-07-2023,572,Gertie Rable,jlarterfv@so-net.ne.jp,572,Brake Fluid,Automotive,83,935,801.07,240.321,debit card,diesel,24.41,5.79,474.49,47.449,7,Kathi Binch,manager,1,Belfast
+573,27-07-2023,573,Clarabelle Satch,tbagleyfw@multiply.com,573,Coolant,Automotive,16,913,5892.47,1767.741,cash,regular,20.42,2.76,20.94,2.094,9,Hale Roffe,attendant,18,Bradford
+574,28-07-2023,574,Miquela Peasnone,clysfx@cam.ac.uk,574,Windshield Washer Fluid,Automotive,96,161,6220.82,1866.246,credit card,premium,34.8,3.93,432.54,43.254,7,Noel Hugin,manager,5,Derby
+575,29-07-2023,575,Lutero Cuddihy,abaybuttfy@deviantart.com,575,Car Tyre Inflator,Automotive,71,307,8270.94,2481.282,credit card,diesel,22.85,5.32,99.51,9.951,10,Ernestine Kennagh,cashier,8,Plymouth
+576,30-07-2023,576,Berne Lentsch,ebendafz@phpbb.com,576,Car Battery,Automotive,27,998,1179.83,353.949,credit card,premium,14.05,2.16,269.49,26.949,8,Aguie Berthomier,manager,19,Westminster
+577,31-07-2023,577,Andonis Flaune,ndampierg0@mediafire.com,577,Car Air Freshener,Automotive Accessories,98,426,9906,2971.8,credit card,regular,17.86,2.27,425.43,42.543,10,Stanley Blundon,attendant,1,Wolverhampton
+578,01-08-2023,578,Marie-jeanne Wye,oloodyg1@prnewswire.com,578,Snacks (Chips),Food & Beverages,6,446,6081.3,1824.39,cash,premium,16.98,8.56,77.92,7.792,10,Noelani Mathewes,cashier,5,Northampton
+579,02-08-2023,579,Dimitri Kas,freubleg2@list-manage.com,579,Soft Drinks,Food & Beverages,86,470,7122.18,2136.654,cash,diesel,31,6.36,416.72,41.672,2,Velma Doog,manager,6,Norwich
+580,03-08-2023,580,Corbie Twinborne,vmanwaringg3@sohu.com,580,Bottled Water,Food & Beverages,80,210,3962.62,1188.786,credit card,premium,49.06,3.86,357.91,35.791,3,Jedd Duell,attendant,14,Luton
+581,04-08-2023,581,Cheslie Libbis,gkeirlg4@sakura.ne.jp,581,Coffee,Food & Beverages,65,380,217.09,65.127,cash,regular,29.02,7.54,187.27,18.727,9,Ailis Knuckles,attendant,13,London
+582,05-08-2023,582,Nessie Paterson,mboatwrightg5@ucoz.com,582,Sandwiches,Food & Beverages,61,560,8481.88,2544.564,cash,premium,14.21,5.22,334.7,33.47,9,Kathi Binch,attendant,18,Birmingham
+583,06-08-2023,583,Federica Whitters,kcaldeirog6@businessweek.com,583,Chocolate Bars,Food & Beverages,73,939,9806.33,2941.899,credit card,premium,39.95,7.87,213.35,21.335,5,Hale Roffe,manager,17,Portsmouth
+584,07-08-2023,584,Rahel Russam,gbootyg7@a8.net,584,Energy Drinks,Food & Beverages,54,761,1823.16,546.948,credit card,regular,25.29,5.46,295.31,29.531,9,Noel Hugin,manager,20,Southampton
+585,08-08-2023,585,Goldarina Iliffe,igiacominig8@newsvine.com,585,Ice Cream,Food & Beverages,41,745,419.74,125.922,cash,regular,39.29,6.57,283.92,28.392,2,Ernestine Kennagh,cashier,6,Nottingham
+586,09-08-2023,586,Judd Ruzicka,lbeverageg9@ftc.gov,586,Biscuits,Food & Beverages,91,484,4256.76,1277.028,cash,premium,21.84,1,315.85,31.585,8,Aguie Berthomier,attendant,19,Bristol
+587,10-08-2023,587,Niko Breyt,bconnoldga@hexun.com,587,Instant Noodles,Food & Beverages,22,466,2762.68,828.804,debit card,diesel,18.9,4.79,495.48,49.548,4,Stanley Blundon,attendant,17,Manchester
+588,11-08-2023,588,Keely Perritt,jmickleburghgb@berkeley.edu,588,Cigarettes,Tobacco,93,210,9666.71,2900.013,credit card,regular,37.86,7.83,401.42,40.142,2,Noelani Mathewes,manager,16,Liverpool
+589,12-08-2023,589,Jarid Brende,sslemminggc@columbia.edu,589,Cigar,Tobacco,31,139,3908.14,1172.442,cash,premium,29.34,3.02,323.62,32.362,8,Velma Doog,manager,9,Leicester
+590,13-08-2023,590,Althea Coucher,cbohlensgd@vinaora.com,590,Mobile Phone Charger,Electronics,95,518,9085.29,2725.587,credit card,diesel,26.32,5.39,281.43,28.143,5,Jedd Duell,cashier,10,Worthing
+591,14-08-2023,591,Terri Nealon,ademougeotge@mit.edu,591,Power Bank,Electronics,66,876,1631.27,489.381,debit card,diesel,17.08,5.72,326.31,32.631,4,Ailis Knuckles,cashier,16,Coventry
+592,15-08-2023,592,Hobart Dilworth,athornegf@smh.com.au,592,USB Cable,Electronics,31,721,4937.47,1481.241,credit card,diesel,39.66,1.53,68.15,6.815,8,Kathi Binch,manager,4,Belfast
+593,16-08-2023,593,Jojo MacCoughen,jstrongmangg@facebook.com,593,Car Wash Token,Services,54,187,1434.63,430.389,cash,diesel,45.15,1.72,497.88,49.788,2,Hale Roffe,cashier,19,Bradford
+594,17-08-2023,594,Sibel Monier,gelgeygh@infoseek.co.jp,594,Lottery Tickets,Services,76,357,5300.03,1590.009,cash,regular,45.5,5.54,390.21,39.021,3,Noel Hugin,cashier,8,Derby
+595,18-08-2023,595,Jerad Driscoll,fbrazeargi@unesco.org,595,First Aid Kit,Safety,38,320,1724.24,517.272,cash,regular,29.44,5.02,462.24,46.224,9,Ernestine Kennagh,attendant,8,Plymouth
+596,19-08-2023,596,Veronike Penwright,evangj@jalbum.net,596,Fire Extinguisher,Safety,71,361,9646.83,2894.049,debit card,diesel,15.77,3.92,97.52,9.752,2,Aguie Berthomier,manager,11,Westminster
+597,20-08-2023,597,Lavena Gabbot,kcappelgk@geocities.com,597,Umbrella,General Merchandise,89,844,5014.79,1504.437,cash,regular,42.17,8.37,56.26,5.626,5,Stanley Blundon,manager,7,Wolverhampton
+598,21-08-2023,598,Marty Jouhandeau,gloftusgl@ucoz.com,598,Maps & Travel Guides,General Merchandise,12,918,1208.48,362.544,cash,regular,46.89,5.21,395.61,39.561,3,Noelani Mathewes,cashier,18,Northampton
+599,22-08-2023,599,Claudia Stemson,vokeringm@ezinearticles.com,599,Sunglasses,General Merchandise,7,392,3645.68,1093.704,cash,diesel,49.26,5.16,208.52,20.852,6,Velma Doog,cashier,19,Norwich
+600,23-08-2023,600,Aili Moogan,rsurgeongn@cafepress.com,600,Gloves,General Merchandise,42,593,3080.45,924.135,credit card,premium,4.12,9.69,498.19,49.819,2,Jedd Duell,attendant,15,Luton
+601,24-08-2023,601,Ernestine Delnevo,ckainesgo@icq.com,601,Engine Oil,Automotive,6,784,4472.24,1341.672,credit card,diesel,16.2,2.9,94.12,9.412,7,Ailis Knuckles,manager,15,London
+602,25-08-2023,602,Constancia Boldecke,dtoffolettogp@epa.gov,602,Brake Fluid,Automotive,6,574,1827.49,548.247,cash,premium,13.71,1.8,359.78,35.978,1,Kathi Binch,cashier,13,Birmingham
+603,26-08-2023,603,Alexis Humphrys,dfaulknergq@admin.ch,603,Coolant,Automotive,36,108,6424.09,1927.227,credit card,premium,40.15,4.72,251.81,25.181,8,Hale Roffe,attendant,2,Portsmouth
+604,27-08-2023,604,Thornton Windridge,cdarwengr@usnews.com,604,Windshield Washer Fluid,Automotive,51,747,3145.61,943.683,debit card,regular,44.52,8.83,308.2,30.82,6,Noel Hugin,manager,11,Southampton
+605,28-08-2023,605,Merrill Skerman,imcnameegs@furl.net,605,Car Tyre Inflator,Automotive,77,593,7097.55,2129.265,debit card,regular,23.16,2.37,13.22,1.322,4,Ernestine Kennagh,cashier,6,Nottingham
+606,29-08-2023,606,Amelina Hirsch,daxellgt@1688.com,606,Car Battery,Automotive,82,884,8836.83,2651.049,cash,premium,14.88,6.81,100.42,10.042,1,Aguie Berthomier,manager,14,Bristol
+607,30-08-2023,607,Court Scones,amahadygu@amazon.co.jp,607,Car Air Freshener,Automotive Accessories,42,896,5963.84,1789.152,debit card,regular,4.74,4,278.09,27.809,1,Stanley Blundon,attendant,16,Manchester
+608,31-08-2023,608,Roddie Croxon,sfussellgv@paypal.com,608,Snacks (Chips),Food & Beverages,99,212,6121.97,1836.591,credit card,diesel,27.01,3.59,228.82,22.882,5,Noelani Mathewes,attendant,16,Liverpool
+609,01-09-2023,609,Nickolai Seydlitz,cellettgw@issuu.com,609,Soft Drinks,Food & Beverages,62,686,6367.97,1910.391,debit card,regular,24.32,4.2,152.91,15.291,6,Velma Doog,manager,10,Leicester
+610,02-09-2023,610,Audrie Gillebride,gpirazzigx@ft.com,610,Bottled Water,Food & Beverages,16,761,2562.35,768.705,cash,premium,23.98,9.63,415.89,41.589,9,Jedd Duell,cashier,3,Worthing
+611,03-09-2023,611,Hannie Gowry,bspeedinggy@google.com,611,Coffee,Food & Beverages,1,495,9048.38,2714.514,cash,premium,33.31,9.9,338.64,33.864,3,Ailis Knuckles,attendant,18,Coventry
+612,04-09-2023,612,Aldus Bauser,ahandgz@list-manage.com,612,Sandwiches,Food & Beverages,7,829,1325.8,397.74,credit card,regular,38.01,7.33,233.99,23.399,7,Kathi Binch,manager,1,Belfast
+613,05-09-2023,613,Modesta Kopje,rmccoyh0@scribd.com,613,Chocolate Bars,Food & Beverages,19,980,5185.14,1555.542,cash,diesel,49.48,5.23,488.59,48.859,4,Hale Roffe,manager,12,Bradford
+614,06-09-2023,614,Ephrayim Neesham,bhindenbergerh1@themeforest.net,614,Energy Drinks,Food & Beverages,8,411,3739.51,1121.853,cash,regular,41.55,8.12,178.01,17.801,6,Noel Hugin,manager,4,Derby
+615,07-09-2023,615,Trumann Seifenmacher,hmelbourneh2@slashdot.org,615,Ice Cream,Food & Beverages,2,337,8055.52,2416.656,cash,regular,43,4.31,377.47,37.747,2,Ernestine Kennagh,attendant,17,Plymouth
+616,08-09-2023,616,Caitrin Clynman,acawth3@ebay.co.uk,616,Biscuits,Food & Beverages,85,190,7860.08,2358.024,credit card,diesel,23.1,7.1,17.23,1.723,5,Aguie Berthomier,attendant,13,Westminster
+617,09-09-2023,617,Wyndham Swaddle,jmcmonniesh4@opera.com,617,Instant Noodles,Food & Beverages,70,377,4362.55,1308.765,credit card,diesel,24.46,3.62,304.89,30.489,3,Stanley Blundon,manager,13,Wolverhampton
+618,10-09-2023,618,Kaila Spinelli,dgillih5@census.gov,618,Cigarettes,Tobacco,36,523,7377.24,2213.172,cash,regular,23.87,8.09,284.71,28.471,4,Noelani Mathewes,cashier,19,Northampton
+619,11-09-2023,619,Conan Weatherdon,vkelbererh6@moonfruit.com,619,Cigar,Tobacco,84,711,4419.18,1325.754,credit card,regular,44.61,9.3,157.84,15.784,4,Velma Doog,cashier,16,Norwich
+620,12-09-2023,620,Templeton Polotti,rvasilkovh7@cam.ac.uk,620,Mobile Phone Charger,Electronics,23,879,2426.3,727.89,cash,diesel,7.04,2.55,303.07,30.307,2,Jedd Duell,manager,3,Luton
+621,13-09-2023,621,Mill Gowanson,pjirekh8@businesswire.com,621,Power Bank,Electronics,79,899,4578.84,1373.652,cash,premium,4.1,6.54,75.19,7.519,7,Ailis Knuckles,attendant,15,London
+622,14-09-2023,622,Roxanne Mandel,eburgessh9@sun.com,622,USB Cable,Electronics,74,966,2254.72,676.416,cash,premium,35.71,4.2,251.31,25.131,7,Kathi Binch,manager,14,Birmingham
+623,15-09-2023,623,Vannie Stowte,fticksallha@printfriendly.com,623,Car Wash Token,Services,31,170,1273.56,382.068,credit card,premium,14.29,6.1,150.02,15.002,4,Hale Roffe,manager,13,Portsmouth
+624,16-09-2023,624,Normy Bestwall,qbeedhamhb@nih.gov,624,Lottery Tickets,Services,19,397,4846.95,1454.085,cash,regular,14.25,3.07,344.4,34.44,8,Noel Hugin,manager,2,Southampton
+625,17-09-2023,625,Ham Flitcroft,dwickershamhc@drupal.org,625,First Aid Kit,Safety,30,260,5701.89,1710.567,cash,premium,16.26,7.57,239.86,23.986,6,Ernestine Kennagh,cashier,12,Nottingham
+626,18-09-2023,626,Lawry Berthelet,vmarretthd@dropbox.com,626,Fire Extinguisher,Safety,3,705,1392.57,417.771,cash,premium,28.19,5.67,258.39,25.839,3,Aguie Berthomier,attendant,20,Bristol
+627,19-09-2023,627,Randene Gockelen,cpennycuickhe@google.co.jp,627,Umbrella,General Merchandise,66,738,5769.14,1730.742,credit card,premium,13.74,3.47,193.37,19.337,6,Stanley Blundon,manager,10,Manchester
+628,20-09-2023,628,Cristin Pratt,csiccombehf@bloomberg.com,628,Maps & Travel Guides,General Merchandise,37,444,3841.29,1152.387,cash,diesel,34.57,6.51,420.33,42.033,7,Noelani Mathewes,attendant,16,Liverpool
+629,21-09-2023,629,Daryn Clampin,ahukehg@eepurl.com,629,Sunglasses,General Merchandise,8,136,6915.69,2074.707,cash,diesel,32.47,4.06,30.3,3.03,3,Velma Doog,manager,9,Leicester
+630,22-09-2023,630,Vinson Lamplugh,coverstallhh@behance.net,630,Gloves,General Merchandise,64,945,2596.69,779.007,debit card,regular,24.59,5.4,274.85,27.485,2,Jedd Duell,cashier,10,Worthing
+631,23-09-2023,631,Gilles Howsego,gmattheeuwhi@stanford.edu,631,Engine Oil,Automotive,22,657,5911.27,1773.381,cash,diesel,4.39,2.03,31.32,3.132,5,Ailis Knuckles,cashier,7,Coventry
+632,24-09-2023,632,Felipe Bordes,eraeburnhj@amazon.de,632,Brake Fluid,Automotive,74,602,6060.65,1818.195,credit card,regular,10.57,8.51,104.58,10.458,10,Kathi Binch,attendant,15,Belfast
+633,25-09-2023,633,Nellie Baskerville,nsongesthk@dagondesign.com,633,Coolant,Automotive,70,577,4307.3,1292.19,debit card,premium,41.42,2.07,388.94,38.894,8,Hale Roffe,manager,4,Bradford
+634,26-09-2023,634,Reagan McVeigh,gburneyhl@netscape.com,634,Windshield Washer Fluid,Automotive,34,177,7844.46,2353.338,credit card,diesel,21.57,4.88,65.87,6.587,1,Noel Hugin,manager,17,Derby
+635,27-09-2023,635,Chase Blackstock,awestgatehm@shop-pro.jp,635,Car Tyre Inflator,Automotive,97,353,7528.39,2258.517,cash,premium,21.5,7.59,250.39,25.039,9,Ernestine Kennagh,cashier,2,Plymouth
+636,28-09-2023,636,Riki Tankus,millistonhn@google.fr,636,Car Battery,Automotive,84,919,2659.13,797.739,cash,diesel,23.93,8.04,356.25,35.625,8,Aguie Berthomier,attendant,15,Westminster
+637,29-09-2023,637,Adan Aldren,tteliginho@ustream.tv,637,Car Air Freshener,Automotive Accessories,15,148,8986.36,2695.908,credit card,regular,42.19,5.25,296.12,29.612,10,Stanley Blundon,manager,14,Wolverhampton
+638,30-09-2023,638,Brittne Cabrer,mgogertyhp@indiatimes.com,638,Snacks (Chips),Food & Beverages,30,832,8235.64,2470.692,cash,premium,11.15,1.22,32.07,3.207,8,Noelani Mathewes,attendant,6,Northampton
+639,01-10-2023,639,Elinore Bech,otarneyhq@ucoz.com,639,Soft Drinks,Food & Beverages,86,420,1525.33,457.599,debit card,premium,46.76,2.77,228.14,22.814,1,Velma Doog,attendant,3,Norwich
+640,02-10-2023,640,Melinde Chilcotte,nguidottihr@washingtonpost.com,640,Bottled Water,Food & Beverages,67,588,8332.16,2499.648,cash,diesel,28.52,4.23,44.53,4.453,4,Jedd Duell,attendant,4,Luton
+641,03-10-2023,641,Sonnie Swinglehurst,ichekehs@blog.com,641,Coffee,Food & Beverages,98,312,3706.82,1112.046,debit card,regular,17.8,5.47,321.19,32.119,4,Ailis Knuckles,manager,10,London
+642,04-10-2023,642,Mickey Messom,acrosfeldht@nbcnews.com,642,Sandwiches,Food & Beverages,9,946,9162.02,2748.606,debit card,diesel,37.41,2.84,391.66,39.166,8,Kathi Binch,cashier,3,Birmingham
+643,05-10-2023,643,Andriana Blacksell,zbudibenthu@bbb.org,643,Chocolate Bars,Food & Beverages,46,449,2928.43,878.529,debit card,regular,45.41,8.74,380.37,38.037,4,Hale Roffe,cashier,14,Portsmouth
+644,06-10-2023,644,Jordana Abramow,hgallihaulkhv@a8.net,644,Energy Drinks,Food & Beverages,31,331,8708.25,2612.475,credit card,diesel,20.78,6.9,129.76,12.976,9,Noel Hugin,manager,3,Southampton
+645,07-10-2023,645,Jermayne Strowther,vfellibrandhw@quantcast.com,645,Ice Cream,Food & Beverages,12,934,6581.07,1974.321,debit card,diesel,19.07,1.63,491.5,49.15,7,Ernestine Kennagh,cashier,1,Nottingham
+646,08-10-2023,646,Leora Moar,tpuddiferhx@stanford.edu,646,Biscuits,Food & Beverages,24,890,3396.84,1019.052,credit card,premium,6.04,9.59,195.37,19.537,9,Aguie Berthomier,cashier,9,Bristol
+647,09-10-2023,647,Dolores Grzegorzewski,agrimestonehy@nbcnews.com,647,Instant Noodles,Food & Beverages,57,229,4014.97,1204.491,cash,regular,6.22,6.04,61.01,6.101,8,Stanley Blundon,attendant,13,Manchester
+648,10-10-2023,648,Viviyan Vila,mhenrysonhz@huffingtonpost.com,648,Cigarettes,Tobacco,77,645,782.2,234.66,cash,premium,14.32,2.48,176.53,17.653,4,Noelani Mathewes,cashier,9,Liverpool
+649,11-10-2023,649,Lenette Corthes,ggiblingi0@a8.net,649,Cigar,Tobacco,10,498,9372.11,2811.633,cash,premium,46.53,6.1,409.56,40.956,7,Velma Doog,cashier,19,Leicester
+650,12-10-2023,650,Terri-jo O'Scollee,tthingi1@bizjournals.com,650,Mobile Phone Charger,Electronics,12,863,815.83,244.749,cash,premium,30.71,6.73,30.23,3.023,1,Jedd Duell,cashier,16,Worthing
+651,13-10-2023,651,Gasper Stembridge,ewrixoni2@free.fr,651,Power Bank,Electronics,71,804,4842.31,1452.693,credit card,regular,21.52,9.64,271.1,27.11,3,Ailis Knuckles,manager,8,Coventry
+652,14-10-2023,652,Whitby Havis,npettkoi3@51.la,652,USB Cable,Electronics,77,613,7445.54,2233.662,debit card,regular,28.14,8.88,186.7,18.67,9,Kathi Binch,attendant,6,Belfast
+653,15-10-2023,653,Leyla Boldry,mcarruthersi4@bloglines.com,653,Car Wash Token,Services,92,613,1842.1,552.63,credit card,regular,45.31,9.86,53.36,5.336,6,Hale Roffe,manager,19,Bradford
+654,16-10-2023,654,Jerome D' Angelo,wmuddimani5@howstuffworks.com,654,Lottery Tickets,Services,59,844,3960.79,1188.237,cash,regular,9.79,3.62,16.45,1.645,4,Noel Hugin,manager,16,Derby
+655,17-10-2023,655,Nani De Lascy,dkeiltyi6@amazon.de,655,First Aid Kit,Safety,21,367,9007.12,2702.136,debit card,regular,41.33,6.86,289.88,28.988,2,Ernestine Kennagh,manager,16,Plymouth
+656,18-10-2023,656,Fred Tumielli,ehaskinsi7@xing.com,656,Fire Extinguisher,Safety,21,272,766.2,229.86,debit card,regular,13.54,1.59,64.38,6.438,10,Aguie Berthomier,manager,11,Westminster
+657,19-10-2023,657,Misty Tromans,ckemmishi8@histats.com,657,Umbrella,General Merchandise,10,190,7194.49,2158.347,cash,regular,47.6,3.26,347.82,34.782,1,Stanley Blundon,manager,19,Wolverhampton
+658,20-10-2023,658,Leon Ardley,cgoulbournei9@sciencedirect.com,658,Maps & Travel Guides,General Merchandise,79,901,3966.09,1189.827,cash,premium,14.62,1.21,1.96,0.196,4,Noelani Mathewes,attendant,17,Northampton
+659,21-10-2023,659,Xenia Partener,jdrewettia@trellian.com,659,Sunglasses,General Merchandise,77,419,8714.11,2614.233,credit card,premium,7.93,4.93,356.23,35.623,1,Velma Doog,attendant,13,Norwich
+660,22-10-2023,660,Delores Dudson,vcarnachenib@prlog.org,660,Gloves,General Merchandise,81,346,5352.02,1605.606,credit card,diesel,13.77,3.42,233.58,23.358,2,Jedd Duell,attendant,13,Luton
+661,23-10-2023,661,Demetria Streeting,mmuzzilloic@a8.net,661,Engine Oil,Automotive,87,243,4332.87,1299.861,debit card,regular,31.95,6.79,31.34,3.134,5,Ailis Knuckles,manager,6,London
+662,24-10-2023,662,Dorita Lergan,tleid@cisco.com,662,Brake Fluid,Automotive,57,570,2103.21,630.963,credit card,diesel,22.52,2.14,227.63,22.763,5,Kathi Binch,manager,20,Birmingham
+663,25-10-2023,663,Colby Littrik,nelfesie@bing.com,663,Coolant,Automotive,31,211,3746.71,1124.013,credit card,diesel,10.31,1.92,195.5,19.55,3,Hale Roffe,attendant,15,Portsmouth
+664,26-10-2023,664,Clark Connop,ghemberif@angelfire.com,664,Windshield Washer Fluid,Automotive,42,307,5447.03,1634.109,credit card,premium,16.42,9,492.06,49.206,2,Noel Hugin,attendant,4,Southampton
+665,27-10-2023,665,Charlot Durnell,cbedwardig@uol.com.br,665,Car Tyre Inflator,Automotive,19,351,6160.85,1848.255,credit card,regular,30.52,9.88,397.22,39.722,1,Ernestine Kennagh,attendant,4,Nottingham
+666,28-10-2023,666,Stu Slateford,mmcauslanih@cnbc.com,666,Car Battery,Automotive,98,410,3218.54,965.562,cash,premium,26.57,3.77,459.84,45.984,7,Aguie Berthomier,attendant,7,Bristol
+667,29-10-2023,667,Godiva Caudwell,clettsonii@mapy.cz,667,Car Air Freshener,Automotive Accessories,10,578,2201.24,660.372,cash,premium,10.3,1.37,400.93,40.093,1,Stanley Blundon,manager,3,Manchester
+668,30-10-2023,668,Justus Lightfoot,acrawfordij@devhub.com,668,Snacks (Chips),Food & Beverages,25,703,8296.94,2489.082,cash,premium,29.3,2.94,248.62,24.862,9,Noelani Mathewes,attendant,3,Liverpool
+669,31-10-2023,669,Muriel Swinley,cmaleckik@china.com.cn,669,Soft Drinks,Food & Beverages,91,502,8333.95,2500.185,credit card,regular,12.7,3.66,414.43,41.443,10,Velma Doog,attendant,19,Leicester
+670,01-11-2023,670,Mae Burrells,ghannawayil@phoca.cz,670,Bottled Water,Food & Beverages,42,248,8415.56,2524.668,credit card,premium,46.05,5.65,397.82,39.782,10,Jedd Duell,attendant,10,Worthing
+671,02-11-2023,671,Richardo Bevar,lpavlovskyim@diigo.com,671,Coffee,Food & Beverages,54,133,4118.95,1235.685,debit card,diesel,46.84,7.3,443.45,44.345,4,Ailis Knuckles,attendant,19,Coventry
+672,03-11-2023,672,Robinett Fance,twhileyin@virginia.edu,672,Sandwiches,Food & Beverages,3,308,7067.52,2120.256,cash,regular,49.82,2.8,397.63,39.763,10,Kathi Binch,attendant,9,Belfast
+673,04-11-2023,673,Bernelle Lyenyng,jduetscheio@sphinn.com,673,Chocolate Bars,Food & Beverages,7,329,4644.4,1393.32,cash,regular,24.08,2.89,165.91,16.591,9,Hale Roffe,manager,19,Bradford
+674,05-11-2023,674,Parrnell Blackburne,ljullip@nature.com,674,Energy Drinks,Food & Beverages,97,862,9475.43,2842.629,credit card,regular,26.25,5.91,414.67,41.467,2,Noel Hugin,attendant,15,Derby
+675,06-11-2023,675,Gerry Tomasik,kbradshawiq@arstechnica.com,675,Ice Cream,Food & Beverages,96,341,9963.04,2988.912,debit card,premium,11.95,2.04,429.75,42.975,7,Ernestine Kennagh,manager,13,Plymouth
+676,07-11-2023,676,Maxy Ellacombe,islaneir@miibeian.gov.cn,676,Biscuits,Food & Beverages,15,714,857.93,257.379,cash,diesel,13.75,1.62,101.46,10.146,5,Aguie Berthomier,attendant,18,Westminster
+677,08-11-2023,677,Elisa Leather,gbelleis@chronoengine.com,677,Instant Noodles,Food & Beverages,25,209,6231.41,1869.423,debit card,diesel,15.78,4.06,402.03,40.203,3,Stanley Blundon,attendant,16,Wolverhampton
+678,09-11-2023,678,Margaretha Blewitt,gchaseit@ucoz.ru,678,Cigarettes,Tobacco,45,579,1961.99,588.597,cash,diesel,21.01,7.04,373.89,37.389,2,Noelani Mathewes,attendant,2,Northampton
+679,10-11-2023,679,Sherm Rigney,sprobateiu@google.com,679,Cigar,Tobacco,29,953,7733.59,2320.077,debit card,regular,26.23,3.68,471.7,47.17,6,Velma Doog,cashier,2,Norwich
+680,11-11-2023,680,Madel Daout,dskediv@hibu.com,680,Mobile Phone Charger,Electronics,62,936,6128.7,1838.61,cash,premium,20.2,2.37,322.1,32.21,5,Jedd Duell,cashier,6,Luton
+681,12-11-2023,681,Cathyleen Dwine,ajarreltiw@opera.com,681,Power Bank,Electronics,17,530,9358.72,2807.616,cash,premium,25.79,8.62,95.86,9.586,5,Ailis Knuckles,manager,6,London
+682,13-11-2023,682,Whitney Willbraham,lmarryattix@google.fr,682,USB Cable,Electronics,47,563,6856.03,2056.809,debit card,premium,33.27,2,135.08,13.508,6,Kathi Binch,cashier,16,Birmingham
+683,14-11-2023,683,Isacco Bittleson,cpaulseniy@virginia.edu,683,Car Wash Token,Services,77,472,2401.33,720.399,cash,diesel,40.3,2.13,396.69,39.669,4,Hale Roffe,attendant,11,Portsmouth
+684,15-11-2023,684,Alvan Filippi,ymarcamiz@marketwatch.com,684,Lottery Tickets,Services,88,791,1864.06,559.218,cash,diesel,49,5.32,493.57,49.357,5,Noel Hugin,cashier,16,Southampton
+685,16-11-2023,685,Noelle Shortall,zallensonj0@oaic.gov.au,685,First Aid Kit,Safety,83,776,5442.23,1632.669,debit card,premium,17.02,1.31,118.09,11.809,5,Ernestine Kennagh,attendant,15,Nottingham
+686,17-11-2023,686,Christalle Wasmuth,prenishj1@ask.com,686,Fire Extinguisher,Safety,70,381,2095.97,628.791,debit card,diesel,22.33,1.06,310.16,31.016,10,Aguie Berthomier,manager,17,Bristol
+687,18-11-2023,687,Gwendolyn Tatlock,atomasonij2@microsoft.com,687,Umbrella,General Merchandise,38,813,3110.37,933.111,credit card,diesel,13.94,4.03,424.32,42.432,3,Stanley Blundon,manager,6,Manchester
+688,19-11-2023,688,Pollyanna Borthwick,cwishkarj3@xrea.com,688,Maps & Travel Guides,General Merchandise,19,491,5178.28,1553.484,credit card,diesel,35.57,3.87,377.91,37.791,1,Noelani Mathewes,manager,2,Liverpool
+689,20-11-2023,689,Crystie Boffey,saronowiczj4@oaic.gov.au,689,Sunglasses,General Merchandise,40,413,6627.92,1988.376,credit card,premium,18.77,9.43,415.27,41.527,8,Velma Doog,cashier,13,Leicester
+690,21-11-2023,690,Cynthia Roberson,fgryglewskij5@sohu.com,690,Gloves,General Merchandise,6,858,7556.31,2266.893,cash,diesel,34.66,7.57,387.31,38.731,3,Jedd Duell,manager,7,Worthing
+691,22-11-2023,691,Davey Theuff,sreadettj6@virginia.edu,691,Engine Oil,Automotive,18,359,2339.72,701.916,cash,regular,42.92,1.99,305.88,30.588,8,Ailis Knuckles,attendant,1,Coventry
+692,23-11-2023,692,Shalne Wennington,gkerryj7@google.co.uk,692,Brake Fluid,Automotive,85,167,3234.91,970.473,debit card,diesel,34,10,415.07,41.507,9,Kathi Binch,cashier,10,Belfast
+693,24-11-2023,693,Orelia Johns,bfrippsj8@nifty.com,693,Coolant,Automotive,70,204,4958.93,1487.679,cash,diesel,9.01,6.91,317.34,31.734,1,Hale Roffe,cashier,7,Bradford
+694,25-11-2023,694,Case Ponceford,ajurewiczj9@infoseek.co.jp,694,Windshield Washer Fluid,Automotive,23,253,353.64,106.092,cash,regular,23.5,2.57,434.48,43.448,4,Noel Hugin,manager,6,Derby
+695,26-11-2023,695,Dahlia Navarro,fbreckenja@howstuffworks.com,695,Car Tyre Inflator,Automotive,30,257,4385.48,1315.644,debit card,diesel,31.61,2.39,203.18,20.318,1,Ernestine Kennagh,cashier,12,Plymouth
+696,27-11-2023,696,Corey Featherbie,abourgourdjb@oakley.com,696,Car Battery,Automotive,100,899,2874.32,862.296,debit card,diesel,10.41,8.44,403.78,40.378,2,Aguie Berthomier,cashier,14,Westminster
+697,28-11-2023,697,Robbin Allsup,ameanwelljc@flickr.com,697,Car Air Freshener,Automotive Accessories,87,911,6229.33,1868.799,debit card,premium,4.27,4.21,345.08,34.508,2,Stanley Blundon,cashier,19,Wolverhampton
+698,29-11-2023,698,Augustina Chater,hzebedeejd@google.es,698,Snacks (Chips),Food & Beverages,30,655,6965.37,2089.611,credit card,premium,28.65,5.61,107.56,10.756,10,Noelani Mathewes,cashier,17,Northampton
+699,30-11-2023,699,Dorotea Lambrecht,iblunkettje@howstuffworks.com,699,Soft Drinks,Food & Beverages,11,411,5146.59,1543.977,cash,premium,26.56,3.87,45.71,4.571,5,Velma Doog,manager,8,Norwich
+700,01-12-2023,700,Tony Oakenfall,kakessjf@businessweek.com,700,Bottled Water,Food & Beverages,60,434,5647.36,1694.208,credit card,premium,22.19,7.93,71.57,7.157,5,Jedd Duell,manager,1,Luton
+701,02-12-2023,701,Hale McLucas,lcawthornjg@narod.ru,701,Coffee,Food & Beverages,93,920,7243.71,2173.113,credit card,premium,20.53,4.58,271.88,27.188,5,Ailis Knuckles,cashier,16,London
+702,03-12-2023,702,Josy McNiven,boldalljh@ftc.gov,702,Sandwiches,Food & Beverages,50,923,4076.99,1223.097,cash,diesel,46.99,3.64,226.2,22.62,5,Kathi Binch,manager,4,Birmingham
+703,04-12-2023,703,Myles Youel,lshowteji@amazon.de,703,Chocolate Bars,Food & Beverages,94,580,1450.87,435.261,credit card,diesel,36.93,1.4,346.57,34.657,7,Hale Roffe,manager,18,Portsmouth
+704,05-12-2023,704,Jojo Winspar,afackrelljj@printfriendly.com,704,Energy Drinks,Food & Beverages,53,311,3864.86,1159.458,debit card,regular,44.02,5.25,417.76,41.776,9,Noel Hugin,manager,12,Southampton
+705,06-12-2023,705,Lark Alf,aglentonjk@lycos.com,705,Ice Cream,Food & Beverages,79,983,7995.34,2398.602,debit card,diesel,10.56,7.62,66.89,6.689,10,Ernestine Kennagh,manager,17,Nottingham
+706,07-12-2023,706,Aubrey Eat,eahrendjl@weather.com,706,Biscuits,Food & Beverages,77,268,8252.03,2475.609,credit card,diesel,46.69,2.26,414.27,41.427,7,Aguie Berthomier,manager,20,Bristol
+707,08-12-2023,707,Kerrie Mathys,upleasantsjm@wufoo.com,707,Instant Noodles,Food & Beverages,79,180,7868.55,2360.565,credit card,regular,36.1,4.91,197.67,19.767,10,Stanley Blundon,attendant,19,Manchester
+708,09-12-2023,708,Hermina Epgrave,ccowilljn@state.gov,708,Cigarettes,Tobacco,70,481,6088.75,1826.625,cash,regular,9.05,1.41,411.8,41.18,5,Noelani Mathewes,manager,13,Liverpool
+709,10-12-2023,709,Prudence Milton-White,tbirranejo@ca.gov,709,Cigar,Tobacco,43,183,5750.31,1725.093,cash,diesel,26.61,4.45,36.71,3.671,2,Velma Doog,cashier,13,Leicester
+710,11-12-2023,710,Teodoro Brind,iwolffersjp@taobao.com,710,Mobile Phone Charger,Electronics,27,536,2644.53,793.359,cash,regular,5.86,2.4,367.08,36.708,8,Jedd Duell,attendant,1,Worthing
+711,12-12-2023,711,Marta Wittman,rponderjq@webs.com,711,Power Bank,Electronics,20,843,15.39,4.617,cash,premium,48.78,2.68,499.18,49.918,5,Ailis Knuckles,attendant,12,Coventry
+712,13-12-2023,712,Adham Wentworth,bbraamsjr@eventbrite.com,712,USB Cable,Electronics,34,627,5898.05,1769.415,cash,premium,40.23,7.21,109.53,10.953,3,Kathi Binch,attendant,8,Belfast
+713,14-12-2023,713,Darlleen Eidler,fdulyjs@homestead.com,713,Car Wash Token,Services,67,553,9451.14,2835.342,credit card,premium,24.67,9.52,301.73,30.173,3,Hale Roffe,attendant,1,Bradford
+714,15-12-2023,714,Ericha Bowmaker,bcowanjt@themeforest.net,714,Lottery Tickets,Services,96,968,6557.55,1967.265,debit card,diesel,25.15,9.51,491.1,49.11,9,Noel Hugin,manager,8,Derby
+715,16-12-2023,715,Caspar Hanscombe,lannonju@squarespace.com,715,First Aid Kit,Safety,12,313,4998.27,1499.481,debit card,diesel,40.54,3.08,45.31,4.531,5,Ernestine Kennagh,manager,4,Plymouth
+716,17-12-2023,716,Tess Bowering,mtidswelljv@blinklist.com,716,Fire Extinguisher,Safety,59,559,975.07,292.521,credit card,premium,21.79,6.74,255.95,25.595,9,Aguie Berthomier,manager,10,Westminster
+717,18-12-2023,717,Margalit Stringer,dbutfieldjw@geocities.com,717,Umbrella,General Merchandise,38,481,3691.24,1107.372,credit card,regular,47.79,2.44,438.29,43.829,1,Stanley Blundon,attendant,11,Wolverhampton
+718,19-12-2023,718,Ody Raison,bdyblejx@goo.gl,718,Maps & Travel Guides,General Merchandise,41,724,6265.47,1879.641,credit card,premium,23.61,8.8,230.77,23.077,4,Noelani Mathewes,manager,16,Northampton
+719,20-12-2023,719,Nolan Masterton,esappjy@mail.ru,719,Sunglasses,General Merchandise,49,106,4384.42,1315.326,debit card,diesel,44.58,8.58,297.35,29.735,7,Velma Doog,attendant,19,Norwich
+720,21-12-2023,720,Mollie Allred,ywilkennsonjz@webmd.com,720,Gloves,General Merchandise,53,106,5144.76,1543.428,cash,regular,42.16,1,235.72,23.572,9,Jedd Duell,cashier,11,Luton
+721,22-12-2023,721,Stevie Dunton,eairdriek0@dropbox.com,721,Engine Oil,Automotive,71,547,8025.27,2407.581,credit card,diesel,35.3,6.46,97.47,9.747,1,Ailis Knuckles,manager,6,London
+722,23-12-2023,722,Justine Egdal,rmebesk1@google.ru,722,Brake Fluid,Automotive,72,755,7644.09,2293.227,debit card,diesel,29.22,2.62,308.2,30.82,8,Kathi Binch,cashier,12,Birmingham
+723,24-12-2023,723,Nev Simko,kbullersk2@house.gov,723,Coolant,Automotive,67,515,7590.03,2277.009,cash,diesel,44.39,6.18,274.93,27.493,7,Hale Roffe,manager,16,Portsmouth
+724,25-12-2023,724,Kincaid Chaytor,asutork3@gizmodo.com,724,Windshield Washer Fluid,Automotive,6,819,8246.73,2474.019,debit card,diesel,25.92,5.57,152.65,15.265,9,Noel Hugin,cashier,17,Southampton
+725,26-12-2023,725,Guthrie Varney,ccolerickk4@pbs.org,725,Car Tyre Inflator,Automotive,20,910,6865.3,2059.59,credit card,premium,27.77,6.18,360.97,36.097,5,Ernestine Kennagh,cashier,16,Nottingham
+726,27-12-2023,726,Josephine Ducarne,dtabertk5@rediff.com,726,Car Battery,Automotive,68,498,8985.81,2695.743,credit card,regular,10.78,2.36,473.99,47.399,7,Aguie Berthomier,attendant,20,Bristol
+727,28-12-2023,727,Husein Werendell,rliliek6@upenn.edu,727,Car Air Freshener,Automotive Accessories,10,328,7492.13,2247.639,cash,diesel,35.44,2.08,54.81,5.481,10,Stanley Blundon,attendant,5,Manchester
+728,29-12-2023,728,Yolane Hutcheon,rthrasherk7@w3.org,728,Snacks (Chips),Food & Beverages,73,518,2119.92,635.976,credit card,premium,42.24,1.8,195.49,19.549,5,Noelani Mathewes,attendant,20,Liverpool
+729,30-12-2023,729,Gert Wreight,ncorbishleyk8@ihg.com,729,Soft Drinks,Food & Beverages,14,328,8624.52,2587.356,cash,premium,13.97,7.1,283.23,28.323,10,Velma Doog,attendant,12,Leicester
+730,31-12-2023,730,Madeline Winscom,bvequek9@behance.net,730,Bottled Water,Food & Beverages,39,300,2549.69,764.907,credit card,regular,30.05,2.72,47.49,4.749,3,Jedd Duell,attendant,12,Worthing
+731,01-01-2024,731,Lina Carpe,fbynethka@homestead.com,731,Coffee,Food & Beverages,64,897,9926.14,2977.842,cash,premium,22.57,5.29,8.73,0.873,4,Ailis Knuckles,cashier,5,Coventry
+732,02-01-2024,732,Elisha Coan,sfranckekb@seesaa.net,732,Sandwiches,Food & Beverages,25,636,6511.49,1953.447,cash,regular,31.05,6.26,246.76,24.676,4,Kathi Binch,attendant,16,Belfast
+733,03-01-2024,733,Kit Korous,liannokc@163.com,733,Chocolate Bars,Food & Beverages,17,525,4439.06,1331.718,debit card,premium,22.23,4.01,177.46,17.746,1,Hale Roffe,attendant,1,Bradford
+734,04-01-2024,734,Codie Grasha,dfallakd@netscape.com,734,Energy Drinks,Food & Beverages,60,525,9702.57,2910.771,cash,premium,21.28,4.92,355.38,35.538,9,Noel Hugin,cashier,19,Derby
+735,05-01-2024,735,Hammad Picott,baspeyke@tripod.com,735,Ice Cream,Food & Beverages,33,376,9126.97,2738.091,debit card,premium,22.14,8.01,497.55,49.755,5,Ernestine Kennagh,cashier,4,Plymouth
+736,06-01-2024,736,Waring Legerton,gfirebracekf@alibaba.com,736,Biscuits,Food & Beverages,13,816,3619.3,1085.79,credit card,diesel,26.1,4.17,227.81,22.781,3,Aguie Berthomier,cashier,15,Westminster
+737,07-01-2024,737,Jephthah Costellow,acloakekg@webs.com,737,Instant Noodles,Food & Beverages,58,913,3463.77,1039.131,cash,premium,32.67,3.65,50.98,5.098,8,Stanley Blundon,manager,4,Wolverhampton
+738,08-01-2024,738,Adaline Drysdell,ebyrdkh@cbc.ca,738,Cigarettes,Tobacco,51,276,2527.78,758.334,cash,diesel,30.35,6.86,486.07,48.607,6,Noelani Mathewes,manager,4,Northampton
+739,09-01-2024,739,Kally Meader,pquyeki@guardian.co.uk,739,Cigar,Tobacco,55,984,2739.02,821.706,debit card,premium,12.2,4.29,205.16,20.516,6,Velma Doog,manager,5,Norwich
+740,10-01-2024,740,Franchot Shutle,gpieterkj@pagesperso-orange.fr,740,Mobile Phone Charger,Electronics,48,247,4514.1,1354.23,credit card,regular,17.92,2.73,200.89,20.089,9,Jedd Duell,manager,12,Luton
+741,11-01-2024,741,Terrijo Holdworth,gmoultkk@opera.com,741,Power Bank,Electronics,12,173,2073.42,622.026,cash,premium,11.56,4.85,94.74,9.474,2,Ailis Knuckles,attendant,14,London
+742,12-01-2024,742,Biron Wallsam,ckalinkekl@state.tx.us,742,USB Cable,Electronics,56,792,3095.63,928.689,credit card,premium,48.27,2.75,145.76,14.576,1,Kathi Binch,cashier,17,Birmingham
+743,13-01-2024,743,Sonja Fazackerley,rcovekm@bigcartel.com,743,Car Wash Token,Services,87,913,6186.55,1855.965,credit card,premium,32.18,4.15,489.53,48.953,9,Hale Roffe,manager,14,Portsmouth
+744,14-01-2024,744,Annalee Degue,mdaelmankn@domainmarket.com,744,Lottery Tickets,Services,87,399,3490.64,1047.192,credit card,premium,11.04,3.49,5.99,0.599,6,Noel Hugin,attendant,1,Southampton
+745,15-01-2024,745,Angelo Howgill,dpaddickko@nsw.gov.au,745,First Aid Kit,Safety,85,911,7850.1,2355.03,credit card,premium,19.93,4.14,435.25,43.525,3,Ernestine Kennagh,attendant,8,Nottingham
+746,16-01-2024,746,Mayor Musicka,mparnellkp@csmonitor.com,746,Fire Extinguisher,Safety,35,636,1576.93,473.079,debit card,regular,15.74,5.33,220.59,22.059,8,Aguie Berthomier,cashier,13,Bristol
+747,17-01-2024,747,Carmita Coomer,mblakdenkq@gizmodo.com,747,Umbrella,General Merchandise,62,256,6256.23,1876.869,debit card,premium,22.74,2.67,6.84,0.684,5,Stanley Blundon,manager,15,Manchester
+748,18-01-2024,748,Tod Recher,htrinderkr@networksolutions.com,748,Maps & Travel Guides,General Merchandise,97,871,80.13,24.039,credit card,regular,32.87,8.23,166.64,16.664,8,Noelani Mathewes,attendant,13,Liverpool
+749,19-01-2024,749,Therese Rix,lalcoranks@merriam-webster.com,749,Sunglasses,General Merchandise,20,251,3897.91,1169.373,debit card,diesel,38.84,8.06,125.29,12.529,4,Velma Doog,attendant,16,Leicester
+750,20-01-2024,750,Eberhard Cottrell,agoldsworthykt@ftc.gov,750,Gloves,General Merchandise,53,125,2948.94,884.682,credit card,diesel,13.28,1.51,117.92,11.792,10,Jedd Duell,cashier,19,Worthing
+751,21-01-2024,751,Aubrey Goodliff,gbealeku@mac.com,751,Engine Oil,Automotive,74,980,4654.73,1396.419,debit card,diesel,4.95,7.2,16.07,1.607,5,Ailis Knuckles,cashier,3,Coventry
+752,22-01-2024,752,Belvia Boshard,atoombskv@pcworld.com,752,Brake Fluid,Automotive,76,656,5939.93,1781.979,cash,regular,19.47,7.4,127.19,12.719,1,Kathi Binch,manager,15,Belfast
+753,23-01-2024,753,Tildie Geater,gbraidkw@house.gov,753,Coolant,Automotive,45,162,4146.88,1244.064,debit card,premium,33.15,9.81,3.14,0.314,1,Hale Roffe,manager,8,Bradford
+754,24-01-2024,754,Pavlov Ivanov,cbatramkx@hugedomains.com,754,Windshield Washer Fluid,Automotive,92,265,7620.92,2286.276,cash,diesel,31.54,6.23,70.98,7.098,7,Noel Hugin,cashier,16,Derby
+755,25-01-2024,755,Doy Freddi,kbrandrethky@ucoz.ru,755,Car Tyre Inflator,Automotive,19,269,9440.38,2832.114,debit card,regular,49.21,6.37,169.12,16.912,3,Ernestine Kennagh,manager,10,Plymouth
+756,26-01-2024,756,Eydie Hathwood,farrandalekz@uol.com.br,756,Car Battery,Automotive,56,372,2403.01,720.903,credit card,diesel,24.25,9.51,63.52,6.352,7,Aguie Berthomier,manager,1,Westminster
+757,27-01-2024,757,Drusilla Greenlies,itilll0@state.gov,757,Car Air Freshener,Automotive Accessories,83,970,7145.71,2143.713,cash,premium,9.47,3.17,105.74,10.574,10,Stanley Blundon,attendant,17,Wolverhampton
+758,28-01-2024,758,Algernon Bolzmann,cmottonl1@prweb.com,758,Snacks (Chips),Food & Beverages,45,302,169.13,50.739,credit card,regular,10.33,6.38,347.14,34.714,2,Noelani Mathewes,cashier,14,Northampton
+759,29-01-2024,759,Jaclin Janczewski,cfaulol2@webnode.com,759,Soft Drinks,Food & Beverages,97,222,1802.95,540.885,credit card,premium,6.11,9.63,178.86,17.886,9,Velma Doog,manager,2,Norwich
+760,30-01-2024,760,Jerrie Cullon,cwitterickl3@china.com.cn,760,Bottled Water,Food & Beverages,88,131,9366.56,2809.968,debit card,premium,12.67,8.82,29.03,2.903,1,Jedd Duell,manager,1,Luton
+761,31-01-2024,761,Sibylle Borge,bshutlerl4@techcrunch.com,761,Coffee,Food & Beverages,38,601,7438.53,2231.559,credit card,regular,30.86,5.51,77.25,7.725,2,Ailis Knuckles,attendant,16,London
+762,01-02-2024,762,Cookie Lingfoot,mtiptaftl5@newsvine.com,762,Sandwiches,Food & Beverages,73,776,24.26,7.278,cash,diesel,14.81,4.14,25.47,2.547,9,Kathi Binch,attendant,10,Birmingham
+763,02-02-2024,763,Ninon Hakonsson,bsawlel6@unesco.org,763,Chocolate Bars,Food & Beverages,24,567,6094.81,1828.443,credit card,premium,40.32,6.8,239.82,23.982,8,Hale Roffe,attendant,15,Portsmouth
+764,03-02-2024,764,Sybilla Charlot,gtettleyl7@bloglines.com,764,Energy Drinks,Food & Beverages,34,749,2738.94,821.682,credit card,regular,3.97,9.03,35.41,3.541,3,Noel Hugin,attendant,18,Southampton
+765,04-02-2024,765,Phillip Truluck,smeadmorel8@twitpic.com,765,Ice Cream,Food & Beverages,100,434,8431.95,2529.585,cash,diesel,17.1,8.67,75.1,7.51,10,Ernestine Kennagh,manager,12,Nottingham
+766,05-02-2024,766,Brinn Frankema,lwhileyl9@over-blog.com,766,Biscuits,Food & Beverages,41,249,1584.76,475.428,credit card,diesel,37.96,3.21,284.12,28.412,4,Aguie Berthomier,attendant,16,Bristol
+767,06-02-2024,767,Coleen Benedyktowicz,kharnottla@csmonitor.com,767,Instant Noodles,Food & Beverages,31,523,6414.53,1924.359,cash,regular,36.21,9.69,441.6,44.16,8,Stanley Blundon,attendant,1,Manchester
+768,07-02-2024,768,Heath Cason,bgruszczaklb@accuweather.com,768,Cigarettes,Tobacco,53,638,3902.62,1170.786,debit card,diesel,31.33,7.66,400.59,40.059,4,Noelani Mathewes,attendant,12,Liverpool
+769,08-02-2024,769,Sansone Howick,kmuskettlc@economist.com,769,Cigar,Tobacco,57,246,2872.35,861.705,credit card,regular,26.09,9.84,90.93,9.093,5,Velma Doog,cashier,17,Leicester
+770,09-02-2024,770,Lucia Diviney,epenwardenld@networkadvertising.org,770,Mobile Phone Charger,Electronics,71,314,1740.38,522.114,cash,regular,4.83,7.62,240.66,24.066,7,Jedd Duell,attendant,5,Worthing
+771,10-02-2024,771,Bobbee Gibby,iadkinle@gizmodo.com,771,Power Bank,Electronics,88,331,4692.16,1407.648,credit card,diesel,20.93,4.32,60.38,6.038,6,Ailis Knuckles,manager,15,Coventry
+772,11-02-2024,772,Berte Filgate,alumsdalelf@cargocollective.com,772,USB Cable,Electronics,74,354,7629.69,2288.907,debit card,regular,45.89,7.59,284,28.4,9,Kathi Binch,attendant,8,Belfast
+773,12-02-2024,773,Rudolfo Pountney,edepkelg@unblog.fr,773,Car Wash Token,Services,10,410,4639.51,1391.853,debit card,premium,16.15,3.49,127.11,12.711,10,Hale Roffe,attendant,18,Bradford
+774,13-02-2024,774,Tiffani Eberle,jcarryerlh@example.com,774,Lottery Tickets,Services,91,424,5989.08,1796.724,debit card,premium,9.51,3.86,59.56,5.956,2,Noel Hugin,manager,12,Derby
+775,14-02-2024,775,Albie McGarrell,tklaffsli@bloomberg.com,775,First Aid Kit,Safety,23,244,133.44,40.032,cash,regular,13.63,5.78,393.09,39.309,9,Ernestine Kennagh,cashier,5,Plymouth
+776,15-02-2024,776,Marcelline Kybird,blillielj@posterous.com,776,Fire Extinguisher,Safety,37,372,7567.14,2270.142,credit card,diesel,3.21,4.8,482.34,48.234,1,Aguie Berthomier,attendant,20,Westminster
+777,16-02-2024,777,Diahann Vidineev,psweetmanlk@mozilla.org,777,Umbrella,General Merchandise,83,100,3497.82,1049.346,credit card,regular,24.9,9.17,322.04,32.204,7,Stanley Blundon,manager,10,Wolverhampton
+778,17-02-2024,778,Drud Carmichael,mmcilhattonll@virginia.edu,778,Maps & Travel Guides,General Merchandise,55,196,7040.34,2112.102,debit card,regular,28.19,7.18,11.43,1.143,6,Noelani Mathewes,cashier,6,Northampton
+779,18-02-2024,779,Calley Medmore,clougheadlm@google.com.hk,779,Sunglasses,General Merchandise,81,811,9409.62,2822.886,credit card,premium,19.82,2.27,480.79,48.079,10,Velma Doog,manager,9,Norwich
+780,19-02-2024,780,Layne Domenichini,sourryln@biblegateway.com,780,Gloves,General Merchandise,57,503,1579.64,473.892,debit card,premium,13.72,7.97,169.08,16.908,10,Jedd Duell,cashier,16,Luton
+781,20-02-2024,781,Bethena Dunbobin,eperrenlo@furl.net,781,Engine Oil,Automotive,50,500,7935.56,2380.668,cash,regular,46.89,5.89,366.87,36.687,3,Ailis Knuckles,cashier,11,London
+782,21-02-2024,782,Beryl Covington,cdellp@networksolutions.com,782,Brake Fluid,Automotive,55,500,5116.2,1534.86,debit card,premium,18.96,3.92,61.15,6.115,2,Kathi Binch,cashier,13,Birmingham
+783,22-02-2024,783,Chuck Ridoutt,sdykinslq@apple.com,783,Coolant,Automotive,52,318,1678.84,503.652,credit card,diesel,10.14,2.5,428.27,42.827,5,Hale Roffe,cashier,13,Portsmouth
+784,23-02-2024,784,Erinna Pauli,llefeaverlr@meetup.com,784,Windshield Washer Fluid,Automotive,47,268,7361.23,2208.369,cash,premium,9.46,2.54,411.55,41.155,9,Noel Hugin,manager,4,Southampton
+785,24-02-2024,785,Elfie Daniells,jgynnils@de.vu,785,Car Tyre Inflator,Automotive,98,795,9875.52,2962.656,debit card,regular,18.81,9.95,71.55,7.155,9,Ernestine Kennagh,cashier,14,Nottingham
+786,25-02-2024,786,Francesca Honnicott,tdelt@adobe.com,786,Car Battery,Automotive,29,458,4138.93,1241.679,cash,premium,16.58,4.37,254.6,25.46,7,Aguie Berthomier,cashier,7,Bristol
+787,26-02-2024,787,Marina English,mmerralllu@fda.gov,787,Car Air Freshener,Automotive Accessories,27,344,3606.91,1082.073,credit card,premium,6.05,7.65,301.45,30.145,8,Stanley Blundon,cashier,17,Manchester
+788,27-02-2024,788,Rance Bortoletti,tmanninlv@storify.com,788,Snacks (Chips),Food & Beverages,16,235,5239.16,1571.748,debit card,regular,3.78,4.11,147.93,14.793,6,Noelani Mathewes,attendant,19,Liverpool
+789,28-02-2024,789,Keely Delph,kockendenlw@china.com.cn,789,Soft Drinks,Food & Beverages,89,433,2724.68,817.404,debit card,diesel,14.44,9.1,235.21,23.521,4,Velma Doog,cashier,3,Leicester
+790,29-02-2024,790,Lonnard Sheber,mhannabuslx@cafepress.com,790,Bottled Water,Food & Beverages,67,901,9046.99,2714.097,cash,premium,28.44,1.13,420.32,42.032,3,Jedd Duell,cashier,16,Worthing
+791,01-03-2024,791,Giulietta McCool,hheeronly@ifeng.com,791,Coffee,Food & Beverages,9,461,4162.36,1248.708,debit card,premium,35.93,2.76,51.92,5.192,2,Ailis Knuckles,cashier,15,Coventry
+792,02-03-2024,792,Karolina Snelle,skipplinglz@php.net,792,Sandwiches,Food & Beverages,79,854,1991.37,597.411,credit card,premium,36.49,3.36,383.34,38.334,8,Kathi Binch,cashier,20,Belfast
+793,03-03-2024,793,Ulysses Briscoe,dstaveleym0@timesonline.co.uk,793,Chocolate Bars,Food & Beverages,73,650,4784.21,1435.263,cash,premium,3.6,6.18,236.7,23.67,7,Hale Roffe,attendant,3,Bradford
+794,04-03-2024,794,Cheston Grelik,rbartosm1@rakuten.co.jp,794,Energy Drinks,Food & Beverages,28,433,5166.97,1550.091,debit card,regular,15.82,2.43,163.79,16.379,1,Noel Hugin,manager,10,Derby
+795,05-03-2024,795,Rosmunda Cawthorne,woscannillm2@hhs.gov,795,Ice Cream,Food & Beverages,94,183,413.7,124.11,credit card,premium,27.15,6.76,262.84,26.284,6,Ernestine Kennagh,manager,14,Plymouth
+796,06-03-2024,796,Gerard Noni,kyaldrenm3@soundcloud.com,796,Biscuits,Food & Beverages,60,836,5882.02,1764.606,credit card,premium,33.17,2.82,459.03,45.903,7,Aguie Berthomier,attendant,18,Westminster
+797,07-03-2024,797,Augusta Scarrisbrick,cpattillom4@imageshack.us,797,Instant Noodles,Food & Beverages,19,738,7505.89,2251.767,credit card,premium,11.94,9.14,488.38,48.838,1,Stanley Blundon,attendant,17,Wolverhampton
+798,08-03-2024,798,Crawford Hawken,smomfordm5@si.edu,798,Cigarettes,Tobacco,45,802,7432.26,2229.678,debit card,regular,22.3,4.89,476.93,47.693,7,Noelani Mathewes,attendant,2,Northampton
+799,09-03-2024,799,Rutledge Lorent,asparksm6@army.mil,799,Cigar,Tobacco,72,702,1073.41,322.023,debit card,diesel,14.88,5.6,307.46,30.746,6,Velma Doog,manager,11,Norwich
+800,10-03-2024,800,Nicolle Helstrom,ddeinhardtm7@reverbnation.com,800,Mobile Phone Charger,Electronics,27,534,4155.23,1246.569,cash,diesel,35.97,5.6,317.61,31.761,2,Jedd Duell,attendant,7,Luton
+801,11-03-2024,801,Sheelagh Lightbourn,csurguinem8@squidoo.com,801,Power Bank,Electronics,69,641,4308.8,1292.64,cash,diesel,13.27,9.5,346.2,34.62,1,Ailis Knuckles,attendant,7,London
+802,12-03-2024,802,Beatrix McKintosh,bworhamm9@telegraph.co.uk,802,USB Cable,Electronics,88,433,8369.34,2510.802,debit card,regular,29.61,8.18,221.03,22.103,10,Kathi Binch,cashier,17,Birmingham
+803,13-03-2024,803,Adey Endersby,poslarma@loc.gov,803,Car Wash Token,Services,63,198,239.17,71.751,debit card,diesel,38.72,5.67,482.91,48.291,2,Hale Roffe,cashier,15,Portsmouth
+804,14-03-2024,804,Kaspar Itzig,mklimkemb@rambler.ru,804,Lottery Tickets,Services,82,709,6992.91,2097.873,cash,diesel,42.81,6.23,118.96,11.896,1,Noel Hugin,manager,10,Southampton
+805,15-03-2024,805,Janene Schaumaker,mdemc@tuttocitta.it,805,First Aid Kit,Safety,30,623,6429.81,1928.943,cash,diesel,46.31,3.33,46.58,4.658,6,Ernestine Kennagh,attendant,2,Nottingham
+806,16-03-2024,806,Traver Ianelli,bgouldthorpemd@cdbaby.com,806,Fire Extinguisher,Safety,63,457,5796.89,1739.067,credit card,regular,6.75,4.83,197.45,19.745,4,Aguie Berthomier,attendant,19,Bristol
+807,17-03-2024,807,Rochester Gartland,triddlerme@hubpages.com,807,Umbrella,General Merchandise,42,961,5272.79,1581.837,credit card,regular,35,2.32,489.86,48.986,5,Stanley Blundon,cashier,15,Manchester
+808,18-03-2024,808,Emmeline Redrup,ltonnermf@nifty.com,808,Maps & Travel Guides,General Merchandise,25,683,831.25,249.375,cash,regular,38.52,6.71,13.21,1.321,8,Noelani Mathewes,attendant,18,Liverpool
+809,19-03-2024,809,Katusha Prestie,ggrimsdykemg@zimbio.com,809,Sunglasses,General Merchandise,17,763,3481.17,1044.351,credit card,diesel,7.33,3.97,198.54,19.854,8,Velma Doog,manager,6,Leicester
+810,20-03-2024,810,Sena Linthead,rflecknoemh@jigsy.com,810,Gloves,General Merchandise,44,719,5022.44,1506.732,cash,premium,48.62,1.18,178.26,17.826,1,Jedd Duell,attendant,17,Worthing
+811,21-03-2024,811,Gannie Robecon,gkamienmi@gmpg.org,811,Engine Oil,Automotive,37,769,9829.97,2948.991,credit card,diesel,14.73,8,436.72,43.672,3,Ailis Knuckles,attendant,13,Coventry
+812,22-03-2024,812,Torry Halpine,jcastagnemj@de.vu,812,Brake Fluid,Automotive,23,305,784.28,235.284,debit card,regular,4.16,9.42,288.03,28.803,10,Kathi Binch,attendant,6,Belfast
+813,23-03-2024,813,Tiff Tremmel,clandsburymk@narod.ru,813,Coolant,Automotive,34,856,5946.25,1783.875,credit card,premium,17.86,4.42,330.76,33.076,8,Hale Roffe,attendant,20,Bradford
+814,24-03-2024,814,Alicia Fishly,pmorgansml@sun.com,814,Windshield Washer Fluid,Automotive,16,993,291.88,87.564,credit card,premium,42.85,2.99,419.43,41.943,7,Noel Hugin,manager,6,Derby
+815,25-03-2024,815,Pat Doleman,gwindybankmm@ovh.net,815,Car Tyre Inflator,Automotive,93,442,3550.13,1065.039,cash,regular,22.79,7.59,382.6,38.26,9,Ernestine Kennagh,cashier,1,Plymouth
+816,26-03-2024,816,Nanni Leahair,hbernoletmn@nhs.uk,816,Car Battery,Automotive,86,368,6567.76,1970.328,debit card,premium,38.93,1.09,10.06,1.006,8,Aguie Berthomier,manager,13,Westminster
+817,27-03-2024,817,Renell Becken,cjammetmo@rambler.ru,817,Car Air Freshener,Automotive Accessories,14,381,8216.73,2465.019,credit card,diesel,20.92,8.27,47.1,4.71,5,Stanley Blundon,cashier,2,Wolverhampton
+818,28-03-2024,818,Rhoda Chalcraft,bparkemp@usda.gov,818,Snacks (Chips),Food & Beverages,35,623,7740.78,2322.234,cash,premium,29.93,3.16,110.34,11.034,7,Noelani Mathewes,cashier,3,Northampton
+819,29-03-2024,819,Verna Lippiatt,dcarlettimq@google.co.jp,819,Soft Drinks,Food & Beverages,63,370,5772.02,1731.606,cash,regular,41.36,9.02,45.17,4.517,10,Velma Doog,cashier,4,Norwich
+820,30-03-2024,820,Raquela Capponer,shaggertymr@psu.edu,820,Bottled Water,Food & Beverages,59,684,7779.33,2333.799,debit card,regular,16.35,9.92,145.9,14.59,8,Jedd Duell,manager,6,Luton
+821,31-03-2024,821,Georgiana Draaisma,tarnaums@is.gd,821,Coffee,Food & Beverages,75,384,9660.01,2898.003,cash,diesel,4.18,7.34,287.59,28.759,6,Ailis Knuckles,attendant,17,London
+822,01-04-2024,822,Leda Lippett,mhargetmt@sitemeter.com,822,Sandwiches,Food & Beverages,45,689,8207.13,2462.139,debit card,regular,14.3,7.88,317.44,31.744,3,Kathi Binch,attendant,19,Birmingham
+823,02-04-2024,823,Jermayne MacAllester,lmcgraylemu@blog.com,823,Chocolate Bars,Food & Beverages,47,532,2768.97,830.691,cash,premium,10.84,6.93,47.89,4.789,9,Hale Roffe,cashier,8,Portsmouth
+824,03-04-2024,824,Garrot Cauldwell,aeshelbymv@squidoo.com,824,Energy Drinks,Food & Beverages,55,753,5947.17,1784.151,debit card,regular,32.46,9.53,360.35,36.035,9,Noel Hugin,cashier,20,Southampton
+825,04-04-2024,825,Faith Staddom,mlebangmw@ucla.edu,825,Ice Cream,Food & Beverages,24,570,8968.4,2690.52,cash,premium,28.28,6.32,24.76,2.476,5,Ernestine Kennagh,attendant,8,Nottingham
+826,05-04-2024,826,Sadye Crowe,kcassiusmx@jugem.jp,826,Biscuits,Food & Beverages,26,722,3413.26,1023.978,credit card,premium,16.46,2.65,381.78,38.178,9,Aguie Berthomier,cashier,17,Bristol
+827,06-04-2024,827,Norbert Conneely,ayoudellmy@hc360.com,827,Instant Noodles,Food & Beverages,84,219,6287.93,1886.379,debit card,regular,7.97,7.88,45.35,4.535,3,Stanley Blundon,cashier,20,Manchester
+828,07-04-2024,828,Jo-ann Beggan,dalekseevmz@ifeng.com,828,Cigarettes,Tobacco,75,795,7662.15,2298.645,debit card,diesel,24.3,4.67,288.48,28.848,7,Noelani Mathewes,manager,1,Liverpool
+829,08-04-2024,829,Michael Daveley,dhighmann0@hao123.com,829,Cigar,Tobacco,53,427,4357.46,1307.238,cash,premium,15.09,1.57,439.69,43.969,5,Velma Doog,cashier,8,Leicester
+830,09-04-2024,830,Kyle Caban,adictyn1@4shared.com,830,Mobile Phone Charger,Electronics,11,450,2287.94,686.382,cash,premium,34.1,3.65,102.29,10.229,9,Jedd Duell,cashier,20,Worthing
+831,10-04-2024,831,Hobey Worrill,briddalln2@answers.com,831,Power Bank,Electronics,13,410,4143.05,1242.915,cash,regular,34.36,4.57,63.35,6.335,1,Ailis Knuckles,manager,6,Coventry
+832,11-04-2024,832,Anthony McCreagh,moregann3@g.co,832,USB Cable,Electronics,32,892,106.11,31.833,credit card,diesel,40.05,7.51,354.4,35.44,2,Kathi Binch,manager,8,Belfast
+833,12-04-2024,833,Verene McDyer,agilardonen4@feedburner.com,833,Car Wash Token,Services,73,286,3202.85,960.855,debit card,premium,21.85,9,178.91,17.891,3,Hale Roffe,attendant,13,Bradford
+834,13-04-2024,834,Alistair Pitrollo,jgoulbornen5@ifeng.com,834,Lottery Tickets,Services,22,159,4026.4,1207.92,credit card,premium,13.55,9.38,57.93,5.793,3,Noel Hugin,attendant,9,Derby
+835,14-04-2024,835,Charmaine Shiril,bdeversn6@slashdot.org,835,First Aid Kit,Safety,34,285,5285.2,1585.56,debit card,premium,17.42,5.2,308.01,30.801,5,Ernestine Kennagh,cashier,5,Plymouth
+836,15-04-2024,836,Allie Perrottet,acattenachn7@wisc.edu,836,Fire Extinguisher,Safety,82,542,911.63,273.489,credit card,premium,36.23,3.96,381.81,38.181,10,Aguie Berthomier,cashier,6,Westminster
+837,16-04-2024,837,Colas Berry,msetonn8@bigcartel.com,837,Umbrella,General Merchandise,97,968,1692.29,507.687,cash,regular,21.54,6.25,161.59,16.159,4,Stanley Blundon,cashier,13,Wolverhampton
+838,17-04-2024,838,Mellisent Lockier,epfeffeln9@nasa.gov,838,Maps & Travel Guides,General Merchandise,20,179,9532.65,2859.795,cash,premium,34.27,2.14,75.87,7.587,4,Noelani Mathewes,cashier,4,Northampton
+839,18-04-2024,839,Emlyn Philippet,jphinnessyna@weebly.com,839,Sunglasses,General Merchandise,3,805,9489.69,2846.907,debit card,regular,34.24,8.13,444.86,44.486,6,Velma Doog,cashier,6,Norwich
+840,19-04-2024,840,Josselyn MacBrearty,nslocomnb@nydailynews.com,840,Gloves,General Merchandise,57,573,106.51,31.953,debit card,premium,16.18,2.91,442.83,44.283,6,Jedd Duell,attendant,20,Luton
+841,20-04-2024,841,Barry O' Mullan,tjarrardnc@aol.com,841,Engine Oil,Automotive,96,372,205.15,61.545,debit card,premium,32.56,4.21,33.43,3.343,7,Ailis Knuckles,attendant,11,London
+842,21-04-2024,842,Bran Kilduff,ewalcotnd@jugem.jp,842,Brake Fluid,Automotive,25,736,3761.12,1128.336,cash,diesel,7.38,3.08,217.77,21.777,5,Kathi Binch,attendant,5,Birmingham
+843,22-04-2024,843,Jonie Woolrich,mpembryne@ifeng.com,843,Coolant,Automotive,20,964,834.62,250.386,cash,diesel,47.36,5.84,384.96,38.496,4,Hale Roffe,manager,1,Portsmouth
+844,23-04-2024,844,Armin Livsey,sspellsworthnf@alibaba.com,844,Windshield Washer Fluid,Automotive,99,707,2870.1,861.03,debit card,regular,17.49,2.24,164.9,16.49,10,Noel Hugin,cashier,10,Southampton
+845,24-04-2024,845,Regine Dunne,jkondratenyang@blogtalkradio.com,845,Car Tyre Inflator,Automotive,96,987,2021.61,606.483,credit card,regular,23.68,8.5,56.62,5.662,5,Ernestine Kennagh,manager,6,Nottingham
+846,25-04-2024,846,Saunderson Robun,csconenh@scientificamerican.com,846,Car Battery,Automotive,66,645,6357.33,1907.199,debit card,diesel,44.29,2.4,54.02,5.402,3,Aguie Berthomier,cashier,20,Bristol
+847,26-04-2024,847,Karney Bundey,bgroucockni@homestead.com,847,Car Air Freshener,Automotive Accessories,65,698,4068.13,1220.439,debit card,premium,19.26,4.91,448.3,44.83,9,Stanley Blundon,attendant,18,Manchester
+848,27-04-2024,848,Isabelita Penburton,abrelsfordnj@angelfire.com,848,Snacks (Chips),Food & Beverages,67,481,8675.87,2602.761,cash,premium,38.32,6.62,254.24,25.424,1,Noelani Mathewes,manager,2,Liverpool
+849,28-04-2024,849,Gun Rough,dfearynk@lycos.com,849,Soft Drinks,Food & Beverages,84,798,369.42,110.826,credit card,diesel,40.29,5.75,275.64,27.564,2,Velma Doog,attendant,13,Leicester
+850,29-04-2024,850,Sibylla Blasli,hlewsamnl@theguardian.com,850,Bottled Water,Food & Beverages,24,104,3707.92,1112.376,credit card,premium,10.45,3.23,85.44,8.544,1,Jedd Duell,attendant,12,Worthing
+851,30-04-2024,851,Maryanna Corragan,kgovernm@angelfire.com,851,Coffee,Food & Beverages,93,495,1742.12,522.636,credit card,premium,29.22,1.31,382.24,38.224,1,Ailis Knuckles,cashier,17,Coventry
+852,01-05-2024,852,Alessandra Vicar,mbraganzann@google.es,852,Sandwiches,Food & Beverages,49,843,6417.92,1925.376,debit card,diesel,30.31,6.14,297.41,29.741,6,Kathi Binch,manager,9,Belfast
+853,02-05-2024,853,Sharity Judron,conoulaneno@ca.gov,853,Chocolate Bars,Food & Beverages,21,131,7003.8,2101.14,credit card,diesel,4.87,4.52,136.2,13.62,3,Hale Roffe,manager,11,Bradford
+854,03-05-2024,854,Glyn Yalden,aklincknp@google.com.au,854,Energy Drinks,Food & Beverages,98,173,2245.31,673.593,cash,diesel,1.09,8.1,230.26,23.026,1,Noel Hugin,manager,11,Derby
+855,04-05-2024,855,Ancell Rice,dbrowellnq@google.es,855,Ice Cream,Food & Beverages,17,643,6729.13,2018.739,cash,premium,33.34,7.48,22.26,2.226,2,Ernestine Kennagh,manager,17,Plymouth
+856,05-05-2024,856,Yasmin Pinniger,egievesnr@google.ca,856,Biscuits,Food & Beverages,55,632,9993.24,2997.972,credit card,diesel,44.78,1.41,434.33,43.433,9,Aguie Berthomier,attendant,13,Westminster
+857,06-05-2024,857,Pierrette Basset,bhyndns@theatlantic.com,857,Instant Noodles,Food & Beverages,24,388,4423.73,1327.119,debit card,regular,7.62,7.54,49.79,4.979,4,Stanley Blundon,cashier,15,Wolverhampton
+858,07-05-2024,858,Sydelle Turrell,tbickernt@europa.eu,858,Cigarettes,Tobacco,1,451,8866.11,2659.833,cash,regular,19.34,9.58,30.61,3.061,4,Noelani Mathewes,manager,6,Northampton
+859,08-05-2024,859,Judas Montacute,cpechenu@nih.gov,859,Cigar,Tobacco,38,176,3844.65,1153.395,credit card,premium,28.03,9.33,36.41,3.641,8,Velma Doog,cashier,19,Norwich
+860,09-05-2024,860,Alexi Pettyfar,zbrynsnv@goodreads.com,860,Mobile Phone Charger,Electronics,43,876,1825.56,547.668,credit card,regular,16.19,1.21,368.77,36.877,6,Jedd Duell,cashier,2,Luton
+861,10-05-2024,861,Cicily Keir,gleppardnw@apple.com,861,Power Bank,Electronics,2,549,4676.42,1402.926,debit card,regular,37.92,7.79,97.57,9.757,10,Ailis Knuckles,cashier,18,London
+862,11-05-2024,862,Kinny Huelin,egrimolbienx@acquirethisname.com,862,USB Cable,Electronics,20,444,8154.38,2446.314,debit card,regular,47.2,6.46,209.46,20.946,9,Kathi Binch,manager,17,Birmingham
+863,12-05-2024,863,Northrop Ricardet,lplacideny@feedburner.com,863,Car Wash Token,Services,5,988,985.58,295.674,credit card,regular,20.04,3.41,138.24,13.824,1,Hale Roffe,cashier,6,Portsmouth
+864,13-05-2024,864,Karlie Norman,rfuentenz@examiner.com,864,Lottery Tickets,Services,89,632,5298.69,1589.607,debit card,regular,33.06,9.72,445.6,44.56,9,Noel Hugin,manager,14,Southampton
+865,14-05-2024,865,Giustina Oller,wbontineo0@dot.gov,865,First Aid Kit,Safety,88,789,6500.71,1950.213,debit card,premium,26.59,9.27,247.37,24.737,5,Ernestine Kennagh,attendant,15,Nottingham
+866,15-05-2024,866,Marcile Brameld,bperviewo1@cocolog-nifty.com,866,Fire Extinguisher,Safety,32,480,4377.31,1313.193,debit card,regular,38.75,8.22,425.32,42.532,10,Aguie Berthomier,cashier,5,Bristol
+867,16-05-2024,867,Wini Jollands,snickolso2@foxnews.com,867,Umbrella,General Merchandise,62,695,9300.1,2790.03,credit card,premium,19.6,3.72,31.79,3.179,7,Stanley Blundon,manager,7,Manchester
+868,17-05-2024,868,Yettie Fearnehough,cmertschingo3@tiny.cc,868,Maps & Travel Guides,General Merchandise,44,973,4263.39,1279.017,credit card,diesel,46.65,7.14,216.23,21.623,10,Noelani Mathewes,attendant,20,Liverpool
+869,18-05-2024,869,Hieronymus Toquet,ldenneyo4@google.com.au,869,Sunglasses,General Merchandise,21,235,1224.46,367.338,credit card,premium,18.64,3.84,127.17,12.717,8,Velma Doog,cashier,17,Leicester
+870,19-05-2024,870,Dot Cornils,ljoinceyo5@phpbb.com,870,Gloves,General Merchandise,33,178,3822.14,1146.642,credit card,regular,23.92,1.71,5.16,0.516,10,Jedd Duell,cashier,18,Worthing
+871,20-05-2024,871,Wilma Ianetti,pstanniono6@google.it,871,Engine Oil,Automotive,63,307,5652.04,1695.612,cash,premium,38.3,2.69,366.34,36.634,3,Ailis Knuckles,manager,16,Coventry
+872,21-05-2024,872,Caz Boise,whupkao7@adobe.com,872,Brake Fluid,Automotive,2,741,1238.85,371.655,debit card,regular,17.04,2.49,373.58,37.358,5,Kathi Binch,attendant,5,Belfast
+873,22-05-2024,873,Berny Hunnywell,icloneyo8@seesaa.net,873,Coolant,Automotive,88,529,6550.39,1965.117,credit card,premium,8.18,1.52,444.27,44.427,4,Hale Roffe,cashier,15,Bradford
+874,23-05-2024,874,Edee Prettyman,rbittlestoneo9@businessweek.com,874,Windshield Washer Fluid,Automotive,24,456,8173.63,2452.089,debit card,diesel,11.62,7.4,373.71,37.371,3,Noel Hugin,attendant,11,Derby
+875,24-05-2024,875,Nobe Mervyn,rhowattoa@cnn.com,875,Car Tyre Inflator,Automotive,77,678,3581.71,1074.513,cash,diesel,2.38,9.97,289.24,28.924,5,Ernestine Kennagh,cashier,1,Plymouth
+876,25-05-2024,876,Torie O'Kane,ifernantob@lycos.com,876,Car Battery,Automotive,45,161,5492.78,1647.834,debit card,diesel,10.81,6.51,429.1,42.91,2,Aguie Berthomier,manager,9,Westminster
+877,26-05-2024,877,Melvyn Tweddle,rfeatherbyoc@yolasite.com,877,Car Air Freshener,Automotive Accessories,21,879,9179.33,2753.799,cash,diesel,8.72,1.58,145.53,14.553,6,Stanley Blundon,attendant,5,Wolverhampton
+878,27-05-2024,878,Odelinda Oubridge,lcrozierod@slideshare.net,878,Snacks (Chips),Food & Beverages,78,698,3980.26,1194.078,debit card,premium,17.57,9.81,137.21,13.721,3,Noelani Mathewes,attendant,17,Northampton
+879,28-05-2024,879,Gordy Engley,khaneyoe@omniture.com,879,Soft Drinks,Food & Beverages,80,994,5018.48,1505.544,cash,diesel,23.31,8.94,284.04,28.404,8,Velma Doog,manager,10,Norwich
+880,29-05-2024,880,Amandie Quince,akinnairdof@wikipedia.org,880,Bottled Water,Food & Beverages,63,297,9908.81,2972.643,credit card,regular,8.12,9.93,220.35,22.035,9,Jedd Duell,attendant,14,Luton
+881,30-05-2024,881,Lewiss Goodere,vcordelleog@rediff.com,881,Coffee,Food & Beverages,73,879,9059.31,2717.793,credit card,regular,16.17,3.29,302.45,30.245,9,Ailis Knuckles,attendant,8,London
+882,31-05-2024,882,Riki Abramcik,gkeslakeoh@hostgator.com,882,Sandwiches,Food & Beverages,61,858,3448.4,1034.52,credit card,premium,1.31,2.16,24.15,2.415,2,Kathi Binch,cashier,20,Birmingham
+883,01-06-2024,883,Torrance Maruska,gfeldmannoi@edublogs.org,883,Chocolate Bars,Food & Beverages,2,120,2445.64,733.692,cash,diesel,39.92,1.53,193.24,19.324,3,Hale Roffe,cashier,5,Portsmouth
+884,02-06-2024,884,Athene Yesenin,ncurnokoj@google.co.uk,884,Energy Drinks,Food & Beverages,24,378,7623.62,2287.086,credit card,diesel,28.42,6.85,456.38,45.638,3,Noel Hugin,manager,3,Southampton
+885,03-06-2024,885,Lenard Parzizek,dmcmurtyok@ifeng.com,885,Ice Cream,Food & Beverages,48,454,1953.3,585.99,credit card,premium,32.65,6.28,470.24,47.024,10,Ernestine Kennagh,manager,1,Nottingham
+886,04-06-2024,886,Jozef Kunes,jcomiskeyol@sohu.com,886,Biscuits,Food & Beverages,58,732,5585.32,1675.596,cash,regular,24.98,9.97,278.75,27.875,1,Aguie Berthomier,attendant,20,Bristol
+887,05-06-2024,887,Lalo Warden,rducroeom@ask.com,887,Instant Noodles,Food & Beverages,3,653,3552.67,1065.801,cash,regular,24.01,3.41,475.24,47.524,7,Stanley Blundon,manager,3,Manchester
+888,06-06-2024,888,Burr Stonhard,sjaffaon@illinois.edu,888,Cigarettes,Tobacco,84,158,3557.63,1067.289,cash,diesel,46.87,8.77,291.62,29.162,2,Noelani Mathewes,manager,15,Liverpool
+889,07-06-2024,889,Shaughn Wasiela,tvittetoo@dot.gov,889,Cigar,Tobacco,48,219,4122.54,1236.762,cash,diesel,41.18,1.6,211.08,21.108,1,Velma Doog,cashier,12,Leicester
+890,08-06-2024,890,Archambault Morigan,agoverop@rediff.com,890,Mobile Phone Charger,Electronics,6,824,1409.74,422.922,debit card,diesel,7.75,3.84,462.78,46.278,8,Jedd Duell,cashier,11,Worthing
+891,09-06-2024,891,Bernadene Garrow,tpresdeeoq@msu.edu,891,Power Bank,Electronics,48,956,8640.2,2592.06,debit card,regular,16.51,4.4,235.65,23.565,7,Ailis Knuckles,cashier,11,Coventry
+892,10-06-2024,892,Von Couche,rwooleror@cpanel.net,892,USB Cable,Electronics,87,576,190.57,57.171,cash,diesel,42.63,2.1,471.32,47.132,4,Kathi Binch,attendant,3,Belfast
+893,11-06-2024,893,Tobe Baldcock,cedelstonos@ow.ly,893,Car Wash Token,Services,46,609,823.73,247.119,credit card,diesel,25.69,1.32,442.01,44.201,5,Hale Roffe,attendant,8,Bradford
+894,12-06-2024,894,Lorilyn Dreigher,mpecholdot@zimbio.com,894,Lottery Tickets,Services,39,695,8822.44,2646.732,cash,diesel,2.19,7.21,48.7,4.87,10,Noel Hugin,attendant,8,Derby
+895,13-06-2024,895,Boyce De Filippis,dbosenworthou@cnbc.com,895,First Aid Kit,Safety,73,610,9279.89,2783.967,debit card,regular,8.62,1.6,36.9,3.69,7,Ernestine Kennagh,cashier,12,Plymouth
+896,14-06-2024,896,Mia Wickenden,kferrilloov@studiopress.com,896,Fire Extinguisher,Safety,32,504,564.37,169.311,credit card,regular,43.93,3.59,373.81,37.381,1,Aguie Berthomier,manager,4,Westminster
+897,15-06-2024,897,Michel Cadle,nredhollsow@reverbnation.com,897,Umbrella,General Merchandise,71,453,9840.69,2952.207,debit card,premium,43.89,4.96,300.42,30.042,8,Stanley Blundon,manager,15,Wolverhampton
+898,16-06-2024,898,Merrili Leggon,mfrantsevox@google.co.jp,898,Maps & Travel Guides,General Merchandise,57,873,2212.89,663.867,credit card,diesel,32.71,9.48,384.35,38.435,8,Noelani Mathewes,manager,12,Northampton
+899,17-06-2024,899,Ebony Faire,kbabbageoy@digg.com,899,Sunglasses,General Merchandise,82,569,9852.87,2955.861,cash,diesel,7.16,6.19,51.98,5.198,9,Velma Doog,attendant,9,Norwich
+900,18-06-2024,900,Darell Sutlieff,dlongdonoz@mysql.com,900,Gloves,General Merchandise,64,656,2954.7,886.41,debit card,regular,2.62,6.25,349.23,34.923,1,Jedd Duell,cashier,18,Luton
+901,19-06-2024,901,Valeda Baack,rbaskerfieldp0@illinois.edu,901,Engine Oil,Automotive,13,793,6585.66,1975.698,credit card,regular,31.38,5.7,370.79,37.079,6,Ailis Knuckles,manager,11,London
+902,20-06-2024,902,Loydie Swadlen,apuviap1@alexa.com,902,Brake Fluid,Automotive,23,318,4993.08,1497.924,credit card,diesel,18.2,3.54,201.34,20.134,6,Kathi Binch,cashier,18,Birmingham
+903,21-06-2024,903,Amie Feasey,bcottomp2@nyu.edu,903,Coolant,Automotive,57,121,2758.15,827.445,debit card,regular,38.79,9.38,311.88,31.188,5,Hale Roffe,attendant,3,Portsmouth
+904,22-06-2024,904,Natka Antonsen,bchillesp3@google.com.au,904,Windshield Washer Fluid,Automotive,54,542,7411.48,2223.444,cash,regular,7.46,3.75,443.31,44.331,5,Noel Hugin,attendant,4,Southampton
+905,23-06-2024,905,Cybill Losselyong,kkilbornp4@dion.ne.jp,905,Car Tyre Inflator,Automotive,63,448,1369.67,410.901,cash,premium,9.12,4.99,391.55,39.155,8,Ernestine Kennagh,manager,5,Nottingham
+906,24-06-2024,906,Richmond Callender,wgilbanep5@booking.com,906,Car Battery,Automotive,96,630,8011.32,2403.396,cash,diesel,28.1,4.28,264.49,26.449,6,Aguie Berthomier,manager,11,Bristol
+907,25-06-2024,907,Royce Ramstead,vbrizlandp6@ox.ac.uk,907,Car Air Freshener,Automotive Accessories,30,236,2329.62,698.886,cash,regular,9.68,8.42,137.1,13.71,10,Stanley Blundon,attendant,10,Manchester
+908,26-06-2024,908,Laverna Medford,grosekillyp7@berkeley.edu,908,Snacks (Chips),Food & Beverages,75,427,8399.69,2519.907,cash,diesel,30.4,6.82,53.47,5.347,6,Noelani Mathewes,attendant,2,Liverpool
+909,27-06-2024,909,Jessi Manske,lhickissonp8@baidu.com,909,Soft Drinks,Food & Beverages,72,879,1861.99,558.597,cash,premium,39.89,4.54,471.76,47.176,9,Velma Doog,attendant,4,Leicester
+910,28-06-2024,910,Tammara Frensche,browlstonep9@bloglines.com,910,Bottled Water,Food & Beverages,60,295,7679.21,2303.763,credit card,diesel,18.05,4.39,101.17,10.117,2,Jedd Duell,attendant,18,Worthing
+911,29-06-2024,911,Gilda Hallick,mdaldrypa@hugedomains.com,911,Coffee,Food & Beverages,69,554,5384.9,1615.47,cash,regular,9.26,2.74,325.51,32.551,10,Ailis Knuckles,cashier,9,Coventry
+912,30-06-2024,912,Giacinta Poveleye,fmacteaguepb@oracle.com,912,Sandwiches,Food & Beverages,74,809,2649.85,794.955,cash,diesel,17.92,2.97,190.15,19.015,5,Kathi Binch,attendant,19,Belfast
+913,01-07-2024,913,Julie Derill,mdockerypc@earthlink.net,913,Chocolate Bars,Food & Beverages,90,774,2057.99,617.397,cash,regular,20.37,2.31,39.05,3.905,9,Hale Roffe,attendant,10,Bradford
+914,02-07-2024,914,Vilma Betton,bcrowleypd@vimeo.com,914,Energy Drinks,Food & Beverages,81,269,8484.09,2545.227,cash,diesel,29.18,3.57,360.44,36.044,1,Noel Hugin,cashier,12,Derby
+915,03-07-2024,915,Jodie Wilford,nstempepe@wired.com,915,Ice Cream,Food & Beverages,30,326,8410.91,2523.273,cash,regular,49.11,1.3,257.26,25.726,7,Ernestine Kennagh,manager,2,Plymouth
+916,04-07-2024,916,Melisandra Alsobrook,ckubickipf@twitter.com,916,Biscuits,Food & Beverages,5,824,2332.89,699.867,credit card,diesel,30.89,3.52,470.08,47.008,3,Aguie Berthomier,manager,2,Westminster
+917,05-07-2024,917,Raff Siccombe,jblaisepg@amazon.co.uk,917,Instant Noodles,Food & Beverages,89,374,1008.43,302.529,debit card,regular,27.39,8.04,28.3,2.83,2,Stanley Blundon,cashier,11,Wolverhampton
+918,06-07-2024,918,Bradley Andrea,lpikesleyph@angelfire.com,918,Cigarettes,Tobacco,41,996,6406.2,1921.86,credit card,premium,2.87,7.91,247.05,24.705,4,Noelani Mathewes,manager,11,Northampton
+919,07-07-2024,919,Krishna Dayment,pscohierpi@google.com.hk,919,Cigar,Tobacco,72,945,8259.63,2477.889,cash,regular,37.85,3.78,249.87,24.987,9,Velma Doog,manager,3,Norwich
+920,08-07-2024,920,Talbot Collcott,edaveridgepj@blogger.com,920,Mobile Phone Charger,Electronics,30,701,9232.77,2769.831,cash,diesel,30.75,7.88,157.66,15.766,1,Jedd Duell,cashier,17,Luton
+921,09-07-2024,921,Ulises Huccaby,jbundeypk@gizmodo.com,921,Power Bank,Electronics,29,840,8371.87,2511.561,credit card,diesel,24.34,4.65,75.03,7.503,1,Ailis Knuckles,attendant,8,London
+922,10-07-2024,922,Netta Dilawey,mmartignonpl@posterous.com,922,USB Cable,Electronics,19,640,4900.18,1470.054,credit card,diesel,13.24,1.15,153.8,15.38,10,Kathi Binch,manager,20,Birmingham
+923,11-07-2024,923,Simmonds Arnaez,rtheobaldpm@nba.com,923,Car Wash Token,Services,81,440,986.84,296.052,cash,regular,28.87,7.63,310.68,31.068,6,Hale Roffe,attendant,16,Portsmouth
+924,12-07-2024,924,Gaylord Jeannequin,claurenceaupn@amazon.co.jp,924,Lottery Tickets,Services,6,915,3256.8,977.04,cash,regular,16.21,7.7,364.27,36.427,3,Noel Hugin,cashier,17,Southampton
+925,13-07-2024,925,Amie Tooker,eespositopo@mail.ru,925,First Aid Kit,Safety,46,726,4298.72,1289.616,credit card,diesel,28.77,1.21,352.23,35.223,6,Ernestine Kennagh,attendant,20,Nottingham
+926,14-07-2024,926,Harlan Brandli,dcourteneypp@samsung.com,926,Fire Extinguisher,Safety,23,788,7252.34,2175.702,cash,diesel,14.28,4.23,142.08,14.208,1,Aguie Berthomier,manager,11,Bristol
+927,15-07-2024,927,Carry Bissett,mgeckepq@hibu.com,927,Umbrella,General Merchandise,77,357,4913.69,1474.107,credit card,premium,10.79,1.2,381.22,38.122,9,Stanley Blundon,manager,20,Manchester
+928,16-07-2024,928,Violante Momford,lscandredpr@shutterfly.com,928,Maps & Travel Guides,General Merchandise,14,134,2623.32,786.996,credit card,premium,39.85,7.3,284.41,28.441,9,Noelani Mathewes,attendant,11,Liverpool
+929,17-07-2024,929,Lockwood Lockart,ntremolieresps@vk.com,929,Sunglasses,General Merchandise,29,985,7835.27,2350.581,credit card,premium,10.99,7.23,496.05,49.605,5,Velma Doog,attendant,3,Leicester
+930,18-07-2024,930,Minnnie Olander,acrossfieldpt@indiatimes.com,930,Gloves,General Merchandise,63,562,9027.94,2708.382,cash,premium,42.14,6.15,356.89,35.689,4,Jedd Duell,manager,15,Worthing
+931,19-07-2024,931,Aveline Pulford,mgannicleffpu@drupal.org,931,Engine Oil,Automotive,23,940,8868.35,2660.505,cash,regular,49.59,8.19,477.99,47.799,5,Ailis Knuckles,manager,16,Coventry
+932,20-07-2024,932,Jeni Elmhurst,mdaltonpv@wordpress.com,932,Brake Fluid,Automotive,38,784,1807.24,542.172,cash,premium,23.89,7.33,132.41,13.241,4,Kathi Binch,manager,20,Belfast
+933,21-07-2024,933,Kitti O'Hearn,poldenpw@princeton.edu,933,Coolant,Automotive,9,958,1577.78,473.334,credit card,diesel,2.76,2.4,481.98,48.198,4,Hale Roffe,manager,11,Bradford
+934,22-07-2024,934,Verena Anderton,abrabenpx@yale.edu,934,Windshield Washer Fluid,Automotive,15,629,2732.06,819.618,debit card,diesel,44.06,6.22,282.31,28.231,8,Noel Hugin,attendant,1,Derby
+935,23-07-2024,935,Ximenez Eckersley,obacoppy@va.gov,935,Car Tyre Inflator,Automotive,77,306,7617.38,2285.214,credit card,premium,9.5,9.18,434.29,43.429,5,Ernestine Kennagh,attendant,17,Plymouth
+936,24-07-2024,936,Dud Limbourne,mmcgrearypz@ihg.com,936,Car Battery,Automotive,78,743,6829.22,2048.766,credit card,regular,25.3,4.83,155.41,15.541,6,Aguie Berthomier,attendant,19,Westminster
+937,25-07-2024,937,Ancell Winger,osmeuinq0@ocn.ne.jp,937,Car Air Freshener,Automotive Accessories,40,703,9303.49,2791.047,debit card,diesel,1.29,6.69,52.07,5.207,5,Stanley Blundon,manager,14,Wolverhampton
+938,26-07-2024,938,Domenico Roloff,xfothergillq1@mac.com,938,Snacks (Chips),Food & Beverages,68,250,306.83,92.049,debit card,diesel,44.35,9.02,251.13,25.113,5,Noelani Mathewes,cashier,1,Northampton
+939,27-07-2024,939,Reeba Vardie,tfarncombeq2@reverbnation.com,939,Soft Drinks,Food & Beverages,78,806,1841.66,552.498,credit card,regular,31.86,2.15,208.41,20.841,6,Velma Doog,manager,1,Norwich
+940,28-07-2024,940,Luelle Griggs,rflickerq3@google.nl,940,Bottled Water,Food & Beverages,24,347,9003.72,2701.116,cash,regular,31.44,4.16,436.93,43.693,6,Jedd Duell,manager,12,Luton
+941,29-07-2024,941,Sophey Greatorex,aletticeq4@eventbrite.com,941,Coffee,Food & Beverages,65,356,8034.15,2410.245,cash,diesel,30.66,5.37,299.13,29.913,3,Ailis Knuckles,cashier,4,London
+942,30-07-2024,942,Anitra Yeoland,mpyrtonq5@chronoengine.com,942,Sandwiches,Food & Beverages,81,602,3928.73,1178.619,cash,regular,8.66,7.59,436.55,43.655,1,Kathi Binch,manager,2,Birmingham
+943,31-07-2024,943,Alexis Harbidge,gnoseworthyq6@desdev.cn,943,Chocolate Bars,Food & Beverages,33,236,5846.9,1754.07,credit card,premium,3.47,3.75,426.76,42.676,1,Hale Roffe,manager,12,Portsmouth
+944,01-08-2024,944,Rosanna Castilla,bewinsq7@studiopress.com,944,Energy Drinks,Food & Beverages,73,197,7887.52,2366.256,cash,premium,14.5,5.63,454.22,45.422,9,Noel Hugin,manager,12,Southampton
+945,02-08-2024,945,Dougy Emblin,fsharvilleq8@samsung.com,945,Ice Cream,Food & Beverages,41,131,6123.34,1837.002,debit card,diesel,22.47,7.8,242.73,24.273,1,Ernestine Kennagh,cashier,17,Nottingham
+946,03-08-2024,946,Siobhan Caustick,adenysq9@networkadvertising.org,946,Biscuits,Food & Beverages,19,489,7150.9,2145.27,cash,premium,32.02,4.86,63.36,6.336,8,Aguie Berthomier,attendant,16,Bristol
+947,04-08-2024,947,Chaddie Adolf,wlountqa@theglobeandmail.com,947,Instant Noodles,Food & Beverages,16,594,3424.19,1027.257,credit card,diesel,9.83,2.01,21.22,2.122,5,Stanley Blundon,cashier,1,Manchester
+948,05-08-2024,948,Ailina Edbrooke,rinskippqb@bizjournals.com,948,Cigarettes,Tobacco,95,874,4263.24,1278.972,debit card,diesel,27.31,7.97,139.42,13.942,2,Noelani Mathewes,attendant,16,Liverpool
+949,06-08-2024,949,Victoir Haselgrove,kavramovqc@sfgate.com,949,Cigar,Tobacco,27,604,2821.12,846.336,debit card,regular,33.91,7.02,395.4,39.54,5,Velma Doog,attendant,13,Leicester
+950,07-08-2024,950,Jerrine Ernshaw,wkensholeqd@reuters.com,950,Mobile Phone Charger,Electronics,3,201,6302.99,1890.897,cash,regular,6.37,4.89,150.42,15.042,9,Jedd Duell,attendant,15,Worthing
+951,08-08-2024,951,Kania Antyshev,epaggittqe@weibo.com,951,Power Bank,Electronics,24,502,8244.26,2473.278,cash,diesel,24.41,9.95,255.33,25.533,6,Ailis Knuckles,attendant,17,Coventry
+952,09-08-2024,952,Bryn Kettlestring,ktwigginsqf@infoseek.co.jp,952,USB Cable,Electronics,64,752,4550.84,1365.252,cash,regular,44.48,6.03,256.93,25.693,7,Kathi Binch,attendant,10,Belfast
+953,10-08-2024,953,Dulci Bain,dwiddowsonqg@squidoo.com,953,Car Wash Token,Services,34,506,4694.53,1408.359,credit card,regular,23.2,6.12,3.9,0.39,1,Hale Roffe,attendant,1,Bradford
+954,11-08-2024,954,Neille Boliver,vspridgenqh@businessweek.com,954,Lottery Tickets,Services,58,739,1944.2,583.26,debit card,regular,8.83,8.81,137.78,13.778,4,Noel Hugin,attendant,5,Derby
+955,12-08-2024,955,Gilly Bugbird,eskoylesqi@google.it,955,First Aid Kit,Safety,66,874,2405.45,721.635,cash,premium,30.34,8.12,432.2,43.22,6,Ernestine Kennagh,cashier,10,Plymouth
+956,13-08-2024,956,Teddi Kolin,sfitzroyqj@usgs.gov,956,Fire Extinguisher,Safety,77,828,1714.65,514.395,cash,diesel,5.99,1.05,69.5,6.95,1,Aguie Berthomier,manager,14,Westminster
+957,14-08-2024,957,Maren Spraggs,akilleleaqk@apache.org,957,Umbrella,General Merchandise,37,737,4169.64,1250.892,credit card,regular,35.06,8.92,458.26,45.826,7,Stanley Blundon,attendant,5,Wolverhampton
+958,15-08-2024,958,Lu Calkin,mduql@webeden.co.uk,958,Maps & Travel Guides,General Merchandise,68,147,8128.08,2438.424,credit card,regular,24.26,1.34,205.74,20.574,3,Noelani Mathewes,manager,10,Northampton
+959,16-08-2024,959,Tim Moralee,wloughrenqm@surveymonkey.com,959,Sunglasses,General Merchandise,37,675,367.5,110.25,credit card,diesel,21.95,1.64,460.81,46.081,8,Velma Doog,attendant,18,Norwich
+960,17-08-2024,960,Lorne Davidsson,mklimpqn@nymag.com,960,Gloves,General Merchandise,57,828,705.39,211.617,debit card,premium,22.69,4.24,103.96,10.396,8,Jedd Duell,manager,13,Luton
+961,18-08-2024,961,Eleonora Birtonshaw,abonerqo@bravesites.com,961,Engine Oil,Automotive,72,687,1678.98,503.694,debit card,premium,23.37,7.09,227.17,22.717,4,Ailis Knuckles,cashier,3,London
+962,19-08-2024,962,Nick Milan,dlenoirqp@woothemes.com,962,Brake Fluid,Automotive,75,111,8937.57,2681.271,cash,regular,11.12,7.37,388.7,38.87,6,Kathi Binch,attendant,3,Birmingham
+963,20-08-2024,963,Rosana Attiwill,fcreanqq@infoseek.co.jp,963,Coolant,Automotive,42,143,8297.6,2489.28,cash,premium,13.08,9.43,408.26,40.826,4,Hale Roffe,manager,9,Portsmouth
+964,21-08-2024,964,Blanca Densumbe,pbaloghqr@tiny.cc,964,Windshield Washer Fluid,Automotive,96,414,4356.13,1306.839,debit card,regular,42.96,4.78,163.72,16.372,5,Noel Hugin,manager,18,Southampton
+965,22-08-2024,965,Rip Dutt,ecadoreqs@themeforest.net,965,Car Tyre Inflator,Automotive,96,114,115.28,34.584,cash,regular,43.53,9.64,412.25,41.225,6,Ernestine Kennagh,attendant,2,Nottingham
+966,23-08-2024,966,Aldwin Borsi,htouseyqt@oakley.com,966,Car Battery,Automotive,57,166,8836.53,2650.959,credit card,premium,13.38,3.23,61.48,6.148,6,Aguie Berthomier,cashier,6,Bristol
+967,24-08-2024,967,Bette Oxe,bmatheyqu@berkeley.edu,967,Car Air Freshener,Automotive Accessories,51,672,4416.71,1325.013,credit card,regular,16.73,6.06,142.2,14.22,1,Stanley Blundon,cashier,16,Manchester
+968,25-08-2024,968,Kassia Kayser,jantonikovqv@rediff.com,968,Snacks (Chips),Food & Beverages,58,820,448.64,134.592,debit card,premium,49.02,1.42,163.81,16.381,5,Noelani Mathewes,cashier,9,Liverpool
+969,26-08-2024,969,Kinnie LAbbet,hbrunelqw@loc.gov,969,Soft Drinks,Food & Beverages,83,275,7113.08,2133.924,credit card,premium,47.43,9.35,89.55,8.955,8,Velma Doog,manager,16,Leicester
+970,27-08-2024,970,Nico Teesdale,gpimerqx@godaddy.com,970,Bottled Water,Food & Beverages,26,526,4588.54,1376.562,cash,diesel,34.86,7.13,289.03,28.903,10,Jedd Duell,attendant,9,Worthing
+971,28-08-2024,971,Ailsun Ransley,tmuddimanqy@gravatar.com,971,Coffee,Food & Beverages,24,990,9970.72,2991.216,credit card,regular,17.73,7.2,227.96,22.796,3,Ailis Knuckles,cashier,8,Coventry
+972,29-08-2024,972,Ugo Ridley,lstennettqz@cnet.com,972,Sandwiches,Food & Beverages,30,987,9083.91,2725.173,credit card,regular,26.06,7.14,97.93,9.793,6,Kathi Binch,attendant,8,Belfast
+973,30-08-2024,973,Henry Dalinder,msingsr0@accuweather.com,973,Chocolate Bars,Food & Beverages,6,476,974.99,292.497,debit card,regular,48.21,9.52,159.4,15.94,3,Hale Roffe,attendant,20,Bradford
+974,31-08-2024,974,Garnette Waddell,asimysonr1@free.fr,974,Energy Drinks,Food & Beverages,40,268,6704.21,2011.263,credit card,diesel,43.55,7.64,187.66,18.766,5,Noel Hugin,cashier,20,Derby
+975,01-09-2024,975,Lucas Stelfox,mhatfieldr2@etsy.com,975,Ice Cream,Food & Beverages,46,520,1765.18,529.554,cash,premium,26.08,2.43,222.11,22.211,10,Ernestine Kennagh,manager,15,Plymouth
+976,02-09-2024,976,Humphrey Nockolds,bpantinr3@dyndns.org,976,Biscuits,Food & Beverages,80,512,726.28,217.884,debit card,diesel,15.23,1.28,418.19,41.819,3,Aguie Berthomier,cashier,19,Westminster
+977,03-09-2024,977,Elmer Schirok,mmorffewr4@cdbaby.com,977,Instant Noodles,Food & Beverages,52,295,9409.29,2822.787,credit card,regular,29.61,4.65,460,46,1,Stanley Blundon,cashier,19,Wolverhampton
+978,04-09-2024,978,Ignaz Josofovitz,mmoneyr5@bbb.org,978,Cigarettes,Tobacco,30,660,3818.93,1145.679,cash,regular,6.39,7.62,495.48,49.548,3,Noelani Mathewes,attendant,4,Northampton
+979,05-09-2024,979,Clareta Baildon,amarkovar6@zdnet.com,979,Cigar,Tobacco,46,929,1318.99,395.697,credit card,diesel,43.72,4.41,203.72,20.372,5,Velma Doog,manager,5,Norwich
+980,06-09-2024,980,Tirrell Scrivinor,aingerithr7@disqus.com,980,Mobile Phone Charger,Electronics,52,112,6997.38,2099.214,cash,regular,35.89,2.1,417,41.7,4,Jedd Duell,cashier,4,Luton
+981,07-09-2024,981,Elspeth Waumsley,odeelayr8@adobe.com,981,Power Bank,Electronics,24,803,2507.05,752.115,cash,premium,46.24,2.9,308.4,30.84,1,Ailis Knuckles,attendant,13,London
+982,08-09-2024,982,Brinna Cymper,gbergenr9@narod.ru,982,USB Cable,Electronics,60,696,3820.62,1146.186,debit card,premium,41.22,6.81,473.73,47.373,2,Kathi Binch,manager,18,Birmingham
+983,09-09-2024,983,Hortensia Lequeux,bmalamorera@ted.com,983,Car Wash Token,Services,34,634,1832.86,549.858,credit card,premium,23,2.06,6.57,0.657,4,Hale Roffe,manager,4,Portsmouth
+984,10-09-2024,984,Goddard Vicary,rjoslinrb@tiny.cc,984,Lottery Tickets,Services,5,623,5759.89,1727.967,credit card,premium,43.96,7.6,449.31,44.931,1,Noel Hugin,attendant,10,Southampton
+985,11-09-2024,985,Rosy Esparza,tpyzerrc@utexas.edu,985,First Aid Kit,Safety,43,329,2474.73,742.419,credit card,diesel,36.07,5.81,301.5,30.15,2,Ernestine Kennagh,cashier,2,Nottingham
+986,12-09-2024,986,Mateo Bowditch,ajensonrd@examiner.com,986,Fire Extinguisher,Safety,55,747,4660.73,1398.219,credit card,premium,2.72,2.43,355.56,35.556,9,Aguie Berthomier,attendant,19,Bristol
+987,13-09-2024,987,Rheba Damrell,ndenisyevre@jigsy.com,987,Umbrella,General Merchandise,23,195,7688.09,2306.427,debit card,regular,28.45,6.66,122.31,12.231,9,Stanley Blundon,attendant,10,Manchester
+988,14-09-2024,988,Ivie Ixor,shornungrf@zdnet.com,988,Maps & Travel Guides,General Merchandise,91,189,9045.3,2713.59,cash,regular,18.4,8.6,374.63,37.463,2,Noelani Mathewes,manager,2,Liverpool
+989,15-09-2024,989,Flor Chipp,abreakspearrg@arizona.edu,989,Sunglasses,General Merchandise,24,888,1531.78,459.534,debit card,diesel,4.71,9.94,64.58,6.458,6,Velma Doog,attendant,17,Leicester
+990,16-09-2024,990,Nannette Giorgetti,jveldensrh@barnesandnoble.com,990,Gloves,General Merchandise,100,384,1207.52,362.256,credit card,diesel,22.85,6.12,240.98,24.098,1,Jedd Duell,attendant,7,Worthing
+991,17-09-2024,991,Pincas Hartless,bommundsenri@webmd.com,991,Engine Oil,Automotive,45,183,3425.41,1027.623,cash,premium,49.09,6.59,18.31,1.831,9,Ailis Knuckles,cashier,2,Coventry
+992,18-09-2024,992,Staford Hawson,cdunsirerj@icio.us,992,Brake Fluid,Automotive,30,874,9757.64,2927.292,debit card,premium,33.28,8.43,328.21,32.821,5,Kathi Binch,cashier,16,Belfast
+993,19-09-2024,993,Hewe Wootton,tmarronrk@harvard.edu,993,Coolant,Automotive,96,457,5421.44,1626.432,cash,premium,33.94,7.52,88.58,8.858,1,Hale Roffe,attendant,6,Bradford
+994,20-09-2024,994,Agustin Leehane,bhanniganrl@wiley.com,994,Windshield Washer Fluid,Automotive,28,869,1740.08,522.024,credit card,premium,42.93,6.72,199.43,19.943,5,Noel Hugin,manager,8,Derby
+995,21-09-2024,995,Dewie Reece,sarkilrm@woothemes.com,995,Car Tyre Inflator,Automotive,44,945,8504.91,2551.473,cash,premium,32.64,1.58,164.92,16.492,5,Ernestine Kennagh,cashier,16,Plymouth
+996,22-09-2024,996,Rori Newiss,sdunnawayrn@usda.gov,996,Car Battery,Automotive,97,846,6864.89,2059.467,debit card,diesel,13.2,8.48,348.77,34.877,3,Aguie Berthomier,manager,16,Westminster
+997,23-09-2024,997,Weider Caplen,olethemro@alexa.com,997,Car Air Freshener,Automotive Accessories,76,616,3244.04,973.212,credit card,premium,19.35,2.25,252.91,25.291,5,Stanley Blundon,attendant,6,Wolverhampton
+998,24-09-2024,998,Wakefield Rajchert,kdavidrp@foxnews.com,998,Snacks (Chips),Food & Beverages,26,494,8762.23,2628.669,cash,premium,26.04,6.08,433.01,43.301,6,Noelani Mathewes,attendant,13,Northampton
+999,25-09-2024,999,Sharona Poacher,njosephovrq@ehow.com,999,Soft Drinks,Food & Beverages,80,739,6756.6,2026.98,debit card,premium,20.43,7.29,58.84,5.884,3,Velma Doog,manager,16,Norwich
+1000,26-09-2024,1000,Glendon Scottini,hfoucherrr@omniture.com,1000,Bottled Water,Food & Beverages,73,440,3015,904.5,cash,regular,43.4,8.75,126.62,12.662,1,Jedd Duell,cashier,7,Luton
